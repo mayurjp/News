@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T01:42:59.647Z",
-  "count": 178,
+  "updated": "2026-12-06T10:27:22.279Z",
+  "count": 163,
   "sources": [
     "OpenAI",
     "DeepMind",
@@ -44,30 +44,71 @@
     "India",
     "China",
     "Europe",
-    "Middle East",
     "United States",
     "Global"
   ],
   "items": [
     {
-      "source": "LiveMint Tech",
-      "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
-      "summary": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
-      "link": "https://www.livemint.com/technology/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online-11796506012784.html",
-      "date": "2026-12-05T21:26:52.000Z",
-      "category": "News",
-      "region": "United States",
-      "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech3_1734536499109_1734536513984.jpg"
+      "source": "SCMP Tech",
+      "title": "KGI dismisses AI bubble fears, sees 24-fold surge in computing demand by 2030",
+      "summary": "The global artificial-intelligence boom is “far from over”, and recent sell-offs across technology and semiconductor stocks represent a sharp overreaction to near-term headwinds, according to Taiwan-headquartered brokerage KGI. In its 2027…",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3376911/kgi-dismisses-ai-bubble-fears-sees-24-fold-surge-computing-demand-2030",
+      "date": "2026-12-06T09:00:10.000Z",
+      "category": "Business & Funding",
+      "region": "Global",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/b02cb772-7995-4141-9749-2a0e3e0954d5_b30f25e9.jpg?itok=KCNI0cRy&v=1796385798"
     },
     {
-      "source": "TechCrunch AI",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "date": "2026-12-05T20:22:40.000Z",
+      "source": "Japan Times",
+      "title": "Anthropic and OpenAI find cryptography ‘weaknesses’ but rule out immediate threat",
+      "summary": "The AI giants have revealed their products' abilities to solve complicated math problems, raising concern that they could crack codes that keep everyday online activity secure.",
+      "link": "https://www.japantimes.co.jp/business/2026/12/06/tech/anthropic-openai-cryptography-weakness/",
+      "date": "2026-12-06T08:37:00.000Z",
+      "category": "News",
+      "region": "United States",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/thumbs/400x400/577764.jpg",
+      "relatedSources": [
+        {
+          "source": "TechCrunch AI",
+          "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        }
+      ]
+    },
+    {
+      "source": "Japan Times",
+      "title": "China’s top fund managers pivot beyond AI after painful reversal",
+      "summary": "Diversification, both within AI and beyond it, is the playbook for next year, according to four investment managers whose mainland-focused funds beat at least 90% of their peers.",
+      "link": "https://www.japantimes.co.jp/business/2026/12/06/markets/china-fund-managers-ai-reversal/",
+      "date": "2026-12-06T07:55:00.000Z",
+      "category": "Business & Funding",
+      "region": "China",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/thumbs/400x400/577763.jpg"
+    },
+    {
+      "source": "Hindu BusinessLine",
+      "title": "FBI warns AI is helping hackers automate attacks on US targets",
+      "summary": "The incidents involve an unclassified system used by the Central Intelligence Agency to analyse publicly available intelligence, the FBI’s National Crime Information Center and systems at the Agriculture Department",
+      "link": "https://www.thehindubusinessline.com/info-tech/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets/article71783090.ece",
+      "date": "2026-12-06T05:08:17.000Z",
       "category": "Security & Cyber Risk",
       "region": "United States",
-      "image": null
+      "image": "https://bl-i.thgim.com/public/incoming/blfcpu/article71775894.ece/alternates/LANDSCAPE_1200/iStock-484264488.jpg"
+    },
+    {
+      "source": "Hindu BusinessLine",
+      "title": "AI models from Anthropic, OpenAI found weaknesses in some ways data is protected online",
+      "summary": "These weaknesses are unrelated to a separate discovery by Anthropic's AI models, which identified a new theoretical method that could one day be used to crack the math problems used for encryption",
+      "link": "https://www.thehindubusinessline.com/info-tech/ai-models-from-anthropic-openai-found-weaknesses-in-some-ways-data-is-protected-online/article71783067.ece",
+      "date": "2026-12-06T04:05:20.000Z",
+      "category": "News",
+      "region": "United States",
+      "image": "https://bl-i.thgim.com/public/todays-paper/tp-others/37vp5d/article71740129.ece/alternates/LANDSCAPE_1200/As-investors-baGICGRFHFP.4.jpg.jpg",
+      "relatedSources": [
+        {
+          "source": "LiveMint Tech",
+          "link": "https://www.livemint.com/technology/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online-11796506012784.html"
+        }
+      ]
     },
     {
       "source": "TechCrunch AI",
@@ -242,36 +283,6 @@
       "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech1_1734536428801_1734536438047.jpg"
     },
     {
-      "source": "SCMP Tech",
-      "title": "Should AI critique writing and check uniforms in Hong Kong schools?",
-      "summary": "A growing number of Hong Kong secondary schools are integrating AI into classrooms, using the technology to analyse exam weaknesses, help students draft homework critically and even check uniforms. The initiatives are among measures highli…",
-      "link": "https://www.scmp.com/news/hong-kong/education/article/3376930/should-ai-critique-writing-and-check-uniforms-hong-kong-schools",
-      "date": "2026-12-05T04:26:49.000Z",
-      "category": "Product",
-      "region": "Global",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/29338c41-c72f-4ee6-b18e-3060d57329bb_0d357734.jpg?itok=FZHteOcg&v=1796399047"
-    },
-    {
-      "source": "Japan Times",
-      "title": "Aided by AI, China is said to have hacked several U.S. agencies",
-      "summary": "The breaches, in the view of many officials and cybersecurity experts, are a harbinger of a rapidly escalating threat environment.",
-      "link": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/ai-china-us-agencies-hacking/",
-      "date": "2026-12-05T02:52:00.000Z",
-      "category": "Security & Cyber Risk",
-      "region": "China",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/thumbs/400x400/577679.jpg"
-    },
-    {
-      "source": "Japan Times",
-      "title": "Nvidia chief offers new details of affair in closed hearing",
-      "summary": "The admission could expose Huang to legal jeopardy given the high-level security clearance he had required him to report contacts with foreigners.",
-      "link": "https://www.japantimes.co.jp/business/2026/12/05/tech/nvidia-chief-affair-closed-hearing/",
-      "date": "2026-12-05T02:50:00.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/thumbs/400x400/577674.jpg"
-    },
-    {
       "source": "ET CIO",
       "title": "The two faces of AI liability: Errors of omission and commission",
       "summary": "AI systems can generate errors of both commission and omission, impacting organizational effectiveness and decision-making. Ensuring that AI understands context is essential for improved outcomes, aligning with organizational goals and pri…",
@@ -310,16 +321,6 @@
       "category": "Business & Funding",
       "region": "Global",
       "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/F5.png"
-    },
-    {
-      "source": "Japan Times",
-      "title": "Nvidia delays quarterly filing as board probes CEO Huang and export-control practices",
-      "summary": "The delay comes amid an ongoing board investigation into CEO Jensen Huang and potential export-control violations.",
-      "link": "https://www.japantimes.co.jp/business/2026/12/05/tech/nvidia-delays-quarterly-filing/",
-      "date": "2026-12-04T23:13:00.000Z",
-      "category": "People & Leadership",
-      "region": "Global",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/thumbs/400x400/577659.jpg"
     },
     {
       "source": "TechCrunch AI",
@@ -430,16 +431,6 @@
       "category": "Research",
       "region": "Global",
       "image": "https://media.thenextweb.com/2026/11/google-logo-3d-icon-dark-background.avif"
-    },
-    {
-      "source": "The Register AI",
-      "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
-      "summary": "Model gets it right 36% of the time from individual 10-second recordings",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
-      "date": "2026-12-04T18:03:45.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://image.theregister.com/?imageId=5314739&width=800"
     },
     {
       "source": "OpenAI",
@@ -850,16 +841,6 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp"
     },
     {
-      "source": "Hindu BusinessLine",
-      "title": "Jaishankar meets Temasek chairman and Anthropic official to discuss investment and technology cooperation",
-      "summary": "The engagements come as India seeks stronger economic partnerships and global technology cooperation amid rapid advances in artificial intelligence and quantum computing",
-      "link": "https://www.thehindubusinessline.com/info-tech/jaishankar-meets-temasek-chairman-and-anthropic-official-to-discuss-investment-and-technology-cooperation/article71774510.ece",
-      "date": "2026-12-03T17:44:31.000Z",
-      "category": "Business & Funding",
-      "region": "India",
-      "image": "https://bl-i.thgim.com/public/incoming/baqwns/article71774516.ece/alternates/LANDSCAPE_1200/20261203641L.jpg"
-    },
-    {
       "source": "NVIDIA",
       "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
       "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVI…",
@@ -868,16 +849,6 @@
       "category": "News",
       "region": "United States",
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/Stanwyck-Quantum_1920x1080.png"
-    },
-    {
-      "source": "Hindu BusinessLine",
-      "title": "Jensen Huang acknowledges Nvidia chips were smuggled through a complex supply chain",
-      "summary": "Bipartisan concerns over technology exports, national security and corporate accountability intensified as lawmakers questioned the chipmaker’s leadership and compliance practices.",
-      "link": "https://www.thehindubusinessline.com/info-tech/jensen-huang-acknowledges-nvidia-chips-were-smuggled-through-a-complex-supply-chain/article71774457.ece",
-      "date": "2026-12-03T17:19:42.000Z",
-      "category": "People & Leadership",
-      "region": "Global",
-      "image": "https://bl-i.thgim.com/public/incoming/rmpikc/article71774461.ece/alternates/LANDSCAPE_1200/2026-12-03T171414Z_1592937089_RC2H0PADDKJV_RTRMADP_3_NVIDIA-CEO-CONGRESS.JPG"
     },
     {
       "source": "Google AI",
@@ -1018,16 +989,6 @@
       "category": "News",
       "region": "Global",
       "image": null
-    },
-    {
-      "source": "The Register AI",
-      "title": "Zoho stops training developers because it doesn’t think they’ll get jobs",
-      "summary": "Company’s private training college to focus on medical instruments and chips instead",
-      "link": "https://www.theregister.com/software/2026/12/03/zoho-stops-training-developers-because-it-doesnt-think-theyll-get-jobs/5314169",
-      "date": "2026-12-03T03:15:30.000Z",
-      "category": "News",
-      "region": "India",
-      "image": "https://image.theregister.com/?imageId=5314176&width=800"
     },
     {
       "source": "Wired AI",
@@ -1676,16 +1637,6 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp"
     },
     {
-      "source": "The Register AI",
-      "title": "Inspiring FOSS project Crosspoint Reader has lessons about tech, communities, and LLMs",
-      "summary": "Cheap tiny e-readers and the perils of LLM-generated drive-by pull requests – plus much more",
-      "link": "https://www.theregister.com/software/2026/11/17/inspiring-foss-project-crosspoint-reader-has-lessons-about-tech-communities-and-llms/5310424",
-      "date": "2026-11-17T17:45:00.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://image.theregister.com/?imageId=2918386&width=800"
-    },
-    {
       "source": "Rest of World",
       "title": "The small African lab sounding the alarm on AI bioweapons",
       "summary": "MinoHealth researchers in Ghana jailbroke their own LLM as a test. What emerged were thousands of toxin recipes—and an urgent push for regulation.",
@@ -1736,26 +1687,6 @@
       "image": "https://lh3.googleusercontent.com/VPOhADdGu1T7kK_gWBiGzyVawQbKCjpL3-B0L0wxpYCyr8cHxviYmo9Hghy4f1laeIo2YKwuz8E07TR9HWWk2b0EONi0uvju-8TDLHX6YWHG4dXe3w=w528-h297-n-nu-rw-lo"
     },
     {
-      "source": "The Register AI",
-      "title": "Anthropic tiptoes into MS Office territory",
-      "summary": "Sheets, Whiteboards, and Data artifact types bring Claude closer to a productivity suite",
-      "link": "https://www.theregister.com/software/2026/11/10/anthropic-tiptoes-into-ms-office-territory/5308988",
-      "date": "2026-11-10T23:45:26.000Z",
-      "category": "News",
-      "region": "United States",
-      "image": "https://image.theregister.com/?imageId=5308992&width=800"
-    },
-    {
-      "source": "The Register AI",
-      "title": "14-year-old creates tool for AI agents to band together like a team",
-      "summary": "Autark can act without constant prompting, but leaves users to enforce their own security boundaries",
-      "link": "https://www.theregister.com/ai-and-ml/2026/11/10/14-year-old-creates-tool-for-ai-agents-to-band-together-like-a-team/5308841",
-      "date": "2026-11-10T18:31:53.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://image.theregister.com/?imageId=5245073&width=800"
-    },
-    {
       "source": "DeepMind",
       "title": "Gemini 4 Carbon is now available",
       "summary": "",
@@ -1794,76 +1725,6 @@
       "category": "Open Source",
       "region": "China",
       "image": "https://fastly.restofworld.org/uploads/2026/10/illo_alignment_final.jpg?width=160&dpr=2&crop=1:1"
-    },
-    {
-      "source": "The Register AI",
-      "title": "India floats AI plan under which ‘The model travels to the data, rather than the data travelling to the model’",
-      "summary": "Wants more local AI, without Big Tech getting open access to everything",
-      "link": "https://www.theregister.com/public-sector/2026/11/02/india-floats-ai-plan-under-which-the-model-travels-to-the-data-rather-than-the-data-travelling-to-the-model/5306872",
-      "date": "2026-11-02T04:39:50.000Z",
-      "category": "News",
-      "region": "India",
-      "image": "https://image.theregister.com/?imageId=259659&width=800"
-    },
-    {
-      "source": "The Register AI",
-      "title": "Howler will have AI answer your questions, then burn the chat",
-      "summary": "Ask AI dumb things and leave no local chat history, all with the style of a kids' fantasy novel – or rather, one of its magical letters",
-      "link": "https://www.theregister.com/offbeat/2026/10/29/howler-will-have-ai-answer-your-questions-then-burn-the-chat/5306484",
-      "date": "2026-10-29T20:04:05.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://image.theregister.com/?imageId=202306&width=800"
-    },
-    {
-      "source": "The Register AI",
-      "title": "Reach new heights of laziness by burning tokens to let an AI tap your smartphone screen for you",
-      "summary": "Nothing will ruin your faith in humanity like an AI that operates your smartphone slowly, struggles with basic tasks, and can charge you for it",
-      "link": "https://www.theregister.com/ai-and-ml/2026/10/21/reach-new-heights-of-laziness-by-burning-tokens-to-let-an-ai-tap-your-smartphone-screen-for-you/5304567",
-      "date": "2026-10-21T20:13:33.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://image.theregister.com/?imageId=5293471&width=800"
-    },
-    {
-      "source": "The Register AI",
-      "title": "AI cuts coding time, but it's also filling open source's inbox with crap",
-      "summary": "Maintainers reckon a quarter of incoming pull requests are slop, rising to 31% on larger projects",
-      "link": "https://www.theregister.com/ai-and-ml/2026/10/21/ai-cuts-coding-time-but-its-also-filling-open-sources-inbox-with-crap/5304389",
-      "date": "2026-10-21T12:43:00.000Z",
-      "category": "Open Source",
-      "region": "Global",
-      "image": "https://image.theregister.com/?imageId=4094141&width=800"
-    },
-    {
-      "source": "The Register AI",
-      "title": "COSMIC shuts the door on AI code as GNOME debates letting bug reports in",
-      "summary": "System76 demands human-written contributions, while a rival desktop developer argues bot-found flaws are too valuable to ignore",
-      "link": "https://www.theregister.com/software/2026/10/07/cosmic-shuts-the-door-on-ai-code-as-gnome-debates-letting-bug-reports-in/5301141",
-      "date": "2026-10-07T08:09:00.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://image.theregister.com/?imageId=237408&width=800"
-    },
-    {
-      "source": "MenaBytes",
-      "title": "Saudi’s Intella raises $12.5 million in Prosus-led Series A to offer AI transcription for 25+ Arabic dialects",
-      "summary": "Riyadh-headquartered AI startup Intella has raised $12.5 million in an oversubscribed Series A funding round led by Prosus, with participation from 500 Global, Wa’ed Ventures, Hala Ventures, Idrisi Ventures, and HearstLab, it announced tod…",
-      "link": "https://www.menabytes.com/intella-series-a/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=intella-series-a",
-      "date": "2025-09-07T09:50:30.000Z",
-      "category": "Business & Funding",
-      "region": "Middle East",
-      "image": null
-    },
-    {
-      "source": "MenaBytes",
-      "title": "Qatar Investment Authority backs Anthropic’s record $13 billion round as AI firm hits $183 billion valuation",
-      "summary": "Qatar Investment Authority has joined a major group of global investors in backing Anthropic’s massive $13 billion Series F funding round. The round values Anthropic at $183 billion post-money, nearly tripling its valuation from $61.5 bill…",
-      "link": "https://www.menabytes.com/anthropic-series-f/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=anthropic-series-f",
-      "date": "2025-09-02T19:04:44.000Z",
-      "category": "Business & Funding",
-      "region": "Middle East",
-      "image": null
     }
   ]
 }
