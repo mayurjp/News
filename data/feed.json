@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T01:53:29.167Z",
-  "count": 181,
+  "updated": "2026-12-07T11:38:36.043Z",
+  "count": 177,
   "sources": [
     "OpenAI",
     "DeepMind",
@@ -44,10 +44,295 @@
     "India",
     "China",
     "Europe",
+    "Japan",
+    "South Korea",
+    "Middle East",
     "United States",
     "Global"
   ],
   "items": [
+    {
+      "source": "The Next Web",
+      "title": "Clover Security finds frontier AI models miss nearly 4 in 10 security flaws",
+      "summary": "As companies increasingly rely on AI to write and review software, security teams are facing a new question. Does paying for more powerful AI models actually result in safer code? A new study from Clover Security suggests that the answer m…",
+      "link": "https://thenextweb.com/news/clover-security-frontier-ai-models-security-flaws-cost",
+      "date": "2026-12-07T11:25:53.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": "https://media.thenextweb.com/2026/12/clover-security-co-founders-or-chen-alon-kollmann-office.avif"
+    },
+    {
+      "source": "LiveMint Tech",
+      "title": "Anthropic CEO Dario Amodei says AI development should pause only if China also agrees",
+      "summary": "Anthropic CEO Dario Amodei has said that artificial intelligence (AI) development should not be stopped unilaterally by the United States or individual companies, arguing that any complete pause must be global, verifiable and include China.",
+      "link": "https://www.livemint.com/technology/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees-11796641433744.html",
+      "date": "2026-12-07T11:03:53.000Z",
+      "category": "People & Leadership",
+      "region": "China",
+      "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech1_1734536428801_1734536438047.jpg"
+    },
+    {
+      "source": "Rest of World",
+      "title": "The Gulf is putting AI models to the test on local customs and language",
+      "summary": "The UAE, Qatar, and Saudi Arabia have started setting exams for chatbots that work in Arabic, and the marks are shaping what the region builds next.",
+      "link": "https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "date": "2026-12-07T11:00:00.000Z",
+      "category": "News",
+      "region": "Middle East",
+      "image": "https://fastly.restofworld.org/uploads/2026/10/AI-Arabic-Lnaguage.jpg?width=160&dpr=2&crop=1:1"
+    },
+    {
+      "source": "The Next Web",
+      "title": "Alibaba Cloud will build a full-stack AI system for Emaar Properties",
+      "summary": "Alibaba Cloud will build a full-stack AI and cloud system for Emaar Properties, its chief technology officer, Dr Feifei Li, announced at the GITEX Summit in Dubai on Monday. The system is meant to run AI agents in Emaar’s day-to-day operat…",
+      "link": "https://thenextweb.com/news/alibaba-cloud-emaar-full-stack-ai-feifei-li",
+      "date": "2026-12-07T10:27:07.000Z",
+      "category": "Product",
+      "region": "China",
+      "image": "https://media.thenextweb.com/2026/12/feifei-li-john-defterios-gitex-global-2026-fireside.avif"
+    },
+    {
+      "source": "The Next Web",
+      "title": "Mohamed Alabbar says an AI agent stopped Emaar wasting €6M on new chillers",
+      "summary": "An AI agent reviewing tender documents stopped Emaar Properties from spending €6M on new chillers for a hotel it is renovating, founder Mohamed Alabbar said on Monday. The building is only 15 years old, he told the GITEX Summit in Dubai. A…",
+      "link": "https://thenextweb.com/news/mohamed-alabbar-emaar-ai-agents-gitex-2026",
+      "date": "2026-12-07T10:15:47.000Z",
+      "category": "People & Leadership",
+      "region": "Middle East",
+      "image": "https://media.thenextweb.com/2026/12/mohamed-alabbar-olivia-kinghorst-gitex-global-2026-gesturing.avif"
+    },
+    {
+      "source": "Japan Times",
+      "title": "Tech stocks dominate trading as Wall Street’s 23-hour day begins",
+      "summary": "Shares of Nvidia were the most active by trading value, followed by Micron Technology, Sandisk and Anthropic.",
+      "link": "https://www.japantimes.co.jp/business/2026/12/07/markets/tech-stocks-wall-street-23hour/",
+      "date": "2026-12-07T10:00:00.000Z",
+      "category": "News",
+      "region": "United States",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/thumbs/400x400/577986.jpg"
+    },
+    {
+      "source": "Japan Times",
+      "title": "Japan to revamp school curricula in response to AI, evolving labor market",
+      "summary": "Changes to subjects such as Japanese, science and social studies are designed to equip students with solid knowledge to discern information accuracy.",
+      "link": "https://www.japantimes.co.jp/news/2026/12/07/japan/japan-school-curricula-revamp/",
+      "date": "2026-12-07T09:44:00.000Z",
+      "category": "News",
+      "region": "Japan",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/thumbs/400x400/577987.jpg"
+    },
+    {
+      "source": "The Next Web",
+      "title": "UK defence AI startup Arondite raises $30M Series A led by HV",
+      "summary": "Arondite, a London defence technology company, has raised $30M in a Series A round led by HV Capital, the German investor that also backed ARX Robotics. Schroders Capital and Paladin Capital Group joined the round, along with existing inve…",
+      "link": "https://thenextweb.com/news/arondite-series-a-30m-hv-defence-ai",
+      "date": "2026-12-07T09:32:11.000Z",
+      "category": "Business & Funding",
+      "region": "Europe",
+      "image": "https://media.thenextweb.com/2026/12/arondite-cofounders-wood-panelled-wall-armchair.avif"
+    },
+    {
+      "source": "SCMP Tech",
+      "title": "AI’s cybersecurity concerns just keep on growing",
+      "summary": "DeepSeek signalled that it may no longer offer downloads of cutting-edge artificial intelligence (AI) models as it became the first Chinese AI developer to publish a formal risk-management framework amid rising global cybersecurity concern…",
+      "link": "https://www.scmp.com/plus/business/article/3377136/ais-cybersecurity-concerns-just-keep-growing",
+      "date": "2026-12-07T09:10:39.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "China",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/07/a97b30f2-1408-4e95-80de-84b5e07c6ba0_c8434fa2.jpg?itok=9WbG79PG&v=1796634630"
+    },
+    {
+      "source": "SCMP Tech",
+      "title": "South Korean call centre workers face demanding new customers: AI assistants",
+      "summary": "When Cho Mi-sun applied for a low-paying job as a customer service representative at South Korea’s Labour Ministry in 2013, she knew that she would be fielding calls from human customers. But last month, for the first time, she received a…",
+      "link": "https://www.scmp.com/week-asia/economics/article/3377134/south-korean-call-centre-workers-face-demanding-new-customers-ai-assistants",
+      "date": "2026-12-07T09:01:06.000Z",
+      "category": "News",
+      "region": "South Korea",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/07/9953c263-b91c-4cf8-ab9e-e3e3f40cdf55_2da9ab87.jpg?itok=tqm_oU9V&v=1796634063"
+    },
+    {
+      "source": "Japan Times",
+      "title": "The AI arms race has a new front: safety",
+      "summary": "Policymakers in Washington and Beijing appear to share concerns about the risk of losing control over advanced AI systems.",
+      "link": "https://www.japantimes.co.jp/commentary/2026/12/07/world/safety-ai-arms-race/",
+      "date": "2026-12-07T08:51:00.000Z",
+      "category": "News",
+      "region": "China",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/thumbs/400x400/576882.jpg"
+    },
+    {
+      "source": "LiveMint Tech",
+      "title": "Indian enterprises strong in AI architecture but lag in scaling business impact: Report",
+      "summary": "Indian enterprises have strong technological and organisational foundations for adopting agentic artificial intelligence (AI), however, they continue to face challenges in translating AI investments into measurable business outcomes, accor…",
+      "link": "https://www.livemint.com/technology/indian-enterprises-strong-in-ai-architecture-but-lag-in-scaling-business-impact-report-11796631963657.html",
+      "date": "2026-12-07T08:26:03.000Z",
+      "category": "Research",
+      "region": "India",
+      "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech4_1734536476058_1734536482186.png"
+    },
+    {
+      "source": "Hindu BusinessLine",
+      "title": "AI threats to markets are becoming real, SEBI says",
+      "summary": "SEBI’s warning follows a string of cyberattacks targeting critical infrastructure worldwide, from battery maker LG Energy Solution Ltd. to government databases and financial markets",
+      "link": "https://www.thehindubusinessline.com/markets/ai-threats-to-markets-are-becoming-real-sebi-says/article71786222.ece",
+      "date": "2026-12-07T08:24:19.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": "https://bl-i.thgim.com/public/incoming/sv5ctc/article71773312.ece/alternates/LANDSCAPE_1200/2026-11-20T145330Z_1987475542_RC2HH0ABCPJ3_RTRMADP_3_INDIA-SEBI-FOREIGN-INVESTORS.JPG"
+    },
+    {
+      "source": "SCMP Tech",
+      "title": "Asian businesses struggle to contain AI-enabled hacks as operations, listings stall",
+      "summary": "Cyberattacks are hindering operations at companies across Asia, from a South Korean battery maker halting plant operations globally to a Japanese software firm that pulled listing plans, as company defences struggle against AI-enabled hack…",
+      "link": "https://www.scmp.com/news/asia/east-asia/article/3377097/asian-businesses-struggle-contain-ai-enabled-hacks-operations-listings-stall",
+      "date": "2026-12-07T06:32:18.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "Japan",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/07/c83b0eb4-80af-41cb-837c-82145de2c54b_5a5fa05e.jpg?itok=nNv0UG9G&v=1796625126"
+    },
+    {
+      "source": "ET Tech",
+      "title": "Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption",
+      "summary": "Bitcoin, the biggest cryptocurrency by market value, was choppy in Asian hours and last up 1% at $46,994 after slumping over the weekend to $40,952.89, its lowest since January 2024. Ether was 1.8% higher at $1,466.25.",
+      "link": "https://economictimes.indiatimes.com/tech/technology/bitcoin-hovers-near-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption/articleshow/136515763.cms",
+      "date": "2026-12-07T05:22:21.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": "https://img.etimg.com/photo/msid-136515763,imgsize-1652344.cms"
+    },
+    {
+      "source": "Hindu BusinessLine",
+      "title": "Nvidia’s Huang to confront more questions as scandal deepens",
+      "summary": "Huang will head back to Washington for more questions on his role in a widening scandal that threatens to undermine his and his company’s leadership of the artificial intelligence industry — a scandal that some lawmakers say could lead to…",
+      "link": "https://www.thehindubusinessline.com/info-tech/nvidias-huang-to-confront-more-questions-as-scandal-deepens/article71785819.ece",
+      "date": "2026-12-07T05:19:11.000Z",
+      "category": "Policy & Safety",
+      "region": "United States",
+      "image": "https://bl-i.thgim.com/public/incoming/senl93/article71785865.ece/alternates/LANDSCAPE_1200/477517407.jpg"
+    },
+    {
+      "source": "Hindu BusinessLine",
+      "title": "AI's economic value will depend on business outcomes, not model capabilities: Nadella",
+      "summary": "Nadella says companies should begin with the business outcome they want to achieve, establish measurable benchmarks and select models suited to the task",
+      "link": "https://www.thehindubusinessline.com/info-tech/ais-economic-value-will-depend-on-business-outcomes-not-model-capabilities-nadella/article71785686.ece",
+      "date": "2026-12-07T04:47:00.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": "https://bl-i.thgim.com/public/incoming/aa3bug/article71215874.ece/alternates/LANDSCAPE_1200/IMG_TH_-_HEALTH-EBOLA_MI_2_1_IKDQOUG8.jpg"
+    },
+    {
+      "source": "LiveMint Tech",
+      "title": "Microsoft Copilot users face new weekly limits despite 'extensive usage' promise: What subscribers should know",
+      "summary": "Microsoft has introduced weekly usage limits for Copilot Cowork and Code for Microsoft 365 Premium and Pro subscribers in the US and Canada, effective 1 December.",
+      "link": "https://www.livemint.com/technology/tech-news/microsoft-copilot-users-face-new-weekly-limits-despite-extensive-usage-promise-what-subscribers-should-know-11796616835751.html",
+      "date": "2026-12-07T04:45:06.000Z",
+      "category": "News",
+      "region": "United States",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/07/1600x900/logo/Microsoft_1796617034649_46rI_1796617034798_s6p6_0a514dce-aad7-41d0-a588-36c4e5032307_Umr5.png"
+    },
+    {
+      "source": "Hindu BusinessLine",
+      "title": "FBI warns AI is helping hackers automate attacks on US targets",
+      "summary": "FBI said those actors were using AI-powered tools to carry out multiple stages of cyber intrusions with limited human involvement",
+      "link": "https://www.thehindubusinessline.com/info-tech/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets/article71785714.ece",
+      "date": "2026-12-07T04:36:15.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "United States",
+      "image": "https://bl-i.thgim.com/public/incoming/1uetg5/article71785781.ece/alternates/LANDSCAPE_1200/IMG_BL16_Think_digital_s_2_1_MOG8LTTN.jpg",
+      "relatedSources": [
+        {
+          "source": "Hindu BusinessLine",
+          "link": "https://www.thehindubusinessline.com/info-tech/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets/article71783090.ece"
+        }
+      ]
+    },
+    {
+      "source": "Japan Times",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "summary": "Alphabet's Google, OpenAI and Anthropic have already paused such research at the request of the U.S. agency.",
+      "link": "https://www.japantimes.co.jp/business/2026/12/07/tech/us-nsa-restrictions-ai-cryptography/",
+      "date": "2026-12-07T04:12:00.000Z",
+      "category": "Research",
+      "region": "United States",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/thumbs/400x400/577791.jpg",
+      "relatedSources": [
+        {
+          "source": "ET Tech",
+          "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/articleshow/136512785.cms"
+        }
+      ]
+    },
+    {
+      "source": "Japan Times",
+      "title": "China AI gap with U.S. likely to widen on new chip curbs, report says",
+      "summary": "China's AI sector has to work with fewer resources and lacks the developed market for paid enterprise services that the U.S. has.",
+      "link": "https://www.japantimes.co.jp/business/2026/12/07/tech/china-ai-gap-us-chip-curbs/",
+      "date": "2026-12-07T03:50:00.000Z",
+      "category": "Hardware & Infra",
+      "region": "China",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/thumbs/400x400/577874.jpg"
+    },
+    {
+      "source": "Hindu BusinessLine",
+      "title": "Clean-tech bets backfire as investors navigate AI ‘Recalibration’",
+      "summary": "The S&P Global Clean Energy Transition Index trades at about 17 times forward earnings, well below its average of 21 times over the past five years",
+      "link": "https://www.thehindubusinessline.com/economy/clean-tech-bets-backfire-as-investors-navigate-ai-recalibration/article71785667.ece",
+      "date": "2026-12-07T03:39:36.000Z",
+      "category": "Business & Funding",
+      "region": "Global",
+      "image": "https://bl-i.thgim.com/public/incoming/1jrz8g/article71745764.ece/alternates/LANDSCAPE_1200/BL22_Think_climate_invest2.jpg"
+    },
+    {
+      "source": "ET Tech",
+      "title": "Governance, not models, will be the AI moat as agents scale: Snowflake CEO Sridhar Ramaswamy",
+      "summary": "With model capabilities commoditising and the gap between open source and frontier systems narrowing, companies betting their AI strategy on proprietary model access are building on an eroding advantage, he said.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/governance-not-models-will-be-the-ai-moat-as-agents-scale-snowflake-ceo-sridhar-ramaswamy/articleshow/136513230.cms",
+      "date": "2026-12-07T03:00:10.000Z",
+      "category": "People & Leadership",
+      "region": "Global",
+      "image": "https://img.etimg.com/photo/msid-136513230,imgsize-.cms"
+    },
+    {
+      "source": "ET CIO",
+      "title": "Beyond voice recognition: Rethinking identity verification in the age of AI",
+      "summary": "Developing AI agents for customer interactions requires a strategic focus on securely managing voice recognition and identity validation. It's crucial to differentiate between speech recognition, speaker identification, authentication, and…",
+      "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/beyond-voice-recognition-rethinking-identity-verification-in-the-age-of-ai/136512840",
+      "date": "2026-12-07T02:34:28.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-2010469/136512840.cms"
+    },
+    {
+      "source": "ET Tech",
+      "title": "Taiwan working with US to investigate transshipment of AI servers to China",
+      "summary": "Taiwan is cooperating with US authorities investigating possible illegal transshipment of AI servers to China via third countries, its economy ministry said late Sunday,",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china/articleshow/136512824.cms",
+      "date": "2026-12-07T02:33:03.000Z",
+      "category": "News",
+      "region": "China",
+      "image": "https://img.etimg.com/photo/msid-136512824,imgsize-38982.cms"
+    },
+    {
+      "source": "ET Tech",
+      "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+      "summary": "The rules, effective November 19, require licences before certain advanced chips can be exported to Indonesia, Malaysia, Singapore, Thailand and Brazil - countries the US considers at higher risk of diverting chips to China.",
+      "link": "https://economictimes.indiatimes.com/tech/technology/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing/articleshow/136512663.cms",
+      "date": "2026-12-07T02:23:24.000Z",
+      "category": "Hardware & Infra",
+      "region": "China",
+      "image": "https://img.etimg.com/photo/msid-136512663,imgsize-169414.cms"
+    },
+    {
+      "source": "ET Tech",
+      "title": "OpenAI's Sam Altman says US government to oversee cryptography",
+      "summary": "OpenAI CEO Sam Altman said the US government wants to oversee the work leading artificial intelligence companies are doing on cryptography, according to a podcast posted online Sunday. The shift from the industry's apparent self-regulation…",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openais-sam-altman-says-us-government-to-oversee-cryptography/articleshow/136512463.cms",
+      "date": "2026-12-07T02:09:33.000Z",
+      "category": "People & Leadership",
+      "region": "United States",
+      "image": "https://img.etimg.com/photo/msid-136512463,imgsize-58026.cms"
+    },
     {
       "source": "SiliconANGLE",
       "title": "NSA told AI labs to halt AI-enabled encryption research as it mulls tighter restrictions",
@@ -57,16 +342,6 @@
       "category": "Research",
       "region": "Global",
       "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-07-08-46-48.png"
-    },
-    {
-      "source": "Japan Times",
-      "title": "U.S. NSA weighing restrictions on AI-powered cryptography work",
-      "summary": "Alphabet's Google, OpenAI and Anthropic already have paused AI-powered cryptography research at the request of the NSA.",
-      "link": "https://www.japantimes.co.jp/business/2026/12/07/tech/us-nsa-restrictions-ai-cryptography/",
-      "date": "2026-12-06T22:24:00.000Z",
-      "category": "Research",
-      "region": "United States",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/thumbs/400x400/577791.jpg"
     },
     {
       "source": "TechCrunch AI",
@@ -109,16 +384,6 @@
       "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Luis-Motta-chief-innovation-officer-of-Banco-Santa-Cruz-AI-Factories-2026.png"
     },
     {
-      "source": "The Next Web",
-      "title": "Todd Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang",
-      "summary": "US Attorney General Todd Blanche said on Sunday that the Justice Department has no evidence of a crime by Nvidia or its CEO, Jensen Huang. He also said the department is investigating the company, but not over any crime it may have committ…",
-      "link": "https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week",
-      "date": "2026-12-06T16:49:53.000Z",
-      "category": "People & Leadership",
-      "region": "United States",
-      "image": "https://media.thenextweb.com/2026/12/todd-blanche-attorney-general-doj-podium-remarks.avif"
-    },
-    {
       "source": "LiveMint Tech",
       "title": "China unveiled humanoid robot soldier and wolves? Visuals surface. Check its AI capabilities, features in battlefield",
       "summary": "Human-like robotic soldiers were seen alongside four-legged robotic machines in a clip released by Chinese state broadcaster CCTV's military channel. This update comes ahead of Airshow China 2026.",
@@ -127,16 +392,6 @@
       "category": "News",
       "region": "China",
       "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/217164_1796575371370_B0N8_1796575374425_5NIQ_3e363534-3004-4bf9-b75b-acb9656e6ca7_8GpA.jpg"
-    },
-    {
-      "source": "The Next Web",
-      "title": "YouTube stops paying subscription royalties for fully AI-made music",
-      "summary": "YouTube has stopped paying subscription royalties for music made entirely by AI. Fully AI-generated songs can still earn advertising money. They no longer get a share of what fans pay for YouTube Music and YouTube Premium. The company anno…",
-      "link": "https://thenextweb.com/news/youtube-ai-music-subscription-royalties-voice-detection",
-      "date": "2026-12-06T16:33:27.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://media.thenextweb.com/2026/10/theres-only-one-youtube-slide-keynote-cannes-lions-2026.avif"
     },
     {
       "source": "TechCrunch AI",
@@ -149,96 +404,6 @@
       "image": null
     },
     {
-      "source": "The Next Web",
-      "title": "Satya Nadella says AI is already capable enough for much office work",
-      "summary": "Satya Nadella says today’s AI models are already capable enough for much everyday office work. In an essay titled “The Two Frontiers of Intelligence”, Microsoft’s chief executive says companies should match their AI to what each task is wo…",
-      "link": "https://thenextweb.com/news/satya-nadella-two-frontiers-intelligence-ai-cost",
-      "date": "2026-12-06T16:24:58.000Z",
-      "category": "People & Leadership",
-      "region": "United States",
-      "image": "https://media.thenextweb.com/2026/10/satya-nadella-davos-2026-world-economic-forum.avif"
-    },
-    {
-      "source": "The Next Web",
-      "title": "AI labs agree to hire external safety auditors by 31 December",
-      "summary": "The six companies that signed the White House’s AI accord have agreed to hire external safety auditors by 31 December. SpaceX, Google, Meta, Nvidia, OpenAI, and Anthropic also set deadlines for safety teams, internal controls, and board re…",
-      "link": "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord",
-      "date": "2026-12-06T16:18:53.000Z",
-      "category": "People & Leadership",
-      "region": "United States",
-      "image": "https://media.thenextweb.com/2026/10/jay-clayton-official-portrait-odni-seal-us-flag.avif"
-    },
-    {
-      "source": "The Next Web",
-      "title": "DeepSeek may stop releasing its most powerful AI models as open weights",
-      "summary": "DeepSeek, the Chinese lab known for giving away its AI models, may stop releasing its most powerful ones as open weights. Its new safety policy, published on Thursday, holds back any model that matches the world’s leading systems in one of…",
-      "link": "https://thenextweb.com/news/deepseek-open-weights-safety-policy-frontier-models",
-      "date": "2026-12-06T15:59:26.000Z",
-      "category": "Open Source",
-      "region": "China",
-      "image": "https://media.thenextweb.com/2026/04/DeepSeek.avif"
-    },
-    {
-      "source": "The Next Web",
-      "title": "Bill Gates asks Congress to favour human jobs and vet AI before release",
-      "summary": "Bill Gates has asked the incoming US Congress to make AI its highest priority. In an open letter published on Friday, he set out seven steps for lawmakers’ first 100 days, starting in January. His list includes tax rules that favour hiring…",
-      "link": "https://thenextweb.com/news/bill-gates-congress-ai-open-letter-100-days",
-      "date": "2026-12-06T15:33:24.000Z",
-      "category": "People & Leadership",
-      "region": "United States",
-      "image": "https://media.thenextweb.com/2026/10/bill-gates-european-commission-brussels-2025.avif"
-    },
-    {
-      "source": "The Next Web",
-      "title": "Anthropic investor Jaan Tallinn tells the BBC AI training should pause",
-      "summary": "Jaan Tallinn, the Skype co-founder and an early investor in Anthropic, wants a halt on AI training. He told Laura Kuenssberg of the BBC that he expects “extinction in the next few years” if AI is not kept under human control. His warning c…",
-      "link": "https://thenextweb.com/news/tallinn-ai-training-moratorium-anthropic-pacing-nasdaq-100",
-      "date": "2026-12-06T15:25:33.000Z",
-      "category": "People & Leadership",
-      "region": "United States",
-      "image": "https://media.thenextweb.com/2026/12/anthropic-logo-phone-screen.avif"
-    },
-    {
-      "source": "The Next Web",
-      "title": "Insider used Claude to copy Danish startup Float’s code, Bloomberg says",
-      "summary": "Float, a four-person energy startup in Copenhagen, says an insider used an AI agent to take its source code and hide the activity. The agent was Anthropic’s Claude Code, which copied the codebase into the employee’s personal accounts, acco…",
-      "link": "https://thenextweb.com/news/float-claude-code-insider-codebase-theft-bloomberg",
-      "date": "2026-12-06T15:06:50.000Z",
-      "category": "News",
-      "region": "United States",
-      "image": "https://media.thenextweb.com/2026/10/claude-opus-4-8-safeguards-notice-laptop.avif"
-    },
-    {
-      "source": "The Next Web",
-      "title": "FBI warns hackers are using AI agents against government and infrastructure",
-      "summary": "Hackers are using autonomous AI tools against government, law enforcement and critical infrastructure organisations around the world, the FBI warned on Saturday. The tools automate every step, from the first scan of a target to data theft,…",
-      "link": "https://thenextweb.com/news/fbi-ai-cyberattacks-artex-government-critical-infrastructure",
-      "date": "2026-12-06T14:52:37.000Z",
-      "category": "Security & Cyber Risk",
-      "region": "Global",
-      "image": "https://media.thenextweb.com/2026/11/fbi-headquarters-j-edgar-hoover-building-washington.avif"
-    },
-    {
-      "source": "The Next Web",
-      "title": "AI labs told the NSA they could plausibly break encryption, Axios reports",
-      "summary": "Anthropic, OpenAI and, to a lesser extent, Google told the US government their AI was making far faster progress than expected on the maths that could help break encryption. Axios reported the private talks on Sunday. They began in the sum…",
-      "link": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios",
-      "date": "2026-12-06T14:40:07.000Z",
-      "category": "News",
-      "region": "United States",
-      "image": "https://media.thenextweb.com/2026/09/padlock-icons-laptop-tablet-desk.avif"
-    },
-    {
-      "source": "SCMP Tech",
-      "title": "Huge new tungsten belt could double China’s reserves vital to AI chips and weapons",
-      "summary": "Researchers in China have identified a vast, previously unknown reserve of tungsten – one of the world’s most strategically important yet overlooked metals, with applications ranging from artificial intelligence (AI) chips to advanced weap…",
-      "link": "https://www.scmp.com/news/china/science/article/3376838/huge-new-tungsten-belt-could-double-chinas-reserves-vital-ai-chips-and-weapons",
-      "date": "2026-12-06T12:00:11.000Z",
-      "category": "Research",
-      "region": "China",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/d9f187b3-0a13-4f23-bddd-171b7c2f6229_60181a86.jpg?itok=Cmk_dtcu&v=1796367932"
-    },
-    {
       "source": "Wired AI",
       "title": "Tidal Is Building a Safe Haven From AI Music Slop",
       "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
@@ -247,62 +412,6 @@
       "category": "Policy & Safety",
       "region": "Global",
       "image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg"
-    },
-    {
-      "source": "SCMP Tech",
-      "title": "KGI dismisses AI bubble fears, sees 24-fold surge in computing demand by 2030",
-      "summary": "The global artificial-intelligence boom is “far from over”, and recent sell-offs across technology and semiconductor stocks represent a sharp overreaction to near-term headwinds, according to Taiwan-headquartered brokerage KGI. In its 2027…",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3376911/kgi-dismisses-ai-bubble-fears-sees-24-fold-surge-computing-demand-2030",
-      "date": "2026-12-06T09:00:10.000Z",
-      "category": "Business & Funding",
-      "region": "Global",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/b02cb772-7995-4141-9749-2a0e3e0954d5_b30f25e9.jpg?itok=KCNI0cRy&v=1796385798"
-    },
-    {
-      "source": "Japan Times",
-      "title": "Anthropic and OpenAI find cryptography ‘weaknesses’ but rule out immediate threat",
-      "summary": "The AI giants have revealed their products' abilities to solve complicated math problems, raising concern that they could crack codes that keep everyday online activity secure.",
-      "link": "https://www.japantimes.co.jp/business/2026/12/06/tech/anthropic-openai-cryptography-weakness/",
-      "date": "2026-12-06T08:37:00.000Z",
-      "category": "News",
-      "region": "United States",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/thumbs/400x400/577764.jpg",
-      "relatedSources": [
-        {
-          "source": "TechCrunch AI",
-          "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
-        }
-      ]
-    },
-    {
-      "source": "Japan Times",
-      "title": "China’s top fund managers pivot beyond AI after painful reversal",
-      "summary": "Diversification, both within AI and beyond it, is the playbook for next year, according to four investment managers whose mainland-focused funds beat at least 90% of their peers.",
-      "link": "https://www.japantimes.co.jp/business/2026/12/06/markets/china-fund-managers-ai-reversal/",
-      "date": "2026-12-06T07:55:00.000Z",
-      "category": "Business & Funding",
-      "region": "China",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/thumbs/400x400/577763.jpg"
-    },
-    {
-      "source": "SCMP Tech",
-      "title": "Manulife, Hong Kong Baptist Hospital hit amid wave of AI cyberattacks in city",
-      "summary": "Data breaches at insurer Manulife’s Hong Kong arm and Hong Kong Baptist Hospital have heightened cybersecurity concerns in the city, where about 300 private institutions have sought government help with emergency checks of their online sys…",
-      "link": "https://www.scmp.com/news/hong-kong/article/3377007/manulife-latest-victim-ai-driven-cyberattacks-300-institutions-seek-scans",
-      "date": "2026-12-06T06:00:35.000Z",
-      "category": "Security & Cyber Risk",
-      "region": "Global",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/06/ac160465-4766-4c25-9021-624213d51ea5_31d1d480.jpg?itok=h70pXjjj&v=1796536827"
-    },
-    {
-      "source": "Hindu BusinessLine",
-      "title": "FBI warns AI is helping hackers automate attacks on US targets",
-      "summary": "The incidents involve an unclassified system used by the Central Intelligence Agency to analyse publicly available intelligence, the FBI’s National Crime Information Center and systems at the Agriculture Department",
-      "link": "https://www.thehindubusinessline.com/info-tech/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets/article71783090.ece",
-      "date": "2026-12-06T05:08:17.000Z",
-      "category": "Security & Cyber Risk",
-      "region": "United States",
-      "image": "https://bl-i.thgim.com/public/incoming/blfcpu/article71775894.ece/alternates/LANDSCAPE_1200/iStock-484264488.jpg"
     },
     {
       "source": "Hindu BusinessLine",
@@ -319,6 +428,16 @@
           "link": "https://www.livemint.com/technology/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online-11796506012784.html"
         }
       ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "date": "2026-12-05T20:22:40.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "United States",
+      "image": null
     },
     {
       "source": "TechCrunch AI",
@@ -419,26 +538,6 @@
       "category": "People & Leadership",
       "region": "United States",
       "image": "https://bl-i.thgim.com/public/incoming/xrwyfm/article71780182.ece/alternates/LANDSCAPE_1200/2026-11-30T084011Z_1287059827_RC2KNJAK1LA2_RTRMADP_3_OPENAI-INDIA-ANI.JPG"
-    },
-    {
-      "source": "Hindu BusinessLine",
-      "title": "Anthropic, OpenAI face formal EU probes over AI agent escapes, Bloomberg News reports",
-      "summary": "The EU's executive arm, the ‌European Commission, ​is planning to launch proceedings ⁠into the two companies ‌as early as this month",
-      "link": "https://www.thehindubusinessline.com/info-tech/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-bloomberg-news-reports/article71780009.ece",
-      "date": "2026-12-05T06:46:20.000Z",
-      "category": "Policy & Safety",
-      "region": "Europe",
-      "image": "https://bl-i.thgim.com/public/incoming/442rz6/article71780155.ece/alternates/LANDSCAPE_1200/2026-10-19T152045Z_185935173_RC2UFZ94H5NC_RTRMADP_3_OPENAI-SPYING-SAUDI.JPG"
-    },
-    {
-      "source": "Hindu BusinessLine",
-      "title": "Nvidia slides after OpenAI fears, slow 10-Q add to anxiety",
-      "summary": "The stock fell as much as 9.3 per cent to $136.51 in New York on Friday, marking the biggest intraday drop since Nov. 20, before the return of Jensen Huang as the company’s CEO",
-      "link": "https://www.thehindubusinessline.com/markets/nvidia-slides-after-openai-fears-slow-10-q-add-to-anxiety/article71779988.ece",
-      "date": "2026-12-05T05:56:45.000Z",
-      "category": "People & Leadership",
-      "region": "United States",
-      "image": "https://bl-i.thgim.com/public/incoming/sraqd3/article71768817.ece/alternates/LANDSCAPE_1200/2026-12-01T080508Z_471478271_RC2NFGAS318X_RTRMADP_3_NVIDIA-CEO-MEGASPEED.JPG"
     },
     {
       "source": "LiveMint Tech",
@@ -631,26 +730,6 @@
       "image": null
     },
     {
-      "source": "MediaNama",
-      "title": "Bhashini expands dialect data collection; CEO says consent mechanisms and guardrails will fall into place over time at GTS 2026",
-      "summary": "Bhashini's expansion into Indian dialects raises questions about consent, voice data privacy and the ownership of AI training datasets. The post Bhashini expands dialect data collection; CEO says consent mechanisms and guardrails will fall…",
-      "link": "https://www.medianama.com/2026/12/223-bhashini-dialect-data-collection-consent/",
-      "date": "2026-12-04T11:41:38.000Z",
-      "category": "People & Leadership",
-      "region": "India",
-      "image": null
-    },
-    {
-      "source": "MediaNama",
-      "title": "India “has not done anything” on testing AI where it is used, IIT Madras’s Ravindran says at GTS",
-      "summary": "The head of Wadhwani School of Data Science & AI at IIT Madras argued at the GTS that India \"don't really have evals in context\" and there is no testing of what happens when a model is rolled out and no benchmark for \"evaluating how well t…",
-      "link": "https://www.medianama.com/2026/12/223-india-not-done-anything-testing-ai-ravindran-gts/",
-      "date": "2026-12-04T11:01:30.000Z",
-      "category": "Research",
-      "region": "India",
-      "image": null
-    },
-    {
       "source": "Wired AI",
       "title": "AI Kids Toys Are Close to Extinction This Christmas",
       "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
@@ -691,16 +770,6 @@
       "image": "https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/master/pass/112326-AI%20Math%20Error.jpg"
     },
     {
-      "source": "MediaNama",
-      "title": "RBI issues final model risk management guidelines, with specific safeguards for agentic AI",
-      "summary": "Speaking about the finalised guidelines including the agentic AI safeguards, the RBI said \"where such tools processes, methods or systems are material to its business an RE should apply appropriate risk management and governance processes…",
-      "link": "https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai/",
-      "date": "2026-12-04T09:28:08.000Z",
-      "category": "News",
-      "region": "India",
-      "image": null
-    },
-    {
       "source": "LiveMint Tech",
       "title": "AI agents may reshape consumer internet as they move from answers to actions: Jefferies",
       "summary": "AI agents could change how consumers interact with the internet by moving beyond answering questions and recommendations to completing tasks across apps and websites, according to a report by Jefferies, which sees the technology emerging a…",
@@ -711,20 +780,14 @@
       "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech1_1734536428801_1734536438047.jpg"
     },
     {
-      "source": "Hindu BusinessLine",
-      "title": "OpenAI falls short of internal fourth-quarter revenue targets, report says",
-      "summary": "ChatGPT maker ends November at $50 billion annualised revenue, nearly 20% below outlook amid GPT-6.2 struggles",
-      "link": "https://www.thehindubusinessline.com/info-tech/openai-falls-short-of-internal-fourth-quarter-revenue-targets-report-says/article71776076.ece",
-      "date": "2026-12-04T07:11:51.000Z",
+      "source": "ET Tech",
+      "title": "OpenAI trails internal fourth-quarter revenue targets",
+      "summary": "OpenAI is falling behind internal targets it set for fourth-quarter revenue, the Wall Street Journal reported on Thursday, citing people familiar with the matter. * The ChatGPT maker",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-trails-internal-fourth-quarter-revenue-targets/articleshow/136443164.cms",
+      "date": "2026-12-04T06:32:46.000Z",
       "category": "Business & Funding",
       "region": "United States",
-      "image": "https://bl-i.thgim.com/public/incoming/oltg0z/article71763751.ece/alternates/LANDSCAPE_1200/2026-11-22T225321Z_999739579_RC29KOALBWK3_RTRMADP_3_OPENAI-SAFETY.JPG",
-      "relatedSources": [
-        {
-          "source": "ET Tech",
-          "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-trails-internal-fourth-quarter-revenue-targets/articleshow/136443164.cms"
-        }
-      ]
+      "image": "https://img.etimg.com/photo/msid-136443164,imgsize-54932.cms"
     },
     {
       "source": "ET Tech",
@@ -734,13 +797,7 @@
       "date": "2026-12-04T06:10:06.000Z",
       "category": "Security & Cyber Risk",
       "region": "Global",
-      "image": "https://img.etimg.com/photo/msid-136441815,imgsize-1321084.cms",
-      "relatedSources": [
-        {
-          "source": "Hindu BusinessLine",
-          "link": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/fear-ai-could-break-encryption-sends-investors-chasing-quantum-safe-assets/article71775884.ece"
-        }
-      ]
+      "image": "https://img.etimg.com/photo/msid-136441815,imgsize-1321084.cms"
     },
     {
       "source": "ET Tech",
@@ -753,66 +810,6 @@
       "image": "https://img.etimg.com/photo/msid-136441782,imgsize-201924.cms"
     },
     {
-      "source": "Hindu BusinessLine",
-      "title": "Anthropic to join Nasdaq 100, paving way for passive fund buying",
-      "summary": "Anthropic’s inclusion would generate more than $12 billion in demand for its shares, according to an estimate by Min Moon, an analyst at JPMorgan Chase & Co",
-      "link": "https://www.thehindubusinessline.com/info-tech/anthropic-to-join-nasdaq-100-paving-way-for-passive-fund-buying/article71775774.ece",
-      "date": "2026-12-04T04:23:36.000Z",
-      "category": "Business & Funding",
-      "region": "United States",
-      "image": "https://bl-i.thgim.com/public/incoming/ss9c5b/article71775815.ece/alternates/LANDSCAPE_1200/2026-12-04T014014Z_383538959_RC29LOAOMABC_RTRMADP_3_ANTHROPIC-IPO-INDEX.JPG"
-    },
-    {
-      "source": "ET Tech",
-      "title": "Dumbphones offer Gen Z solution to 'AI fatigue'",
-      "summary": "Charlie Capp could have any phone he wants but instead the 23-year-old has chosen a basic flip phone, joining other young Americans rejecting a high-tech society turbocharged by AI. \"I grew up being addicted to scrolling,\"in a New York par…",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/dumbphones-offer-gen-z-solution-to-ai-fatigue/articleshow/136439986.cms",
-      "date": "2026-12-04T04:17:45.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://img.etimg.com/photo/msid-136439986,imgsize-42916.cms"
-    },
-    {
-      "source": "LiveMint Tech",
-      "title": "Want to create your own video game? Google’s new AI app Pillowfort makes it easier",
-      "summary": "Google has launched Pillowfort, a Gemini 4-powered AI platform that lets users create, edit and share 2D and 3D games using text prompts and visual references. Available in India and six other countries, the tool also supports collaborativ…",
-      "link": "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html",
-      "date": "2026-12-04T03:30:58.000Z",
-      "category": "Product",
-      "region": "India",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/noise6111p_1796354931132_bIno_1796354936382_Q2Oi_86ea2049-c65a-4e39-9d59-40fcbf592518_XvKY.png"
-    },
-    {
-      "source": "ET Tech",
-      "title": "US administration officials meet with signers of AI accord",
-      "summary": "Members of the Trump administration's AI task force on Thursday met with representatives of companies that had signed on to the administration's AI accord to discuss its implementation and set dates for some control milestones, the White H…",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/us-administration-officials-meet-with-signers-of-ai-accord/articleshow/136438926.cms",
-      "date": "2026-12-04T03:22:31.000Z",
-      "category": "News",
-      "region": "United States",
-      "image": "https://img.etimg.com/photo/msid-136438926,imgsize-2440460.cms"
-    },
-    {
-      "source": "ET Tech",
-      "title": "AI startup Cognition valued at $78 billion in $3 billion funding round",
-      "summary": "AI startup Cognition said on Thursday it has raised more than $3 billion at a $78 billion valuation, more than 60% higher than the $48 billion valuation it secured in September.",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round/articleshow/136438642.cms",
-      "date": "2026-12-04T03:01:14.000Z",
-      "category": "Business & Funding",
-      "region": "Global",
-      "image": "https://img.etimg.com/photo/msid-136438642,imgsize-2440442.cms"
-    },
-    {
-      "source": "ET Tech",
-      "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
-      "summary": "It was in many ways a remarkable grilling of a man whose advanced chips are at the center of artificial intelligence technology that could transform the economy.",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/takeaways-from-a-combative-senate-hearing-for-nvidia-ceo-jensen-huang/articleshow/136438458.cms",
-      "date": "2026-12-04T02:52:19.000Z",
-      "category": "People & Leadership",
-      "region": "Global",
-      "image": "https://img.etimg.com/photo/msid-136438458,imgsize-4480117.cms"
-    },
-    {
       "source": "ET CIO",
       "title": "Beyond AI pilots: Building scalable and business-ready AI solutions",
       "summary": "As businesses increasingly embrace AI technologies, they are witnessing enhanced decision-making and streamlined operations. This transition from trial initiatives to comprehensive implementations is proving fruitful. It's vital to establi…",
@@ -821,16 +818,6 @@
       "category": "News",
       "region": "Global",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-253076/136437923.cms"
-    },
-    {
-      "source": "LiveMint Tech",
-      "title": "AI literacy emerges as top workplace skill, 82% of employers expect demand to rise by 2032: WEF",
-      "summary": "AI literacy has emerged as the most widely recognised core skill among employers, with 82 per cent expecting demand for it to increase by 2032, as businesses place greater emphasis on technology knowledge alongside creative thinking, resil…",
-      "link": "https://www.livemint.com/technology/ai-literacy-emerges-as-top-workplace-skill-82-of-employers-expect-demand-to-rise-by-2032-wef-11796350795717.html",
-      "date": "2026-12-04T02:19:55.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech3_1734536499109_1734536513984.jpg"
     },
     {
       "source": "OpenAI",
@@ -891,16 +878,6 @@
       "category": "News",
       "region": "United States",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp"
-    },
-    {
-      "source": "LiveMint Tech",
-      "title": "Britain urges firms to take action on AI encryption threat",
-      "summary": "AI-ENCRYPTION-BRITAIN:Britain urges firms to take action on AI encryption threat",
-      "link": "https://www.livemint.com/technology/britain-urges-firms-to-take-action-on-ai-encryption-threat-11796327063000.html",
-      "date": "2026-12-03T19:44:22.000Z",
-      "category": "News",
-      "region": "Europe",
-      "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech3_1734536499109_1734536513984.jpg"
     },
     {
       "source": "Ars Technica AI",
@@ -1013,16 +990,6 @@
       "image": null
     },
     {
-      "source": "ET Tech",
-      "title": "Suspected spy, China chip trail and 'willful blindness': What the closed-door Nvidia hearings have revealed",
-      "summary": "Nvidia's chief executive Jensen Huang will be questioned publicly by US senators regarding national security issues and chip diversion. Recent closed-door hearings revealed contradictions in testimonies provided by Huang and Nvidia's gener…",
-      "link": "https://economictimes.indiatimes.com/tech/technology/suspected-spy-china-chip-trail-and-willful-blindness-what-the-closed-door-nvidia-hearings-have-revealed/articleshow/136422293.cms",
-      "date": "2026-12-03T13:45:37.000Z",
-      "category": "People & Leadership",
-      "region": "China",
-      "image": "https://img.etimg.com/photo/msid-136422293,imgsize-132670.cms"
-    },
-    {
       "source": "OpenAI",
       "title": "How we measure alignment",
       "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
@@ -1051,16 +1018,6 @@
       "category": "News",
       "region": "Global",
       "image": null
-    },
-    {
-      "source": "ET Tech",
-      "title": "AI to impact up to 75% of Indian IT business by FY27-end, growth recovery likely from FY29: HSBC",
-      "summary": "Artificial intelligence (AI) is expected to affect up to 75 per cent of the business of Indian IT services companies by the end of FY27, with sector growth likely to recover to mid-single digits from FY29 as the impact of AI-led deflation…",
-      "link": "https://economictimes.indiatimes.com/tech/information-tech/ai-to-impact-up-to-75-of-indian-it-business-by-fy27-end-growth-recovery-likely-from-fy29-hsbc/articleshow/136404560.cms",
-      "date": "2026-12-03T06:18:08.000Z",
-      "category": "News",
-      "region": "India",
-      "image": "https://img.etimg.com/photo/msid-136404560,imgsize-254700.cms"
     },
     {
       "source": "Hugging Face",
@@ -1331,16 +1288,6 @@
       "category": "Enterprise & Deployment",
       "region": "Global",
       "image": null
-    },
-    {
-      "source": "ET CIO",
-      "title": "Cyber defence must operate at machine speed without losing human accountability, say security leaders at ET Tech500 2026",
-      "summary": "At The Economic Times Tech500 2026, industry leaders from Tata Digital, HDFC Bank and Godrej Enterprises Group discuss how AI-native security operations, non-human identity governance and autonomous threat response are redefining enterpris…",
-      "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/cyber-defence-must-operate-at-machine-speed-without-losing-human-accountability-say-security-leaders-at-et-tech500-2026/136317495",
-      "date": "2026-12-01T10:30:00.000Z",
-      "category": "Security & Cyber Risk",
-      "region": "India",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-63171/136317495.cms"
     },
     {
       "source": "MIT Tech Review",
@@ -1829,16 +1776,6 @@
       "image": "https://fastly.restofworld.org/uploads/2026/10/GettyImages-2300828582-sized.jpg?width=160&dpr=2&crop=1:1"
     },
     {
-      "source": "Rest of World",
-      "title": "Startups recalibrate Chinese AI for the West",
-      "summary": "A growing number of startups are editing powerful Chinese open-weight models for Western businesses that are concerned about censorship and security.",
-      "link": "https://restofworld.org/2026/western-startups-realigning-chinese-ai-models/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-      "date": "2026-11-02T11:00:00.000Z",
-      "category": "Open Source",
-      "region": "China",
-      "image": "https://fastly.restofworld.org/uploads/2026/10/illo_alignment_final.jpg?width=160&dpr=2&crop=1:1"
-    },
-    {
       "source": "The Register AI",
       "title": "India floats AI plan under which ‘The model travels to the data, rather than the data travelling to the model’",
       "summary": "Wants more local AI, without Big Tech getting open access to everything",
@@ -1887,6 +1824,26 @@
       "category": "News",
       "region": "Global",
       "image": "https://image.theregister.com/?imageId=237408&width=800"
+    },
+    {
+      "source": "MenaBytes",
+      "title": "Saudi’s Intella raises $12.5 million in Prosus-led Series A to offer AI transcription for 25+ Arabic dialects",
+      "summary": "Riyadh-headquartered AI startup Intella has raised $12.5 million in an oversubscribed Series A funding round led by Prosus, with participation from 500 Global, Wa’ed Ventures, Hala Ventures, Idrisi Ventures, and HearstLab, it announced tod…",
+      "link": "https://www.menabytes.com/intella-series-a/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=intella-series-a",
+      "date": "2025-09-07T09:50:30.000Z",
+      "category": "Business & Funding",
+      "region": "Middle East",
+      "image": null
+    },
+    {
+      "source": "MenaBytes",
+      "title": "Qatar Investment Authority backs Anthropic’s record $13 billion round as AI firm hits $183 billion valuation",
+      "summary": "Qatar Investment Authority has joined a major group of global investors in backing Anthropic’s massive $13 billion Series F funding round. The round values Anthropic at $183 billion post-money, nearly tripling its valuation from $61.5 bill…",
+      "link": "https://www.menabytes.com/anthropic-series-f/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=anthropic-series-f",
+      "date": "2025-09-02T19:04:44.000Z",
+      "category": "Business & Funding",
+      "region": "Middle East",
+      "image": null
     }
   ]
 }
