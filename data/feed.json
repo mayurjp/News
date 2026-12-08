@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T11:38:36.043Z",
-  "count": 177,
+  "updated": "2026-12-08T02:06:46.447Z",
+  "count": 183,
   "sources": [
     "OpenAI",
     "DeepMind",
@@ -45,21 +45,476 @@
     "China",
     "Europe",
     "Japan",
-    "South Korea",
     "Middle East",
     "United States",
     "Global"
   ],
   "items": [
     {
-      "source": "The Next Web",
-      "title": "Clover Security finds frontier AI models miss nearly 4 in 10 security flaws",
-      "summary": "As companies increasingly rely on AI to write and review software, security teams are facing a new question. Does paying for more powerful AI models actually result in safer code? A new study from Clover Security suggests that the answer m…",
-      "link": "https://thenextweb.com/news/clover-security-frontier-ai-models-security-flaws-cost",
-      "date": "2026-12-07T11:25:53.000Z",
+      "source": "SCMP Tech",
+      "title": "Why China plays down immediate threat from AI’s ability to crack encryption",
+      "summary": "Recent AI breakthroughs capable of exposing cracks in next-generation encryption have reportedly prompted the US to consider research curbs – even as China’s researchers and state media play down the immediate risk. Concerns over artificia…",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3377149/why-china-plays-down-immediate-threat-ais-ability-crack-encryption",
+      "date": "2026-12-08T02:00:08.000Z",
+      "category": "Research",
+      "region": "China",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/07/e038b1d4-d073-4a18-85a9-82e6633fdf4b_745d09b0.jpg?itok=w37liLRP&v=1796637250"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
+      "summary": "Microsoft Corp., Nvidia Corp., OpenAI Group PBC and Notion Labs Inc. today formed a new artificial intelligence consortium. The companies refer to the organization as the Interoperable Context working group. It will focus on easing the tas…",
+      "link": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
+      "date": "2026-12-08T01:49:28.000Z",
+      "category": "News",
+      "region": "United States",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/AI-agent.png"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "AMD buys robot testing startup Robotec.ai to push further into physical AI",
+      "summary": "Advanced Micro Devices Inc. is getting even more serious about robots, announcing today the acquisition of a Warsaw, Poland-based startup called Robotec.ai sp. z o.o. for an undisclosed price. Robotec.ai, which has also not disclosed how m…",
+      "link": "https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/",
+      "date": "2026-12-08T01:42:57.000Z",
+      "category": "Business & Funding",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-08-08-40-21.png"
+    },
+    {
+      "source": "SCMP Tech",
+      "title": "Zhuhai air show visitors get a first look at engine for Starship rival Long March-9B",
+      "summary": "China has revealed the first-stage engine section of its next-generation heavy-lift launch vehicle – a rocket designed to power the nation’s deep space ambitions to Mars and beyond. The full-scale white model is on display at the Zhuhai ai…",
+      "link": "https://www.scmp.com/news/china/military/article/3377207/zhuhai-air-show-visitors-get-first-look-huge-engine-model-long-march-9b",
+      "date": "2026-12-08T01:15:13.000Z",
+      "category": "Product",
+      "region": "China",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/00eca070-17bb-4d98-b883-616077344ada_d81cb648.jpg?itok=87BLgu9R&v=1796692504"
+    },
+    {
+      "source": "SCMP Tech",
+      "title": "The US has a kill switch for Chinese robots. Is it a self-destruct button?",
+      "summary": "Nvidia’s silicon is no stranger to geopolitical storms. Yet, almost all the attention has focused on its advanced AI chips for data centres. Far less attention has been paid to another family of Nvidia chips: Jetson, the quiet heart of the…",
+      "link": "https://www.scmp.com/news/china/science/article/3377125/us-has-kill-switch-chinese-robots-it-self-destruct-button",
+      "date": "2026-12-08T01:00:08.000Z",
+      "category": "Hardware & Infra",
+      "region": "China",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/07/88e017d0-47a0-492c-b7f7-8fa1ecaee7a1_30dbf785.jpg?itok=aKCDC0ul&v=1796632714"
+    },
+    {
+      "source": "SCMP Tech",
+      "title": "Nvidia lawyer grilled by Congress: 5 takeaways on China chip sales, Jensen Huang’s relationship",
+      "summary": "Almost a week after Nvidia’s top lawyer was questioned behind closed doors by US lawmakers, Congress on Monday released a transcript that showed him fielding questions about the chipmaker’s sales to China and the relationship company chief…",
+      "link": "https://www.scmp.com/news/us/economy-trade-business/article/3377206/nvidia-lawyer-grilled-congress-5-takeaways-china-chip-sales-jensen-huangs-relationship",
+      "date": "2026-12-08T00:47:12.000Z",
+      "category": "People & Leadership",
+      "region": "China",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/deb27e5a-2689-4c9d-bc21-1da6b84a6e21_9d2c7f11.jpg?itok=SmMYTCTJ&v=1796690822"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "date": "2026-12-07T23:21:34.000Z",
       "category": "News",
       "region": "Global",
-      "image": "https://media.thenextweb.com/2026/12/clover-security-co-founders-or-chen-alon-kollmann-office.avif"
+      "image": null
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "AI employee startup Viktor bags $100M in fresh funding",
+      "summary": "Viktor, a startup that has created an artificial intelligence employee of the same name, said today it has closed on a $100 million Series B funding round at a hefty $2 billion valuation, just 10 months after it was founded. Today’s round…",
+      "link": "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/",
+      "date": "2026-12-07T23:15:33.000Z",
+      "category": "Business & Funding",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-08-06-14-34.png"
+    },
+    {
+      "source": "NVIDIA",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside…",
+      "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "date": "2026-12-07T23:05:46.000Z",
+      "category": "News",
+      "region": "United States",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61328-rrb-2-reindustrializing-america-advanced-semiconductors_DAN16502-1-scaled.jpg"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models",
+      "summary": "Artificial intelligence training data curation startup DatologyAI Inc. today announced that it has raised $100 million in new funding at a $1 billion valuation. Along with enabling the company to scale up its customer deployments globally,…",
+      "link": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
+      "date": "2026-12-07T22:25:51.000Z",
+      "category": "Business & Funding",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/DatologyAI-SiliconANGLE-header.png"
+    },
+    {
+      "source": "NVIDIA",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle tho…",
+      "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "date": "2026-12-07T22:09:17.000Z",
+      "category": "Research",
+      "region": "Global",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-social-neurips-corp-blog-1920x1080-6014689-1.jpg"
+    },
+    {
+      "source": "The Next Web",
+      "title": "Anthropic trial finds Claude Code sparked more projects, not more papers",
+      "summary": "In a randomised trial of 960 social scientists, those given two months of free Claude Code started 14% more projects but posted or submitted no more papers after six months, and an AI grader rated their work no better. Researchers said fin…",
+      "link": "https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers",
+      "date": "2026-12-07T21:24:02.000Z",
+      "category": "Research",
+      "region": "United States",
+      "image": "https://media.thenextweb.com/2026/11/claude-website-thinking-partner-screen.avif"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "date": "2026-12-07T21:23:35.000Z",
+      "category": "Policy & Safety",
+      "region": "China",
+      "image": null
+    },
+    {
+      "source": "The Next Web",
+      "title": "Nvidia investor sues board for rehiring Jensen Huang before probe ended",
+      "summary": "An Nvidia shareholder has filed a derivative suit in Delaware claiming the board breached its duties by reinstating Jensen Huang on 23 November, before an outside investigation finished. It says directors bowed to pressure from Trump and t…",
+      "link": "https://thenextweb.com/news/nvidia-investor-sues-board-reinstating-jensen-huang-delaware",
+      "date": "2026-12-07T21:10:26.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "Global",
+      "image": "https://media.thenextweb.com/2026/11/nvidia-headquarters-santa-clara-sign-solar-canopy.avif"
+    },
+    {
+      "source": "The Next Web",
+      "title": "Alibaba’s Wan 4.0 makes 45-second AI videos, up from 30 seconds",
+      "summary": "Fal has launched Alibaba’s HappyWan, which it says is Wan 4.0 and generates up to 45 seconds of video with sound in one pass, up from Wan3.0’s 30 seconds. It takes up to 70 references and costs the same as Wan3.0. Alibaba has not published…",
+      "link": "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
+      "date": "2026-12-07T20:58:06.000Z",
+      "category": "Product",
+      "region": "China",
+      "image": "https://media.thenextweb.com/2026/10/alibaba-logo-screen.avif"
+    },
+    {
+      "source": "SCMP Tech",
+      "title": "US told Nvidia’s Jensen Huang he is not under investigation, Vance says",
+      "summary": "US Vice-President J.D. Vance said on Monday that the US government told Nvidia CEO ‌Jensen Huang that he was not under investigation. “What we said to Jensen Huang is that he was not under investigation because he’s ⁠not,” Vance told repor…",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3377195/us-told-nvidias-jensen-huang-he-not-under-investigation-vance-says",
+      "date": "2026-12-07T20:12:35.000Z",
+      "category": "People & Leadership",
+      "region": "United States",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/3f165179-9850-4089-90dc-d237c32333bb_c6978979.jpg?itok=c2bX_UKZ&v=1796674253"
+    },
+    {
+      "source": "The Next Web",
+      "title": "OpenAI, Microsoft and Nvidia’s letter lets AI memories stay private",
+      "summary": "OpenAI, Microsoft, Nvidia and Notion have published their “interoperable context” letter, committing to standards that let users move knowledge bases, skills and documents between AI agents. The letter says conversation histories and memor…",
+      "link": "https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private",
+      "date": "2026-12-07T20:03:09.000Z",
+      "category": "News",
+      "region": "United States",
+      "image": "https://media.thenextweb.com/2026/11/blue-ai-letters-blurred-textured-background.avif"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "date": "2026-12-07T20:00:00.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "The Next Web",
+      "title": "Florida’s pension sells $3.4B of stocks over AI concentration fears",
+      "summary": "Florida’s $233B state pension fund sold $3.4B of stocks at the end of October, cutting its global equity holdings by 2%, over worries about its exposure to a few AI companies. Its director says the move shielded the fund from the post-midt…",
+      "link": "https://thenextweb.com/news/florida-pension-sells-3-4b-stocks-ai-concentration-risk",
+      "date": "2026-12-07T19:26:19.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": "https://media.thenextweb.com/2026/11/ai-chip-circuit-board-concept.avif"
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+      "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+      "date": "2026-12-07T19:02:43.000Z",
+      "category": "News",
+      "region": "United States",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg"
+    },
+    {
+      "source": "The Next Web",
+      "title": "Nvidia hires Russell Reynolds to find its first chief compliance officer",
+      "summary": "Nvidia has hired Russell Reynolds Associates to find its first chief compliance officer, Bloomberg reports. The post, created on 30 November, reports to Jensen Huang and the board. A governance recruiter says candidates may doubt it will h…",
+      "link": "https://thenextweb.com/news/nvidia-russell-reynolds-chief-compliance-officer-search",
+      "date": "2026-12-07T18:40:38.000Z",
+      "category": "People & Leadership",
+      "region": "Global",
+      "image": "https://media.thenextweb.com/2026/10/nvidia-logo-3d-green-glass-icon-dark-background.avif"
+    },
+    {
+      "source": "MIT Tech Review",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly di…",
+      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "date": "2026-12-07T18:28:21.000Z",
+      "category": "Research",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "Google AI",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "date": "2026-12-07T18:00:00.000Z",
+      "category": "Product",
+      "region": "Global",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp"
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+      "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "date": "2026-12-07T17:52:54.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg"
+    },
+    {
+      "source": "LiveMint Tech",
+      "title": "Apple may change how iPhone users download apps as it explores a new App Store model for AI agents: Report",
+      "summary": "Apple is reportedly exploring a new App Store model that could bundle AI agents with existing iPhone apps. The move could allow Siri to use these agents to complete tasks for users as Apple looks to strengthen its position in the AI race.",
+      "link": "https://www.livemint.com/technology/apple-may-change-how-iphone-users-download-apps-as-it-explores-a-new-app-store-model-for-ai-agents-report-11796664398119.html",
+      "date": "2026-12-07T17:44:45.000Z",
+      "category": "News",
+      "region": "United States",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/07/1600x900/logo/App_Store_Meets_AI_Assistant_1796665218167_hUiy_1796665218377_hymF_6f660809-7bf3-4508-a3d5-b64705baf24f_uwbj.png"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "On theCUBE Pod: AWS goes all-in on AI agents as Nvidia faces mounting scrutiny",
+      "summary": "Amazon Web Services Inc. unveiled a plan at AWS re:Invent to reorient its entire cloud services around artificial intelligence agents — with security and guaranteed as central priorities. That last component is absolutely critical after fe…",
+      "link": "https://siliconangle.com/2026/12/07/amazon-reinvent-ai-security-thecubepod/",
+      "date": "2026-12-07T17:22:57.000Z",
+      "category": "News",
+      "region": "United States",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/John-Furrier-and-Dave-Vellante-theCUBE-Pod-142-1.png"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "Legal tech startup Clio launches Bench, a platform exclusively for judges",
+      "summary": "Canadian artificial intelligence legal software provider Clio today launched Bench, a new platform designed exclusively to assist judges and court staff. The company said the new platform introduces an ambient approach to preparing the pap…",
+      "link": "https://siliconangle.com/2026/12/07/legal-tech-startup-clio-launches-bench-a-platform-exclusively-for-judges/",
+      "date": "2026-12-07T16:30:47.000Z",
+      "category": "Policy & Safety",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2025/02/Designer-25.jpeg"
+    },
+    {
+      "source": "LiveMint Tech",
+      "title": "Safeguards for autonomous systems must advance alongside AI capabilities: RBI Dy Guv",
+      "summary": "Safeguards for autonomous systems must advance alongside AI capabilities: RBI Dy Guv",
+      "link": "https://www.livemint.com/technology/safeguards-for-autonomous-systems-must-advance-alongside-ai-capabilities-rbi-dy-guv-11796660404200.html",
+      "date": "2026-12-07T16:20:03.000Z",
+      "category": "News",
+      "region": "India",
+      "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech1_1734536428801_1734536438047.jpg"
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "date": "2026-12-07T16:00:39.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
+    },
+    {
+      "source": "SCMP Tech",
+      "title": "Elon Musk’s plans hit as Tesla, SpaceX merger called off over valuation deadlock",
+      "summary": "Tesla ⁠and SpaceX have abruptly called off their months-long merger talks after failing to agree on terms including valuation, dealing a blow to Elon Musk’s plans to unify his business empire and accelerate his AI ambitions. Shares of the…",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3377187/tesla-spacex-end-mega-merger-talks-over-valuation-deadlock",
+      "date": "2026-12-07T15:50:30.000Z",
+      "category": "People & Leadership",
+      "region": "Global",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/07/224397e7-cfa7-42a0-8f19-7cd05088ca85_ad56ae7e.jpg?itok=c2D9TYbg&v=1796659225",
+      "relatedSources": [
+        {
+          "source": "TechCrunch AI",
+          "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+        }
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "date": "2026-12-07T15:47:33.000Z",
+      "category": "News",
+      "region": "United States",
+      "image": null
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "Kora Security launches with $20M to build and run AI agents for security teams",
+      "summary": "Applied artificial intelligence cybersecurity startup Kora Security Ltd. formally launched today with $20 million in new funding to build and run AI agents for enterprise security teams. Founded in July, Kora offers tailored AI solutions f…",
+      "link": "https://siliconangle.com/2026/12/07/kora-security-launches-with-20m-to-build-and-run-ai-agents-for-security-teams/",
+      "date": "2026-12-07T15:00:46.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/korasecurity.jpeg"
+    },
+    {
+      "source": "Hindu BusinessLine",
+      "title": "SiMa.ai triples India footprint; to scale Bengaluru engineering and R&D hub",
+      "summary": "The India team has grown by more than eighty percent over the past year to 90 employees currently",
+      "link": "https://www.thehindubusinessline.com/info-tech/simaai-triples-india-footprint-to-scale-bengaluru-engineering-and-rd-hub/article71787898.ece",
+      "date": "2026-12-07T14:55:39.000Z",
+      "category": "News",
+      "region": "India",
+      "image": "https://bl-i.thgim.com/public/incoming/57wbpu/article71788014.ece/alternates/LANDSCAPE_1200/iStock-1468266144.jpg"
+    },
+    {
+      "source": "SCMP Tech",
+      "title": "Trump fee, China strategy, security lapses: Nvidia CEO Jensen Huang’s closed-door grilling",
+      "summary": "A 253-page transcript of Nvidia CEO Jensen Huang’s closed-door grilling by US lawmakers has added fresh fuel to congressional probes into how the country’s most valuable chipmaker navigated export controls on China. The record of the nearl…",
+      "link": "https://www.scmp.com/tech/big-tech/article/3377128/trumps-fee-china-strategy-security-lapses-inside-nvidia-ceos-closed-door-grilling",
+      "date": "2026-12-07T14:30:12.000Z",
+      "category": "People & Leadership",
+      "region": "China",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/07/66567a17-1a2c-4f26-a3c4-df31193dba10_9cba0430.jpg?itok=hBeHAsDs&v=1796633449"
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+      "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "date": "2026-12-07T14:27:44.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "Exclusive: Dashlane adds shadow AI detection as Omnix AI Advisor reaches general availability",
+      "summary": "Credential security company Dashlane Inc. today announced the general availability of Omnix AI Advisor, an artificial intelligence assistant in its Omnix platform that admins can question about credential risk in plain language. New with t…",
+      "link": "https://siliconangle.com/2026/12/07/exclusive-dashlane-adds-shadow-ai-detection-as-omnix-ai-advisor-reaches-general-availability/",
+      "date": "2026-12-07T14:00:17.000Z",
+      "category": "Product",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/dashlaneomnixaiadvisor.png"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "date": "2026-12-07T14:00:00.000Z",
+      "category": "Open Source",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "SCMP Tech",
+      "title": "Agile and stealthy: China displays confidence and strength at Zhuhai air show",
+      "summary": "China is promoting the agility, mobility and technological advances of its military equipment, with a refreshed line-up of domestically developed weapon systems. New missiles and robotic and uncrewed systems debuted at the Zhuhai air show,…",
+      "link": "https://www.scmp.com/news/china/military/article/3377170/agile-and-stealthy-china-displays-confidence-and-strength-zhuhai-air-show",
+      "date": "2026-12-07T13:30:05.000Z",
+      "category": "News",
+      "region": "China",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/07/d4ad5e97-725f-4d46-89b9-a7d17835cd58_6c7cb6a3.jpg?itok=LUWxS8FS&v=1796645322"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "Netwrix shows security teams which sensitive data their AI agents can reach",
+      "summary": "Identity and data security company Netwrix Corp. today announced new artificial intelligence agent security capabilities for its Netwrix 1Secure platform. The offering is designed to give information technology and security teams at midsiz…",
+      "link": "https://siliconangle.com/2026/12/07/netwrix-shows-security-teams-which-sensitive-data-their-ai-agents-can-reach/",
+      "date": "2026-12-07T13:00:41.000Z",
+      "category": "Product",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/netwrix.png"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "No more manual tuning: Hoid raises $7.8M to automate AI model optimization for non-Nvidia chips",
+      "summary": "Artificial intelligence model optimization startup Hoid Inc. says it’s giving developers much greater choice about what chips they can use to run their AI applications after raising $7.8 million in seed funding today. The round was led by…",
+      "link": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
+      "date": "2026-12-07T13:00:24.000Z",
+      "category": "Business & Funding",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-04-21-39-59.png"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "date": "2026-12-07T13:00:00.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "SCMP Tech",
+      "title": "Restricted, closed-source AI may be needed amid encryption concerns: MiniMax safety head",
+      "summary": "Chinese artificial intelligence developer MiniMax has begun restricting access to certain capabilities of its latest model and delayed its open-sourcing amid growing fears that AI systems could compromise the advanced encryption systems un…",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head",
+      "date": "2026-12-07T12:58:14.000Z",
+      "category": "News",
+      "region": "China",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/07/4df487f0-5462-49e1-82f3-68147bda2140_06605562.jpg?itok=xqPuTGa-&v=1796648289"
+    },
+    {
+      "source": "MediaNama",
+      "title": "CERT-In advisory calls for post-quantum encryption: How does quantum computing threaten modern encryption",
+      "summary": "In the critical-severity advisory, CERT-In asked organisations to identify cryptographic algorithms and systems that could become vulnerable to quantum computing and prepare for a transition to quantum-resistant encryption while flagging H…",
+      "link": "https://www.medianama.com/2026/12/223-cert-in-advisory-post-quantum-encryption/",
+      "date": "2026-12-07T12:22:13.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "Analytics Vidhya",
+      "title": "MCP Is Eating Your Context Window: A Hands-On Look at Code Mode",
+      "summary": "Connecting an AI agent to MCP tools is straightforward, but tool definitions can consume a surprising amount of context. Cloudflare estimates that exposing its API as individual MCP tools would require around 1.17 million tokens. With Code…",
+      "link": "https://www.analyticsvidhya.com/blog/2026/12/mcp-code-mode-context-window/",
+      "date": "2026-12-07T12:18:00.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "MediaNama",
+      "title": "IndiaAI mission to fund cancer AI Pilot testing across National Cancer Grid hospitals",
+      "summary": "IndiaAI and the National Cancer Grid will offer grants of up to Rs 50 lakh to develop and test AI tools for cancer care. Awardees retain IP rights but must share anonymised datasets for non-commercial use. The post IndiaAI mission to fund…",
+      "link": "https://www.medianama.com/2026/12/223-indiaai-cancer-ai-pilot-testing-hospitals/",
+      "date": "2026-12-07T11:44:49.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "MIT Tech Review",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday.…",
+      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "date": "2026-12-07T11:21:08.000Z",
+      "category": "People & Leadership",
+      "region": "United States",
+      "image": null
     },
     {
       "source": "LiveMint Tech",
@@ -82,26 +537,6 @@
       "image": "https://fastly.restofworld.org/uploads/2026/10/AI-Arabic-Lnaguage.jpg?width=160&dpr=2&crop=1:1"
     },
     {
-      "source": "The Next Web",
-      "title": "Alibaba Cloud will build a full-stack AI system for Emaar Properties",
-      "summary": "Alibaba Cloud will build a full-stack AI and cloud system for Emaar Properties, its chief technology officer, Dr Feifei Li, announced at the GITEX Summit in Dubai on Monday. The system is meant to run AI agents in Emaar’s day-to-day operat…",
-      "link": "https://thenextweb.com/news/alibaba-cloud-emaar-full-stack-ai-feifei-li",
-      "date": "2026-12-07T10:27:07.000Z",
-      "category": "Product",
-      "region": "China",
-      "image": "https://media.thenextweb.com/2026/12/feifei-li-john-defterios-gitex-global-2026-fireside.avif"
-    },
-    {
-      "source": "The Next Web",
-      "title": "Mohamed Alabbar says an AI agent stopped Emaar wasting €6M on new chillers",
-      "summary": "An AI agent reviewing tender documents stopped Emaar Properties from spending €6M on new chillers for a hotel it is renovating, founder Mohamed Alabbar said on Monday. The building is only 15 years old, he told the GITEX Summit in Dubai. A…",
-      "link": "https://thenextweb.com/news/mohamed-alabbar-emaar-ai-agents-gitex-2026",
-      "date": "2026-12-07T10:15:47.000Z",
-      "category": "People & Leadership",
-      "region": "Middle East",
-      "image": "https://media.thenextweb.com/2026/12/mohamed-alabbar-olivia-kinghorst-gitex-global-2026-gesturing.avif"
-    },
-    {
       "source": "Japan Times",
       "title": "Tech stocks dominate trading as Wall Street’s 23-hour day begins",
       "summary": "Shares of Nvidia were the most active by trading value, followed by Micron Technology, Sandisk and Anthropic.",
@@ -113,43 +548,13 @@
     },
     {
       "source": "Japan Times",
-      "title": "Japan to revamp school curricula in response to AI, evolving labor market",
+      "title": "Japan to revamp school curricula in response to AI and evolving labor market",
       "summary": "Changes to subjects such as Japanese, science and social studies are designed to equip students with solid knowledge to discern information accuracy.",
       "link": "https://www.japantimes.co.jp/news/2026/12/07/japan/japan-school-curricula-revamp/",
       "date": "2026-12-07T09:44:00.000Z",
       "category": "News",
       "region": "Japan",
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/thumbs/400x400/577987.jpg"
-    },
-    {
-      "source": "The Next Web",
-      "title": "UK defence AI startup Arondite raises $30M Series A led by HV",
-      "summary": "Arondite, a London defence technology company, has raised $30M in a Series A round led by HV Capital, the German investor that also backed ARX Robotics. Schroders Capital and Paladin Capital Group joined the round, along with existing inve…",
-      "link": "https://thenextweb.com/news/arondite-series-a-30m-hv-defence-ai",
-      "date": "2026-12-07T09:32:11.000Z",
-      "category": "Business & Funding",
-      "region": "Europe",
-      "image": "https://media.thenextweb.com/2026/12/arondite-cofounders-wood-panelled-wall-armchair.avif"
-    },
-    {
-      "source": "SCMP Tech",
-      "title": "AI’s cybersecurity concerns just keep on growing",
-      "summary": "DeepSeek signalled that it may no longer offer downloads of cutting-edge artificial intelligence (AI) models as it became the first Chinese AI developer to publish a formal risk-management framework amid rising global cybersecurity concern…",
-      "link": "https://www.scmp.com/plus/business/article/3377136/ais-cybersecurity-concerns-just-keep-growing",
-      "date": "2026-12-07T09:10:39.000Z",
-      "category": "Security & Cyber Risk",
-      "region": "China",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/07/a97b30f2-1408-4e95-80de-84b5e07c6ba0_c8434fa2.jpg?itok=9WbG79PG&v=1796634630"
-    },
-    {
-      "source": "SCMP Tech",
-      "title": "South Korean call centre workers face demanding new customers: AI assistants",
-      "summary": "When Cho Mi-sun applied for a low-paying job as a customer service representative at South Korea’s Labour Ministry in 2013, she knew that she would be fielding calls from human customers. But last month, for the first time, she received a…",
-      "link": "https://www.scmp.com/week-asia/economics/article/3377134/south-korean-call-centre-workers-face-demanding-new-customers-ai-assistants",
-      "date": "2026-12-07T09:01:06.000Z",
-      "category": "News",
-      "region": "South Korea",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/07/9953c263-b91c-4cf8-ab9e-e3e3f40cdf55_2da9ab87.jpg?itok=tqm_oU9V&v=1796634063"
     },
     {
       "source": "Japan Times",
@@ -180,16 +585,6 @@
       "category": "News",
       "region": "Global",
       "image": "https://bl-i.thgim.com/public/incoming/sv5ctc/article71773312.ece/alternates/LANDSCAPE_1200/2026-11-20T145330Z_1987475542_RC2HH0ABCPJ3_RTRMADP_3_INDIA-SEBI-FOREIGN-INVESTORS.JPG"
-    },
-    {
-      "source": "SCMP Tech",
-      "title": "Asian businesses struggle to contain AI-enabled hacks as operations, listings stall",
-      "summary": "Cyberattacks are hindering operations at companies across Asia, from a South Korean battery maker halting plant operations globally to a Japanese software firm that pulled listing plans, as company defences struggle against AI-enabled hack…",
-      "link": "https://www.scmp.com/news/asia/east-asia/article/3377097/asian-businesses-struggle-contain-ai-enabled-hacks-operations-listings-stall",
-      "date": "2026-12-07T06:32:18.000Z",
-      "category": "Security & Cyber Risk",
-      "region": "Japan",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/07/c83b0eb4-80af-41cb-837c-82145de2c54b_5a5fa05e.jpg?itok=nNv0UG9G&v=1796625126"
     },
     {
       "source": "ET Tech",
@@ -248,32 +643,6 @@
       ]
     },
     {
-      "source": "Japan Times",
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "summary": "Alphabet's Google, OpenAI and Anthropic have already paused such research at the request of the U.S. agency.",
-      "link": "https://www.japantimes.co.jp/business/2026/12/07/tech/us-nsa-restrictions-ai-cryptography/",
-      "date": "2026-12-07T04:12:00.000Z",
-      "category": "Research",
-      "region": "United States",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/thumbs/400x400/577791.jpg",
-      "relatedSources": [
-        {
-          "source": "ET Tech",
-          "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/articleshow/136512785.cms"
-        }
-      ]
-    },
-    {
-      "source": "Japan Times",
-      "title": "China AI gap with U.S. likely to widen on new chip curbs, report says",
-      "summary": "China's AI sector has to work with fewer resources and lacks the developed market for paid enterprise services that the U.S. has.",
-      "link": "https://www.japantimes.co.jp/business/2026/12/07/tech/china-ai-gap-us-chip-curbs/",
-      "date": "2026-12-07T03:50:00.000Z",
-      "category": "Hardware & Infra",
-      "region": "China",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/thumbs/400x400/577874.jpg"
-    },
-    {
       "source": "Hindu BusinessLine",
       "title": "Clean-tech bets backfire as investors navigate AI ‘Recalibration’",
       "summary": "The S&P Global Clean Energy Transition Index trades at about 17 times forward earnings, well below its average of 21 times over the past five years",
@@ -315,6 +684,16 @@
     },
     {
       "source": "ET Tech",
+      "title": "US NSA weighing restrictions on AI-powered cryptography work",
+      "summary": "The potential rules include requiring US government-issued security clearances for sensitive cryptography work by people in the AI industry and steps to limit the ability of commercial AI users to find weaknesses in cryptographic algorithm…",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/articleshow/136512785.cms",
+      "date": "2026-12-07T02:30:09.000Z",
+      "category": "Research",
+      "region": "United States",
+      "image": "https://img.etimg.com/photo/msid-136512785,imgsize-173322.cms"
+    },
+    {
+      "source": "ET Tech",
       "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
       "summary": "The rules, effective November 19, require licences before certain advanced chips can be exported to Indonesia, Malaysia, Singapore, Thailand and Brazil - countries the US considers at higher risk of diverting chips to China.",
       "link": "https://economictimes.indiatimes.com/tech/technology/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing/articleshow/136512663.cms",
@@ -334,14 +713,14 @@
       "image": "https://img.etimg.com/photo/msid-136512463,imgsize-58026.cms"
     },
     {
-      "source": "SiliconANGLE",
-      "title": "NSA told AI labs to halt AI-enabled encryption research as it mulls tighter restrictions",
-      "summary": "The U.S. National Security Agency is mulling the possibility of imposing strict controls on artificial intelligence frontier labs’ research into cryptography standards amid rising concerns that advanced models may soon crack the encryption…",
-      "link": "https://siliconangle.com/2026/12/06/nsa-told-ai-labs-to-halt-ai-enabled-encryption-research-as-it-mulls-tighter-restrictions/",
-      "date": "2026-12-07T01:47:37.000Z",
-      "category": "Research",
+      "source": "Hugging Face",
+      "title": "Harness Adapters for All, Now!",
+      "summary": "",
+      "link": "https://huggingface.co/blog/harness-adapters-for-all",
+      "date": "2026-12-07T00:00:00.000Z",
+      "category": "News",
       "region": "Global",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-07-08-46-48.png"
+      "image": null
     },
     {
       "source": "TechCrunch AI",
@@ -355,7 +734,7 @@
     },
     {
       "source": "TechCrunch AI",
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
       "summary": "This was probably inevitable.",
       "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
       "date": "2026-12-06T21:03:40.000Z",
@@ -374,16 +753,6 @@
       "image": null
     },
     {
-      "source": "SiliconANGLE",
-      "title": "Beyond AI experimentation: Banco Santa Cruz maps its agentic future",
-      "summary": "One of the Dominican Republic’s largest and fastest-growing private banks is preparing to expand its use of AI. Banco Santa Cruz is taking an incremental approach to adoption, ensuring the necessary controls for data security and privacy a…",
-      "link": "https://siliconangle.com/2026/12/06/ai-journey-banco-santa-cruz-thecube-aifactoriesdatacenters/",
-      "date": "2026-12-06T20:11:06.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Luis-Motta-chief-innovation-officer-of-Banco-Santa-Cruz-AI-Factories-2026.png"
-    },
-    {
       "source": "LiveMint Tech",
       "title": "China unveiled humanoid robot soldier and wolves? Visuals surface. Check its AI capabilities, features in battlefield",
       "summary": "Human-like robotic soldiers were seen alongside four-legged robotic machines in a clip released by Chinese state broadcaster CCTV's military channel. This update comes ahead of Airshow China 2026.",
@@ -392,16 +761,6 @@
       "category": "News",
       "region": "China",
       "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/217164_1796575371370_B0N8_1796575374425_5NIQ_3e363534-3004-4bf9-b75b-acb9656e6ca7_8GpA.jpg"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "date": "2026-12-06T16:32:36.000Z",
-      "category": "People & Leadership",
-      "region": "Global",
-      "image": null
     },
     {
       "source": "Wired AI",
@@ -428,56 +787,6 @@
           "link": "https://www.livemint.com/technology/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online-11796506012784.html"
         }
       ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "date": "2026-12-05T20:22:40.000Z",
-      "category": "Security & Cyber Risk",
-      "region": "United States",
-      "image": null
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "date": "2026-12-05T18:51:03.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": null
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "AWS and the economics of expertise",
-      "summary": "Artificial intelligence agents are a new kind of computing element – adaptive where traditional applications are deterministic. They already deliver value for self-contained tasks. But deploying them across the complex, cross-functional wo…",
-      "link": "https://siliconangle.com/2026/12/05/aws-and-the-economics-of-expertise/",
-      "date": "2026-12-05T17:49:27.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/335_Breaking-Analysis_AWS-and-the-economics-of-expertise.pptx_.jpg"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Jensen Huang does not recall",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "date": "2026-12-05T16:45:11.000Z",
-      "category": "People & Leadership",
-      "region": "Global",
-      "image": null
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "Cloud 2.0 builds AI primitives as agents become developers",
-      "summary": "The arrival of cloud 2.0 is following the script of the first public cloud era, with developers driving adoption, security acting as the gating issue and a new class of startups building on top of Amazon Web Services Inc. But this time, th…",
-      "link": "https://siliconangle.com/2026/12/05/cloud-2-builds-ai-primitives-agents-become-developers-awsreinvent/",
-      "date": "2026-12-05T14:28:41.000Z",
-      "category": "News",
-      "region": "United States",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/image3-scaled.png"
     },
     {
       "source": "Wired AI",
@@ -530,16 +839,6 @@
       "image": "https://bl-i.thgim.com/public/incoming/jzkebw/article71780215.ece/alternates/LANDSCAPE_1200/2026-12-03T184138Z_1613025756_RC2I0PAWC9CE_RTRMADP_3_NVIDIA-CEO-CONGRESS.JPG"
     },
     {
-      "source": "Hindu BusinessLine",
-      "title": "OpenAI tells staff to target revenue as ‘North Star’ before IPO",
-      "summary": "OpenAI President Greg Brockman says the company will shift away from centering user numbers as its most important metric in the lead-up to the IPO",
-      "link": "https://www.thehindubusinessline.com/info-tech/openai-tells-staff-to-target-revenue-as-north-star-before-ipo/article71780012.ece",
-      "date": "2026-12-05T07:02:46.000Z",
-      "category": "People & Leadership",
-      "region": "United States",
-      "image": "https://bl-i.thgim.com/public/incoming/xrwyfm/article71780182.ece/alternates/LANDSCAPE_1200/2026-11-30T084011Z_1287059827_RC2KNJAK1LA2_RTRMADP_3_OPENAI-INDIA-ANI.JPG"
-    },
-    {
       "source": "LiveMint Tech",
       "title": "Bill Gates calls AI “replacement for human cognition”, warns US, China firms crossing “dangerous” thresholds",
       "summary": "Microsoft co-founder Bill Gates has cautioned against the risks of the intensifying global artificial intelligence (AI) race, warning that companies in the United States and China are crossing dangerous technological thresholds and describ…",
@@ -560,66 +859,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-137812/136469135.cms"
     },
     {
-      "source": "TechCrunch AI",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "date": "2026-12-05T01:29:08.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": null
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "date": "2026-12-05T00:14:47.000Z",
-      "category": "Business & Funding",
-      "region": "United States",
-      "image": null
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "F5 to acquire AI agent security specialist Zenity for $700M",
-      "summary": "F5 Inc. is buying Zenity Ltd., a startup that helps enterprises prevent their artificial intelligence agents from misusing business data. The companies stated on Thursday that the deal is worth about $700 million. According to CTech, that’…",
-      "link": "https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/",
-      "date": "2026-12-04T23:46:31.000Z",
-      "category": "Business & Funding",
-      "region": "Global",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/F5.png"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "date": "2026-12-04T22:07:35.000Z",
-      "category": "Business & Funding",
-      "region": "Global",
-      "image": null
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "Cloud cost management turns into a GPU capacity problem",
-      "summary": "Cloud cost management used to mean trimming idle instances and negotiating discounts. Now, artificial intelligence has turned it into a high-stakes wager, as companies sign multiyear deals for graphics processing units and tokens tied to t…",
-      "link": "https://siliconangle.com/2026/12/04/new-price-gpu-access-two-year-terms-upfront-awsreinvent/",
-      "date": "2026-12-04T21:44:40.000Z",
-      "category": "Hardware & Infra",
-      "region": "Global",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/IMG_8892-scaled-e1796420439246.jpg"
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "Nvidia, OpenAI earnings revelations send tech stocks lower",
-      "summary": "A pair of reports about Nvidia Corp. and OpenAI Group PBC set off a broad selloff in tech stocks today. The chipmaker’s shares dropped almost 8% after sources told Semafor that it will “likely” miss a key regulatory deadline. According to…",
-      "link": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/",
-      "date": "2026-12-04T21:19:50.000Z",
-      "category": "Policy & Safety",
-      "region": "United States",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Nvidia-1.png"
-    },
-    {
       "source": "Ars Technica AI",
       "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
       "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
@@ -628,26 +867,6 @@
       "category": "People & Leadership",
       "region": "Global",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg"
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "Ars Live: How to make sure AI benefits society",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "date": "2026-12-04T19:48:39.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "Post-quantum encryption upgrades could fall to cloud AI agents",
-      "summary": "Warnings that artificial intelligence could weaken today’s cryptography have turned post-quantum encryption from a long-range planning item into an urgent engineering job. The hard part is less the new math than the sheer number of systems…",
-      "link": "https://siliconangle.com/2026/12/04/post-quantum-encryption-upgrades-could-fall-cloud-ai-agents-awsreinvent/",
-      "date": "2026-12-04T19:41:45.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Jeff-Wang-Clean.jpg"
     },
     {
       "source": "The Register AI",
@@ -678,26 +897,6 @@
       "category": "News",
       "region": "Global",
       "image": null
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "How AI and emerging applications are reshaping enterprise software procurement: Inside the AWS Marketplace Series",
-      "summary": "The AWS Marketplace, where companies can find and deploy solutions from Amazon Web Services Inc. partners, also offers a roadmap for where software growth is headed. When AWS added an AI agents and tools section to Marketplace in July 2025…",
-      "link": "https://siliconangle.com/2026/12/04/software-growth-aws-marketplace-thecube-awsmarketplaceseries/",
-      "date": "2026-12-04T15:10:15.000Z",
-      "category": "Enterprise & Deployment",
-      "region": "United States",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/09/AWS-Marketplace-Series.jpg"
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "AWS reinvents the cloud for its newest customers: AI agents",
-      "summary": "Amazon has been seen, sometimes correctly, as falling behind as OpenAI, Anthropic and even closer rivals such as Google stole a march on generative artificial intelligence a few years ago. Now it’s trying to remedy that situation. At Amazo…",
-      "link": "https://siliconangle.com/2026/12/04/aws-reinvents-the-cloud-for-its-newest-customers-ai-agents/",
-      "date": "2026-12-04T15:00:49.000Z",
-      "category": "News",
-      "region": "United States",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/RIV26_D3_GarmanKeynote_3601a-scaled.jpg"
     },
     {
       "source": "ET Tech",
@@ -750,16 +949,6 @@
       "image": "https://fastly.restofworld.org/uploads/2026/12/iStock-899221772-ai-modified-0254ea59-5038-49fb-be78-152c8b8e73ed-2-scaled.jpg?width=160&dpr=2&crop=1:1"
     },
     {
-      "source": "LiveMint Tech",
-      "title": "DoorDash data breach: Hackers use AI tools to steal customer names, phone numbers and delivery addresses",
-      "summary": "DoorDash has confirmed a data breach in which hackers allegedly used AI tools to access customer names, email addresses, phone numbers and delivery locations across the US, Canada, Australia and New Zealand.",
-      "link": "https://www.livemint.com/technology/tech-news/doordash-data-breach-hackers-use-ai-tools-to-steal-customer-names-phone-numbers-and-delivery-addresses-11796381271576.html",
-      "date": "2026-12-04T10:52:24.000Z",
-      "category": "Security & Cyber Risk",
-      "region": "United States",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/DASH-FORWARD-32_1796381438197_ovfc_1796381449332_jOVG_b3af18a7-e74f-4e53-82fa-388109db4d45_NlCk.jpg"
-    },
-    {
       "source": "Wired AI",
       "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
       "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
@@ -768,16 +957,6 @@
       "category": "Research",
       "region": "Global",
       "image": "https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/master/pass/112326-AI%20Math%20Error.jpg"
-    },
-    {
-      "source": "LiveMint Tech",
-      "title": "AI agents may reshape consumer internet as they move from answers to actions: Jefferies",
-      "summary": "AI agents could change how consumers interact with the internet by moving beyond answering questions and recommendations to completing tasks across apps and websites, according to a report by Jefferies, which sees the technology emerging a…",
-      "link": "https://www.livemint.com/technology/ai-agents-may-reshape-consumer-internet-as-they-move-from-answers-to-actions-jefferies-11796372402474.html",
-      "date": "2026-12-04T08:20:02.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech1_1734536428801_1734536438047.jpg"
     },
     {
       "source": "ET Tech",
@@ -1190,16 +1369,6 @@
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-scaled.jpg"
     },
     {
-      "source": "NVIDIA",
-      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-      "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, laun…",
-      "link": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-      "date": "2026-12-01T22:12:59.000Z",
-      "category": "Hardware & Infra",
-      "region": "United States",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36307-scaled.jpg"
-    },
-    {
       "source": "Ars Technica AI",
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
       "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
@@ -1208,16 +1377,6 @@
       "category": "Research",
       "region": "United States",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg"
-    },
-    {
-      "source": "NVIDIA",
-      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-      "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and…",
-      "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-      "date": "2026-12-01T18:00:22.000Z",
-      "category": "News",
-      "region": "United States",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/logo-lockup-press-aws-1920x1080-1.jpg"
     },
     {
       "source": "DeepMind",
@@ -1380,26 +1539,6 @@
       "image": null
     },
     {
-      "source": "Ars Technica AI",
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-      "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "date": "2026-11-30T22:07:30.000Z",
-      "category": "News",
-      "region": "China",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg"
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "date": "2026-11-30T20:13:36.000Z",
-      "category": "News",
-      "region": "United States",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg"
-    },
-    {
       "source": "MIT Tech Review",
       "title": "AI has helped crack the No. 1 problem in math. What now?",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the Un…",
@@ -1408,16 +1547,6 @@
       "category": "Research",
       "region": "Europe",
       "image": null
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-      "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-      "date": "2026-11-30T17:22:08.000Z",
-      "category": "News",
-      "region": "United States",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg"
     },
     {
       "source": "Google AI",
@@ -1460,42 +1589,12 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp"
     },
     {
-      "source": "Hugging Face",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "summary": "",
-      "link": "https://huggingface.co/blog/nvidia/autofa",
-      "date": "2026-11-30T13:56:10.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": null
-    },
-    {
-      "source": "MIT Tech Review",
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot…",
-      "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "date": "2026-11-30T13:00:00.000Z",
-      "category": "People & Leadership",
-      "region": "Europe",
-      "image": null
-    },
-    {
       "source": "Analytics Vidhya",
       "title": "Top 10 GitHub Repositories Trending in November 2026",
       "summary": "November 2026 was another big month for open-source AI. But the attention wasn’t limited to new language models. Developers were increasingly interested in tools that help AI agents work independently, manage coding tasks, and operate with…",
       "link": "https://www.analyticsvidhya.com/blog/2026/11/top-github-repositories-november-2026/",
       "date": "2026-11-30T12:15:00.000Z",
       "category": "Open Source",
-      "region": "Global",
-      "image": null
-    },
-    {
-      "source": "MIT Tech Review",
-      "title": "AI learns from us. How can we learn from AI?",
-      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and t…",
-      "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "date": "2026-11-30T10:00:00.000Z",
-      "category": "News",
       "region": "Global",
       "image": null
     },
@@ -1610,16 +1709,6 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Dialogues.max-600x600.format-webp.webp"
     },
     {
-      "source": "Analytics Vidhya",
-      "title": "Gemini 4 Neon Review: Benchmarks, Pricing, and Performance",
-      "summary": "Can an AI model write working code and still miscount a simple beep? Google’s Gemini 4 Neon targets demanding work, from coding to finding answers across files, but our tests revealed an interesting gap between handling complexity and gett…",
-      "link": "https://www.analyticsvidhya.com/blog/2026/11/gemini-4-neon-review/",
-      "date": "2026-11-19T11:38:43.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": null
-    },
-    {
       "source": "Rest of World",
       "title": "AI isn’t replacing your job. It’s turning it into low-paid gig work",
       "summary": "Platform companies are luring doctors, lawyers, and Ph.D.s with top rates, but then use the same tactics of pay cuts and sudden ghosting that have plagued global data workers.",
@@ -1654,16 +1743,6 @@
       "category": "Product",
       "region": "Global",
       "image": null
-    },
-    {
-      "source": "Google AI",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "date": "2026-11-18T17:00:00.000Z",
-      "category": "Product",
-      "region": "Global",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp"
     },
     {
       "source": "The Register AI",
@@ -1824,26 +1903,6 @@
       "category": "News",
       "region": "Global",
       "image": "https://image.theregister.com/?imageId=237408&width=800"
-    },
-    {
-      "source": "MenaBytes",
-      "title": "Saudi’s Intella raises $12.5 million in Prosus-led Series A to offer AI transcription for 25+ Arabic dialects",
-      "summary": "Riyadh-headquartered AI startup Intella has raised $12.5 million in an oversubscribed Series A funding round led by Prosus, with participation from 500 Global, Wa’ed Ventures, Hala Ventures, Idrisi Ventures, and HearstLab, it announced tod…",
-      "link": "https://www.menabytes.com/intella-series-a/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=intella-series-a",
-      "date": "2025-09-07T09:50:30.000Z",
-      "category": "Business & Funding",
-      "region": "Middle East",
-      "image": null
-    },
-    {
-      "source": "MenaBytes",
-      "title": "Qatar Investment Authority backs Anthropic’s record $13 billion round as AI firm hits $183 billion valuation",
-      "summary": "Qatar Investment Authority has joined a major group of global investors in backing Anthropic’s massive $13 billion Series F funding round. The round values Anthropic at $183 billion post-money, nearly tripling its valuation from $61.5 bill…",
-      "link": "https://www.menabytes.com/anthropic-series-f/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=anthropic-series-f",
-      "date": "2025-09-02T19:04:44.000Z",
-      "category": "Business & Funding",
-      "region": "Middle East",
-      "image": null
     }
   ]
 }
