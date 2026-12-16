@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T06:35:40.285Z",
-  "count": 187,
+  "updated": "2026-12-16T17:59:19.859Z",
+  "count": 185,
   "sources": [
     "OpenAI",
     "DeepMind",
@@ -51,6 +51,412 @@
   ],
   "items": [
     {
+      "source": "Ars Technica AI",
+      "title": "Google will pay $1B FTC settlement, let kids opt out of AI in schools",
+      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "date": "2026-12-16T17:49:10.000Z",
+      "category": "Policy & Safety",
+      "region": "Global",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
+      "relatedSources": [
+        {
+          "source": "The Next Web",
+          "link": "https://thenextweb.com/news/google-1b-ftc-coppa-settlement-schools-ai-search-gemini"
+        },
+        {
+          "source": "TechCrunch AI",
+          "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+        }
+      ]
+    },
+    {
+      "source": "The Next Web",
+      "title": "Ramp raises $3B at $78B as it opens up its in-house AI tools",
+      "summary": "Ramp has raised $3B at a $78B valuation, led by Coatue with Thrive Capital, Founders Fund and TPG as co-leads. It is Ramp’s third round of 2026, after $44B in June and $60B in October. The company expects more than $2.5B in annualised reve…",
+      "link": "https://thenextweb.com/news/ramp-3b-78b-valuation-coatue-ai-tools",
+      "date": "2026-12-16T17:31:01.000Z",
+      "category": "Business & Funding",
+      "region": "Global",
+      "image": "https://media.thenextweb.com/2026/10/ai-chip-brain-inside-light-bulb-purple-background.avif"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "Flox takes on the growing software maintenance problem in the age of AI",
+      "summary": "Software supply chain automation startup FloxDev Inc. today announced the general availability of Flox Enterprise, a platform that automates software maintenance from the open-source libraries applications depend on to the environments whe…",
+      "link": "https://siliconangle.com/2026/12/16/flox-takes-on-the-growing-software-maintenance-problem-in-the-age-of-ai/",
+      "date": "2026-12-16T17:00:55.000Z",
+      "category": "Open Source",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2025/04/shadowy-AI-agents-hovering-around-a-human-employee-working-at-a-keyboard-and-a-computer-screen-abstr.jpeg"
+    },
+    {
+      "source": "The Next Web",
+      "title": "Anthropic in talks to borrow $17B to buy Nvidia chips, Bloomberg says",
+      "summary": "Anthropic is in talks with lenders to raise about $17B to buy Nvidia chips, Bloomberg reported. Goldman Sachs, Apollo and Blackstone are in talks to arrange it. It would be the first deal from the $500B financing partnership Nvidia announc…",
+      "link": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone",
+      "date": "2026-12-16T16:53:36.000Z",
+      "category": "Business & Funding",
+      "region": "United States",
+      "image": "https://media.thenextweb.com/2026/10/dario-amodei-anthropic-logo-phone-screen.avif"
+    },
+    {
+      "source": "The Next Web",
+      "title": "OpenAI says big websites now block its ChatGPT agents half as often",
+      "summary": "OpenAI says it more than halved bot-blocking of its ChatGPT agents across the top 1,000 websites in a few weeks in November, Bloomberg reported. It is working on ways to show sites that an agent acts for a real ChatGPT user, and is in talk…",
+      "link": "https://thenextweb.com/news/openai-chatgpt-agents-website-bot-blocking-halved",
+      "date": "2026-12-16T16:38:59.000Z",
+      "category": "News",
+      "region": "United States",
+      "image": "https://media.thenextweb.com/2026/10/openai-about-page-laptop-screen-close-up.avif"
+    },
+    {
+      "source": "Hindu BusinessLine",
+      "title": "Cost can be a challenge in full AI-driven video generation: Animaker CEO",
+      "summary": "CEO RS Raghavan says Agent Max brings basic animated video cost down to $1-2; firm eyes 10-15 per cent topline growth in 2026",
+      "link": "https://www.thehindubusinessline.com/info-tech/cost-can-be-a-challenge-in-full-ai-driven-video-generation-animaker-ceo/article71823410.ece",
+      "date": "2026-12-16T16:35:18.000Z",
+      "category": "People & Leadership",
+      "region": "Global",
+      "image": "https://bl-i.thgim.com/public/todays-paper/tp-others/37vp5d/article71740129.ece/alternates/LANDSCAPE_1200/As-investors-baGICGRFHFP.4.jpg.jpg"
+    },
+    {
+      "source": "The Next Web",
+      "title": "Seedance now makes 75% of studios’ AI video on Magnific, data chief says",
+      "summary": "Film and TV studios on Magnific moved most of their AI video work to ByteDance’s Seedance this year. The model fits the way they edit, Magnific’s chief data officer Mario López told TNW. Seedance’s share of those studios’ video generations…",
+      "link": "https://thenextweb.com/news/magnific-seedance-studios-ai-video-mario-lopez",
+      "date": "2026-12-16T16:02:57.000Z",
+      "category": "News",
+      "region": "China",
+      "image": "https://media.thenextweb.com/2026/12/mario-lopez-magnific-chief-data-officer-landscape.avif"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "Eightfold AI launches workforce intelligence that puts enterprise skill and talent knowledge to work",
+      "summary": "Eightfold AI Inc., the developer of an artificial intelligence-powered workforce talent management system, today announced the launch of Workforce Intelligence, the next iteration of its platform that brings together talent intelligence, A…",
+      "link": "https://siliconangle.com/2026/12/16/eightfold-ai-launches-workforce-intelligence-that-puts-enterprise-skill-and-talent-knowledge-to-work/",
+      "date": "2026-12-16T16:00:59.000Z",
+      "category": "Product",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2025/10/Human-office-workers-sitting-at-desks-across-from-mostly-human-ghostly-AI-agents-working-together-th-2.jpeg"
+    },
+    {
+      "source": "DeepMind",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "date": "2026-12-16T16:00:35.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "Global",
+      "image": null,
+      "relatedSources": [
+        {
+          "source": "Google AI",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        }
+      ]
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices",
+      "summary": "Artificial intelligence agents are absolute wizards when it comes to using a computer. They can whip up the codebase for almost any kind of business application, they can automate invoice processing workflows, draft emails and fill in Exce…",
+      "link": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/",
+      "date": "2026-12-16T16:00:10.000Z",
+      "category": "News",
+      "region": "United States",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-16-08-47-46.png"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "date": "2026-12-16T15:54:58.000Z",
+      "category": "Business & Funding",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "The Next Web",
+      "title": "Anthropic, OpenAI, and Meta expose Russian war recruitment scheme",
+      "summary": "Anthropic, OpenAI, and Meta say they have each disrupted parts of a Russian operation that used recruit All three companies trace the scheme to Skala Technologies LLC, a Moscow software company that Anthropic calls a front for military rec…",
+      "link": "https://thenextweb.com/news/anthropic-openai-and-meta-expose-russian-war-recruitment-scheme",
+      "date": "2026-12-16T15:37:19.000Z",
+      "category": "News",
+      "region": "United States",
+      "image": "https://media.thenextweb.com/2026/12/ukraine-soldier-destroyed-building-kyiv.avif"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "date": "2026-12-16T15:34:04.000Z",
+      "category": "News",
+      "region": "United States",
+      "image": null
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "British AI firm Macrocosmos trains 30B-parameter model using only off-peak GPU capacity",
+      "summary": "European decentralized artificial intelligence research lab Macrocosmos Ltd. announced today that it collaborated with AI cloud company Verda Cloud Oy on a pilot to train a 30-billion-parameter AI model using only Verda’s idle off-peak cap…",
+      "link": "https://siliconangle.com/2026/12/16/british-ai-firm-macrocosmos-trains-30b-parameter-model-using-only-off-peak-gpu-capacity/",
+      "date": "2026-12-16T15:00:25.000Z",
+      "category": "Business & Funding",
+      "region": "Europe",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2024/10/Designer-4.jpeg"
+    },
+    {
+      "source": "SCMP Tech",
+      "title": "‘I don’t drink iced milk tea’: Alice Mak debunks AI images of her dining alone",
+      "summary": "A solo meal that never happened has prompted a clarification from Hong Kong’s home and youth affairs chief, who urged the public to be on guard against convincing artificial intelligence-generated images. In a social media post on Wednesda…",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3378368/i-dont-drink-iced-milk-tea-alice-mak-debunks-ai-images-her-dining-alone",
+      "date": "2026-12-16T14:56:18.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/d471a727-cbb4-4e82-9799-efc7bc2ec212_a3856734.jpg?itok=fTmmDiYr&v=1797432816"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "WitnessAI launches model to spot when people or AI agents break company policy",
+      "summary": "Artificial intelligence security startup WitnessAI Inc. today launched Witness Intent, a language model that works out what people and AI agents are trying to do so that companies can block behavior that breaks their policies. With the new…",
+      "link": "https://siliconangle.com/2026/12/16/witnessai-launches-model-to-spot-when-people-or-ai-agents-break-company-policy/",
+      "date": "2026-12-16T14:00:58.000Z",
+      "category": "Product",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/witnessai.png"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "Exclusive: Elastio launches Pursuit to find attackers who got in before the patch",
+      "summary": "Ransomware recovery company Elastio Software Inc. today launched Elastio Pursuit, a new offering that uses artificial intelligence agents to investigate whether attackers are already inside a company’s critical systems. With Pursuit, Elast…",
+      "link": "https://siliconangle.com/2026/12/16/exclusive-elastio-launches-pursuit-to-find-attackers-who-got-in-before-the-patch/",
+      "date": "2026-12-16T14:00:39.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/elastiopursuit.png"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "Metacognition puts robotic AI to the test with a new multitasking benchmark",
+      "summary": "The robotics industry has spent billions of dollars figuring out how to get robots to do things, but a big part of artificial intelligence safety is rooted in understanding what not to do and what to do instead. Physical artificial intelli…",
+      "link": "https://siliconangle.com/2026/12/16/metacognition-puts-robotic-ai-to-the-test-with-a-new-multitasking-benchmark/",
+      "date": "2026-12-16T14:00:02.000Z",
+      "category": "Research",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2025/08/A-robotic-arm-in-a-bedroom-setting-picking-up-a-piece-of-laundry-to-fold-it-on-a-bed-with-what-appea.jpeg"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "date": "2026-12-16T14:00:00.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "MIT Tech Review",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by th…",
+      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "date": "2026-12-16T14:00:00.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "MIT Tech Review",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many…",
+      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "date": "2026-12-16T13:30:00.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "LiveMint Tech",
+      "title": "AI anxiety moves from layoff worries to existential fears",
+      "summary": "AI-HEALTH/ANXIETY (PIX, GRAPHIC):AI anxiety moves from layoff worries to existential fears",
+      "link": "https://www.livemint.com/technology/ai-anxiety-moves-from-layoff-worries-to-existential-fears-11797426113421.html",
+      "date": "2026-12-16T13:01:53.000Z",
+      "category": "Business & Funding",
+      "region": "Global",
+      "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech4_1734536476058_1734536482186.png"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "SuperDial bags $38.5M to automate communications between healthcare providers and insurers",
+      "summary": "SuperDial Inc., an artificial intelligence startup that’s trying to automate the Byzantine administrative hurdles of the U.S. healthcare system, said today it has raised $38.5 million in Series B funding to have a real crack at it. Today’s…",
+      "link": "https://siliconangle.com/2026/12/16/superdial-bags-38-5m-in-funding-to-automate-communications-between-healthcare-providers-and-insurers/",
+      "date": "2026-12-16T13:00:51.000Z",
+      "category": "Business & Funding",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-15-09-32-56.png"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "Copley raises $5M to let B2B marketers control the performance of their campaign efforts",
+      "summary": "Copley Software Inc., an artificial intelligence-enabled software platform for business marketers, today announced a $5 million oversubscribed seed round led by Flybridge to launch its new ABM Agent, which provides demand-driven marketing…",
+      "link": "https://siliconangle.com/2026/12/16/copley-raises-5m-to-let-b2b-marketers-control-the-performance-of-their-campaign-efforts/",
+      "date": "2026-12-16T13:00:30.000Z",
+      "category": "Business & Funding",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/stocksnap-analytics-2618277_1280.jpg"
+    },
+    {
+      "source": "MIT Tech Review",
+      "title": "Making data security an advantage in the AI era",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptog…",
+      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "date": "2026-12-16T13:00:00.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "SCMP Tech",
+      "title": "Britain’s crumbling institutions leave it lagging behind China in AI era",
+      "summary": "Once synonymous with political stability and institutional continuity, Britain has endured extraordinary political turbulence in recent years. A succession of prime ministers, shifting policy and public frustration have shaken its governin…",
+      "link": "https://www.scmp.com/opinion/world-opinion/article/3378165/britains-crumbling-institutions-leave-it-lagging-behind-china-ai-era",
+      "date": "2026-12-16T12:30:06.000Z",
+      "category": "News",
+      "region": "China",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/e67dbee6-7825-4b29-b2a7-967935b20c97_c1ee3ded.jpg?itok=W--mcVis&v=1797326150"
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Hugging Face Memo Series",
+      "summary": "",
+      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "date": "2026-12-16T12:20:44.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "date": "2026-12-16T12:15:53.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg"
+    },
+    {
+      "source": "Wired AI",
+      "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+      "summary": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
+      "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+      "date": "2026-12-16T11:45:00.000Z",
+      "category": "Hardware & Infra",
+      "region": "United States",
+      "image": "https://media.wired.com/photos/6b226c8de1d46fefaa27039a/master/pass/GettyImages-2290400797.jpg"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "Hostinger unveils hourly, pay-as-you-go access to Nvidia’s GPUs for solo developers",
+      "summary": "The Lithuanian web hosting giant Hostinger said today that it’s betting on the belief that less is more for the vast majority of the world’s artificial intelligence developers. Most of them don’t need to go renting enormous clusters of gra…",
+      "link": "https://siliconangle.com/2026/12/16/hostinger-unveils-hourly-pay-as-you-go-access-to-nvidias-gpus-for-solo-developers/",
+      "date": "2026-12-16T11:00:54.000Z",
+      "category": "Product",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-14-11-04-44.png"
+    },
+    {
+      "source": "Wired AI",
+      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
+      "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "date": "2026-12-16T11:00:00.000Z",
+      "category": "People & Leadership",
+      "region": "United States",
+      "image": "https://media.wired.com/photos/6b21d7ad870c429530d98523/master/pass/WATT_MiraMurati_2537.jpg"
+    },
+    {
+      "source": "SCMP Tech",
+      "title": "‘Stupid chip’: Trump marvels at Anthropic’s rise at G20 dinner with Xi",
+      "summary": "US President Donald Trump poked fun at Silicon Valley’s billionaires during a Group of 20 dinner attended by President Xi Jinping at Mar-a-Lago, Florida, singling out Anthropic CEO Dario Amodei and the astronomical fortunes made in the art…",
+      "link": "https://www.scmp.com/tech/big-tech/article/3378338/stupid-chip-trump-marvels-anthropics-rise-g20-dinner-xi",
+      "date": "2026-12-16T10:37:15.000Z",
+      "category": "People & Leadership",
+      "region": "United States",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/3e4e486c-ef43-4d28-ab8e-4c6458d6da69_72818461.jpg?itok=dfstWjZa&v=1797417429"
+    },
+    {
+      "source": "MediaNama",
+      "title": "Telecom users must be able to challenge AI decisions, civil society groups tell TRAI",
+      "summary": "IFF, CAG and PRAN have urged TRAI to introduce stronger consumer safeguards, independent audits and human oversight in its draft AI guidelines for telecom operators. The post Telecom users must be able to challenge AI decisions, civil soci…",
+      "link": "https://www.medianama.com/2026/12/223-iff-cag-pran-trai-draft-ai-guidelines/",
+      "date": "2026-12-16T10:23:56.000Z",
+      "category": "Product",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "SCMP Tech",
+      "title": "Xi, Trump agree chip cooperation as AI risks hang over G20 summit",
+      "summary": "China and the United States agreed to cooperate in the chip sector “to achieve mutual benefit and win-win results”, Chinese state media reported after Presidents Xi Jinping and Donald Trump met for the fourth time this year. The US was wil…",
+      "link": "https://www.scmp.com/plus/news/china/diplomacy/article/3378323/xi-trump-agree-chip-cooperation-ai-risks-hang-over-g20-summit",
+      "date": "2026-12-16T09:27:16.000Z",
+      "category": "Hardware & Infra",
+      "region": "China",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/a19e21b9-257e-4902-a081-b9205d2c3e3c_64121146.jpg?itok=3MTizZ82&v=1797413229"
+    },
+    {
+      "source": "LiveMint Tech",
+      "title": "India leads global AI talent pool with 7.29 lakh professionals, ahead of US and China: Report",
+      "summary": "India has emerged as the world's largest artificial intelligence (AI) development talent hub, with approximately 7.29 lakh professionals, ahead of the United States and Mainland China, according to a report by CBRE.",
+      "link": "https://www.livemint.com/technology/india-leads-global-ai-talent-pool-with-7-29-lakh-professionals-ahead-of-us-and-china-report-11797412061774.html",
+      "date": "2026-12-16T09:07:41.000Z",
+      "category": "News",
+      "region": "India",
+      "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech3_1734536499109_1734536513984.jpg"
+    },
+    {
+      "source": "MediaNama",
+      "title": "Interview: Why Articul8’s AI decision model Bivia abstains when it lacks sufficient information",
+      "summary": "Articul8's Bivia is a decision model designed to make AI systems more consistent. The company explains how it handles uncertainty, differs from Jev and could be used in industrial workflows. The post Interview: Why Articul8’s AI decision m…",
+      "link": "https://www.medianama.com/2026/12/223-articul8-bivia-ai-decision-model/",
+      "date": "2026-12-16T09:03:14.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "Hindu BusinessLine",
+      "title": "AI/ML hiring in India jumps 29% in 2026 as demand for specialised skills grows",
+      "summary": "Naukri’s annual review points to selective hiring growth, led by AI specialists, experienced professionals and recovering recruitment in auto and banking",
+      "link": "https://www.thehindubusinessline.com/info-tech/aiml-hiring-in-india-jumps-29-in-2026-as-demand-for-specialised-skills-grows/article71821717.ece",
+      "date": "2026-12-16T08:27:19.000Z",
+      "category": "People & Leadership",
+      "region": "India",
+      "image": "https://bl-i.thgim.com/public/incoming/92acgt/article71686075.ece/alternates/LANDSCAPE_1200/hiring.jpg"
+    },
+    {
+      "source": "MediaNama",
+      "title": "Meta’s Muse AI agent launched in India: Why does it raise competition concerns on WhatsApp?",
+      "summary": "Meta's Muse launch has renewed questions about whether WhatsApp is favouring its own AI agent by restricting competing services on its platform. The post Meta’s Muse AI agent launched in India: Why does it raise competition concerns on Wha…",
+      "link": "https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns/",
+      "date": "2026-12-16T07:58:23.000Z",
+      "category": "Business & Funding",
+      "region": "India",
+      "image": null
+    },
+    {
+      "source": "SCMP Tech",
+      "title": "UK’s Burnham warns AI cyberattack could block access to cash savings",
+      "summary": "People could soon be blocked from withdrawing cash from the bank because of a cyberattack caused by artificial intelligence, UK Prime Minister Andy Burnham has warned. Burnham said at the G20 summit in the United States that a dangerous in…",
+      "link": "https://www.scmp.com/news/world/europe/article/3378291/uks-burnham-warns-ai-cyberattack-could-block-access-cash-savings",
+      "date": "2026-12-16T07:39:44.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "Europe",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/364ee3d7-2f8b-4cd9-9efc-2da4d2a7e6a7_a427e229.jpg?itok=FAXWFwIg&v=1797406782"
+    },
+    {
       "source": "Hindu BusinessLine",
       "title": "Anthropic says AI agents now outnumber employees by 8:1",
       "summary": "The company says its eight-month experiment shows how autonomous systems are reshaping research, engineering and scientific work across its operations.",
@@ -89,16 +495,6 @@
       "category": "People & Leadership",
       "region": "Global",
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/thumbs/400x400/579407.jpg"
-    },
-    {
-      "source": "SCMP Tech",
-      "title": "Xi, Trump talk chip exports and Taiwan at dinner: our G20 takeaways",
-      "summary": "A US-China dinner, a “Doral Declaration,” and artificial intelligence regulations dominated the final day of the Group of 20 (G20) leaders’ summit in Miami, Florida on Tuesday. Host US President Donald Trump closed out the agenda with a sp…",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3378269/xi-trump-talk-chip-exports-and-taiwan-dinner-our-g20-takeaways",
-      "date": "2026-12-16T05:20:20.000Z",
-      "category": "Policy & Safety",
-      "region": "China",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/a0d10443-62de-4116-bab6-e26489fcb1fe_77fbf945.jpg?itok=17auknrR&v=1797400211"
     },
     {
       "source": "Japan Times",
@@ -181,6 +577,16 @@
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/thumbs/400x400/579355.jpg"
     },
     {
+      "source": "Japan Times",
+      "title": "Artificial intelligence encryption threats are getting seriously out of hand",
+      "summary": "Dramatic social media posts from tech leaders like Elon Musk and Cloudflare CEO Matthew Prince amplified panic without offering verifiable evidence.",
+      "link": "https://www.japantimes.co.jp/commentary/2026/12/16/world/ai-encryption-threats-grow/",
+      "date": "2026-12-16T03:06:00.000Z",
+      "category": "People & Leadership",
+      "region": "Global",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/thumbs/400x400/578972.jpg"
+    },
+    {
       "source": "ET Tech",
       "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
       "summary": "A Russian software firm misused AI models and other products from Anthropic, OpenAI and Meta in a scheme to lure men from Africa, Asia and South America into fighting for Russia in Ukraine, the AI companies said on Tuesday.",
@@ -221,36 +627,6 @@
       "image": "https://img.etimg.com/photo/msid-136775801,imgsize-86570.cms"
     },
     {
-      "source": "SCMP Tech",
-      "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
-      "summary": "Nvidia CEO Jensen ⁠Huang admitted to having ⁠multiple affairs with ⁠foreign nationals during a classified congressional hearing last week, sources familiar with his testimony said. The latest disclosures are likely to intensify scrutiny of…",
-      "link": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing",
-      "date": "2026-12-16T02:21:48.000Z",
-      "category": "People & Leadership",
-      "region": "United States",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/13ace294-4667-42ab-8404-4f5cfd16117a_2f5248c2.jpg?itok=Z2MJKmk3&v=1797387703"
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "Aurascape nabs $55M to secure enterprise AI applications",
-      "summary": "Artificial intelligence security startup Aurascape Inc. today announced that it has closed a $55 million investment led by Seligman Ventures and Mayfield. The firms were joined by Menlo Ventures, Celesta and CrossPoint Capital. The Series…",
-      "link": "https://siliconangle.com/2026/12/15/aurascape-nabs-55m-to-secure-enterprise-ai-applications/",
-      "date": "2026-12-16T02:15:46.000Z",
-      "category": "Business & Funding",
-      "region": "Global",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Aurascape.png"
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "Goodfire bags $200M in funding to help frontier labs understand their AI model’s behavior",
-      "summary": "Goodfire AI Inc., a startup working to advance artificial intelligence safety by reverse engineering large language models to explain how they work, said today it has raised $200 million in a Series C funding. The round was led by NEA and…",
-      "link": "https://siliconangle.com/2026/12/15/goodfire-bags-200m-in-funding-to-help-frontier-labs-understand-their-ai-models-behavior/",
-      "date": "2026-12-16T00:43:26.000Z",
-      "category": "Business & Funding",
-      "region": "Global",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-16-07-42-46.png"
-    },
-    {
       "source": "Hindu BusinessLine",
       "title": "OpenAI’s Skydive explained: How it lets ChatGPT see, click and operate your Mac",
       "summary": "The launch signals a shift towards AI agents that perform computer tasks, raising questions about access, control and user safety",
@@ -259,6 +635,36 @@
       "category": "Product",
       "region": "United States",
       "image": "https://bl-i.thgim.com/public/incoming/o9ggd1/article71820726.ece/alternates/LANDSCAPE_1200/SNIPTWO_G8KGUGQGJ.1GD6GUF61F.4.jpg"
+    },
+    {
+      "source": "OpenAI",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "date": "2026-12-16T00:00:00.000Z",
+      "category": "News",
+      "region": "United States",
+      "image": null
+    },
+    {
+      "source": "OpenAI",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "date": "2026-12-16T00:00:00.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "Hugging Face",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "summary": "",
+      "link": "https://huggingface.co/blog/tokenizers-v1-release",
+      "date": "2026-12-16T00:00:00.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": null
     },
     {
       "source": "Hindu BusinessLine",
@@ -281,16 +687,6 @@
       "image": null
     },
     {
-      "source": "SiliconANGLE",
-      "title": "AI safety specialist Irregular closes $200M investment",
-      "summary": "Irregular Inc., a startup that helps artificial intelligence labs secure their models, has raised $200 million in funding. The company stated today that Greenoaks led the Series B investment. It was joined by Thrive Capital, Sequoia Capita…",
-      "link": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/",
-      "date": "2026-12-15T23:35:21.000Z",
-      "category": "Business & Funding",
-      "region": "Global",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Irregular.jpg"
-    },
-    {
       "source": "TechCrunch AI",
       "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
       "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
@@ -311,56 +707,6 @@
       "image": "https://bl-i.thgim.com/public/incoming/yok5ka/article71820052.ece/alternates/LANDSCAPE_1200/20261215661L.jpg"
     },
     {
-      "source": "SCMP Tech",
-      "title": "Xi Jinping offers to work with other G20 countries to improve global AI safeguards",
-      "summary": "Chinese President Xi Jinping announced on Tuesday that China will set up a joint research centre on emerging technology governance and welcomed G20 members to join, as Beijing continues to seek a leading role in global AI governance alongs…",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3378231/xi-jinping-offers-work-other-g20-countries-improve-global-ai-safeguards",
-      "date": "2026-12-15T23:14:19.000Z",
-      "category": "Research",
-      "region": "China",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/fc801615-b4d7-4ed2-b1d0-b73403466667_444f882e.jpg?itok=akKMtBnR&v=1797376452"
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
-      "summary": "Social engineering defense startup Doppel Inc. today announced that it has raised $150 million in new funding at a $1.25 billion valuation to expand its platform for protecting people and artificial intelligence agents from phishing, imper…",
-      "link": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
-      "date": "2026-12-15T22:51:35.000Z",
-      "category": "Security & Cyber Risk",
-      "region": "Global",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/doppel-scaled.png"
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "Google launches Lyria 4, an AI music model that plans a song before producing any audio",
-      "summary": "Google LLC today launched Lyria 4, a new version of its artificial intelligence music generation model designed to plan out an entire song before producing any audio. The release is aimed at a shortcoming of earlier AI music models, in whi…",
-      "link": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
-      "date": "2026-12-15T22:24:50.000Z",
-      "category": "Product",
-      "region": "Global",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/googlelyria4.png"
-    },
-    {
-      "source": "SCMP Tech",
-      "title": "As the US-China AI race heats up, is Beijing happy playing second fiddle?",
-      "summary": "In the high-stakes US-China race for artificial intelligence supremacy, many in Silicon Valley and Washington have long judged victory by one elusive milestone: which country will be first to achieve artificial general intelligence (AGI).…",
-      "link": "https://www.scmp.com/tech/tech-war/article/3378162/us-china-ai-race-heats-beijing-happy-playing-second-fiddle",
-      "date": "2026-12-15T22:00:15.000Z",
-      "category": "News",
-      "region": "China",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/6a06b40d-b8b2-4942-ba48-0a801d796f9e_4a8135a8.jpg?itok=eq3Q0yvo&v=1797325856"
-    },
-    {
-      "source": "SCMP Tech",
-      "title": "Why an ex-Microsoft AI materials scientist joined the brain drain from US to China",
-      "summary": "A Chinese researcher who left Microsoft to launch his own company in Hangzhou is betting on China’s fast path from lab to market to win the race to invent new materials. MIT-trained chemist Duan Chenru co-founded Deep Principle in 2024 wit…",
-      "link": "https://www.scmp.com/news/china/science/article/3378129/why-ex-microsoft-ai-materials-scientist-joined-brain-drain-us-china",
-      "date": "2026-12-15T22:00:11.000Z",
-      "category": "Product",
-      "region": "China",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/01f6b3ae-1a96-4c5d-81e1-f7fdcc61e484_4e1b3865.png?itok=ybRDBdJv&v=1797324721"
-    },
-    {
       "source": "TechCrunch AI",
       "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
       "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
@@ -369,26 +715,6 @@
       "category": "People & Leadership",
       "region": "Global",
       "image": null
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "19 insights from the GSA Awards Celebration 2026: AI turns chipmaking into a systems race",
-      "summary": "The semiconductor industry arrived at the GSA Awards Celebration 2026 with record results from a year of relentless AI buildout. Memory makers, connectivity specialists and inference startups alike reported revenue doubling or tripling, as…",
-      "link": "https://siliconangle.com/2026/12/15/gsa-awards-celebration-2026-ai-makes-chipmaking-systems-race-gsaawardscelebration/",
-      "date": "2026-12-15T21:15:21.000Z",
-      "category": "Business & Funding",
-      "region": "Global",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/IMG_5724-scaled-e1797355683361.jpg"
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
-      "summary": "Artificial intelligence startup All Purpose Inc. today announced that it has secured $180 million in funding at a valuation exceeding $1 billion. The Wall Street Journal reported that the company raised the capital over three rounds. The m…",
-      "link": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
-      "date": "2026-12-15T21:06:12.000Z",
-      "category": "Business & Funding",
-      "region": "Global",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/All-Purpose.png"
     },
     {
       "source": "TechCrunch AI",
@@ -411,36 +737,6 @@
       "image": null
     },
     {
-      "source": "The Next Web",
-      "title": "Google makes Gemini’s computer use on Mac free, but not in Europe",
-      "summary": "Google is rolling out computer use in its Gemini app for Mac to free users in the US, India, Japan and South Korea, a month after launching it for paid plans. Gemini works in its own virtual display across files, apps and websites. The Mac…",
-      "link": "https://thenextweb.com/news/google-gemini-mac-computer-use-free-four-countries",
-      "date": "2026-12-15T20:26:10.000Z",
-      "category": "Product",
-      "region": "India",
-      "image": "https://media.thenextweb.com/2026/11/google-logo-3d-icon-dark-background.avif"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "AI agents are running into a busywork problem",
-      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "date": "2026-12-15T19:48:51.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": null
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "A real megawatt beats a hypothetical gigawatt: QumulusAI’s case for ‘pockets of power’",
-      "summary": "As the year is coming to an end, much of the artificial intelligence discussion has been in gigawatts. Every few weeks, another data center announcement came, each bigger than the last. Those projects matter for frontier AI, but they do no…",
-      "link": "https://siliconangle.com/2026/12/15/a-real-megawatt-beats-a-hypothetical-gigawatt-qumulusais-case-for-pockets-of-power/",
-      "date": "2026-12-15T19:16:27.000Z",
-      "category": "Hardware & Infra",
-      "region": "Global",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Mike1.png"
-    },
-    {
       "source": "Ars Technica AI",
       "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
       "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
@@ -449,16 +745,6 @@
       "category": "News",
       "region": "Global",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg"
-    },
-    {
-      "source": "The Next Web",
-      "title": "Goodfire raises $200M at $2.1B to work out how AI models think",
-      "summary": "Goodfire, which studies the inner workings of AI models, has raised a $200M Series C led by NEA at a $2.1B post-money valuation, Semafor reported. It will spend the money on compute and staff, and plans to spend at least $10M reverse-engin…",
-      "link": "https://thenextweb.com/news/goodfire-200m-series-c-2-1b-valuation-interpretability",
-      "date": "2026-12-15T18:05:46.000Z",
-      "category": "Business & Funding",
-      "region": "Global",
-      "image": "https://media.thenextweb.com/2026/10/ai-orange-neon-sign-dark-circuit-wall.avif"
     },
     {
       "source": "DeepMind",
@@ -491,14 +777,14 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg"
     },
     {
-      "source": "The Next Web",
-      "title": "Google’s Lyria 4 lets musicians edit one section of an AI song",
-      "summary": "Google has released Lyria 4, its newest music model, built for editing a song rather than starting over. In Google Flow Music, users can upload their own recordings and change a single section or instrument. They can also translate lyrics…",
-      "link": "https://thenextweb.com/news/google-lyria-4-flow-music-song-editing-synthid",
-      "date": "2026-12-15T18:00:19.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://media.thenextweb.com/2026/12/google-flow-music-lyria-4-header.avif"
+      "source": "OpenAI",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "date": "2026-12-15T18:00:00.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "United States",
+      "image": null
     },
     {
       "source": "OpenAI",
@@ -508,16 +794,6 @@
       "date": "2026-12-15T18:00:00.000Z",
       "category": "Business & Funding",
       "region": "Global",
-      "image": null
-    },
-    {
-      "source": "OpenAI",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "date": "2026-12-15T18:00:00.000Z",
-      "category": "Security & Cyber Risk",
-      "region": "United States",
       "image": null
     },
     {
@@ -545,26 +821,6 @@
           "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
         }
       ]
-    },
-    {
-      "source": "The Next Web",
-      "title": "uRun lets developers steer LTX’s AI video while it is still generating",
-      "summary": "San Francisco startup uRun has put LTX-2.5, an open-weights video model from Lightricks’ LTX, on its platform in preview. Its live sessions stream 540p video with audio in five-second chunks, and a new prompt steers the next chunk. uRun ca…",
-      "link": "https://thenextweb.com/news/urun-ltx-2-5-steerable-real-time-video-preview",
-      "date": "2026-12-15T17:47:22.000Z",
-      "category": "Open Source",
-      "region": "Global",
-      "image": "https://media.thenextweb.com/2026/11/ai-chip-circuit-board-concept.avif"
-    },
-    {
-      "source": "The Next Web",
-      "title": "IBM says it fixed a blind spot in Nvidia’s AI model for spreadsheets",
-      "summary": "IBM Research says Nvidia’s Kumo, an AI model that predicts from table data, struggled when values go missing because of what they are. After training on 15,000 targeted synthetic datasets, IBM says Kumo beat rival TabPFN-3.5 on 92% of such…",
-      "link": "https://thenextweb.com/news/ibm-research-nvidia-kumo-missing-data-rad-tfm",
-      "date": "2026-12-15T17:04:48.000Z",
-      "category": "Research",
-      "region": "Global",
-      "image": "https://media.thenextweb.com/2026/12/ibm-logo-black-mainframe-panel-close-up.avif"
     },
     {
       "source": "LiveMint Tech",
@@ -637,36 +893,6 @@
       "image": null
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "date": "2026-12-15T15:11:14.000Z",
-      "category": "Hardware & Infra",
-      "region": "China",
-      "image": null
-    },
-    {
-      "source": "The Next Web",
-      "title": "Oracle spends $30.8bn in a quarter and says it is fully funded to 2030",
-      "summary": "Oracle’s revenue rose 38% to $22.1bn in its fiscal second quarter to 30 November, the company said in its results on Monday. Cloud infrastructure revenue grew 146% to $10bn. Oracle also said it had completed its gigawatt-scale AI data cent…",
-      "link": "https://thenextweb.com/news/oracle-results-q2-cash-30-8bn-capex-abilene-microsoft-gpus",
-      "date": "2026-12-15T15:03:14.000Z",
-      "category": "Business & Funding",
-      "region": "Global",
-      "image": "https://media.thenextweb.com/2026/12/oracle-stand-gitex-global-2026-dubai-1.avif"
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "AI startup Aesona raises $6.2M to try to prevent a world where disagreement doesn’t exist",
-      "summary": "Ask Ian Huang, the co-founder and chief executive of AI startup Aesona, what the biggest problem with artificial intelligence is today and he does not mince his words. It’s crushing the diversity of human thought, and that’s not a good dir…",
-      "link": "https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/",
-      "date": "2026-12-15T15:00:01.000Z",
-      "category": "People & Leadership",
-      "region": "Global",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-06-11-05-56.png"
-    },
-    {
       "source": "Google AI",
       "title": "How scientists really use AI, according to new data",
       "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
@@ -675,26 +901,6 @@
       "category": "Enterprise & Deployment",
       "region": "Global",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp"
-    },
-    {
-      "source": "The Next Web",
-      "title": "AI testing lab Irregular more than triples its valuation to $1.5bn",
-      "summary": "Irregular, a Tel Aviv lab that tests AI models before release, has raised a $200mn Series B led by Greenoaks, the company announced on Tuesday. Thrive Capital, Sequoia Capital, Redpoint Ventures, Swish Ventures, other funds, and angel inve…",
-      "link": "https://thenextweb.com/news/irregular-ai-testing-lab-200m-series-b-1-5bn-valuation",
-      "date": "2026-12-15T14:51:52.000Z",
-      "category": "Business & Funding",
-      "region": "Global",
-      "image": "https://media.thenextweb.com/2026/11/data-centre-server-racks-corridor-blue-purple-lights-render.avif"
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "AI startup Kaldune launches Laura to deliver finished professional services work",
-      "summary": "Artificial intelligence startup Kaldune today launched Laura, an AI creative director that works with a team of specialist agents to deliver finished professional services work to businesses of any size. Once a customer describes a job in…",
-      "link": "https://siliconangle.com/2026/12/15/ai-startup-kaldune-launches-laura-to-deliver-finished-professional-services-work/",
-      "date": "2026-12-15T14:04:33.000Z",
-      "category": "Product",
-      "region": "Global",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/kaldune.png"
     },
     {
       "source": "Google AI",
@@ -707,16 +913,6 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp"
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "date": "2026-12-15T14:00:00.000Z",
-      "category": "Business & Funding",
-      "region": "Global",
-      "image": null
-    },
-    {
       "source": "LiveMint Tech",
       "title": "Google launches new Gemini Agent to manage emails, plan trips and handle daily tasks: How the new AI assistant works",
       "summary": "Google has introduced a new Gemini Agent that can manage emails, check calendars, plan trips and handle several tasks in one conversation. The AI assistant can work in the background and send updates, while asking users before taking impor…",
@@ -727,16 +923,6 @@
       "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/new_gemini_agent_1797336573945_r8SU_1797336574088_Jfn0_5bd38a25-5f30-4da5-b740-2efc0f9b9705_fVtH.png"
     },
     {
-      "source": "TechCrunch AI",
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "date": "2026-12-15T12:41:58.000Z",
-      "category": "News",
-      "region": "Europe",
-      "image": null
-    },
-    {
       "source": "LiveMint Tech",
       "title": "Safety-essential infra for scaling AI, not a barrier: Googles India VP Preeti Lobana",
       "summary": "Safety-essential infra for scaling AI, not a barrier: Google's India VP Preeti Lobana",
@@ -745,16 +931,6 @@
       "category": "News",
       "region": "India",
       "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech1_1734536428801_1734536438047.jpg"
-    },
-    {
-      "source": "MediaNama",
-      "title": "Cyberabad Police seeks 650 CCTV cameras for 140 locations, plans AI-based facial recognition",
-      "summary": "Telangana’s Cyberabad Police has invited bids for around 650 AI-powered CCTV cameras across 140 locations, featuring facial recognition, ANPR, crowd analytics and traffic-violation detection. The post Cyberabad Police seeks 650 CCTV camera…",
-      "link": "https://www.medianama.com/2026/12/223-hyderabad-police-tenders-ai-cameras-facial-recognition/",
-      "date": "2026-12-15T11:49:19.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": null
     },
     {
       "source": "LiveMint Tech",
@@ -807,16 +983,6 @@
       "image": "https://bl-i.thgim.com/public/incoming/e8rao7/article71813354.ece/alternates/LANDSCAPE_1200/IMG_iStock-1489487523_2_1_I7GPBJJL.jpg"
     },
     {
-      "source": "Hindu BusinessLine",
-      "title": "OpenAI rules out fully autonomous AI self-improvement, says humans will retain control over advanced AI development",
-      "summary": "OpenAI outlines a cautious path to advanced AI, emphasising human oversight, safety reviews, and measurable control to prevent autonomous self-improvement",
-      "link": "https://www.thehindubusinessline.com/info-tech/openai-rules-out-fully-autonomous-ai-self-improvement-says-humans-will-retain-control-over-advanced-ai-development/article71817255.ece",
-      "date": "2026-12-15T09:22:03.000Z",
-      "category": "News",
-      "region": "United States",
-      "image": "https://bl-i.thgim.com/public/incoming/hkk4qq/article71817407.ece/alternates/LANDSCAPE_1200/2026-12-11T092413Z_1256114680_RC2C0PAXZZ24_RTRMADP_3_OPENAI-CHINA.JPG"
-    },
-    {
       "source": "LiveMint Tech",
       "title": "Voice AI in education needs to move beyond chatbots, focus on authentication and infrastructure: Report",
       "summary": "The adoption of voice artificial intelligence (AI) in the education sector needs to move beyond chatbots and human-like conversations, with authentication, security, and integration with existing institutional systems for wider use, accord…",
@@ -825,16 +991,6 @@
       "category": "Product",
       "region": "Global",
       "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech3_1734536499109_1734536513984.jpg"
-    },
-    {
-      "source": "MediaNama",
-      "title": "NVIDIA picks up 14% stake in L&T’s AI compute arm",
-      "summary": "The investment will support L&T’s plans to roll out AI factories and support its data centre business in India. The post NVIDIA picks up 14% stake in L&T’s AI compute arm appeared first on MEDIANAMA .",
-      "link": "https://www.medianama.com/2026/12/223-nvidia-14-stake-lt-ai-compute-arm/",
-      "date": "2026-12-15T08:37:07.000Z",
-      "category": "Business & Funding",
-      "region": "India",
-      "image": null
     },
     {
       "source": "ET Tech",
@@ -865,16 +1021,6 @@
       "category": "Product",
       "region": "United States",
       "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/ios_1797322003218_cQJs_1797322006858_F1NB_eb00eae4-3ac2-4c3f-a80e-3fe4c1b976f1_99o2.png"
-    },
-    {
-      "source": "Hindu BusinessLine",
-      "title": "AI agents to reshape CIO roles, software development in 2027: Report",
-      "summary": "The role of CIOs will increasingly involve planning enterprise-wide innovation, while reducing duplication and ensuring that workloads are appropriately prepared before being moved to the cloud",
-      "link": "https://www.thehindubusinessline.com/info-tech/ai-agents-to-reshape-cio-roles-software-development-in-2027-report/article71817086.ece",
-      "date": "2026-12-15T08:01:30.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://bl-i.thgim.com/public/incoming/3rm7ea/article71816665.ece/alternates/LANDSCAPE_1200/iStock-2228457544.jpg"
     },
     {
       "source": "OpenAI",
@@ -967,16 +1113,6 @@
       "image": null
     },
     {
-      "source": "LiveMint Tech",
-      "title": "The need for AI guardrails brings some early consensus among world leaders at the G20 summit",
-      "summary": "The need for AI guardrails brings some early consensus among world leaders at the G20 summit",
-      "link": "https://www.livemint.com/technology/the-need-for-ai-guardrails-brings-some-early-consensus-among-world-leaders-at-the-g20-summit-11797276382494.html",
-      "date": "2026-12-14T19:26:22.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech4_1734536476058_1734536482186.png"
-    },
-    {
       "source": "MIT Tech Review",
       "title": "We might be easier to clone than we think",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (…",
@@ -1035,16 +1171,6 @@
       "category": "Product",
       "region": "Global",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg"
-    },
-    {
-      "source": "LiveMint Tech",
-      "title": "AI needs public trust to make a profit, Bank of Englands Bailey says",
-      "summary": "BRITAIN-BOE/BAILEY:AI needs public trust to make a profit, Bank of England's Bailey says",
-      "link": "https://www.livemint.com/technology/ai-needs-public-trust-to-make-a-profit-bank-of-englands-bailey-says-11797254279333.html",
-      "date": "2026-12-14T13:17:58.000Z",
-      "category": "Business & Funding",
-      "region": "Europe",
-      "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech4_1734536476058_1734536482186.png"
     },
     {
       "source": "Analytics Vidhya",
@@ -1125,26 +1251,6 @@
       "category": "News",
       "region": "Global",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-47048/136713652.cms"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "date": "2026-12-14T00:00:00.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": null
-    },
-    {
-      "source": "OpenAI",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "date": "2026-12-14T00:00:00.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": null
     },
     {
       "source": "Wired AI",
@@ -1237,16 +1343,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-17798/136640501.cms"
     },
     {
-      "source": "Wired AI",
-      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-      "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-      "date": "2026-12-11T00:00:13.000Z",
-      "category": "Hardware & Infra",
-      "region": "China",
-      "image": "https://media.wired.com/photos/6b1afbc68bedcbea2e92c96b/master/pass/Model-Behavior-What-People-Get-Wrong-About-Jensen-Scandal-Business.jpg"
-    },
-    {
       "source": "Hugging Face",
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "summary": "",
@@ -1265,16 +1361,6 @@
       "category": "News",
       "region": "United States",
       "image": null
-    },
-    {
-      "source": "Wired AI",
-      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-      "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
-      "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-      "date": "2026-12-10T23:21:20.000Z",
-      "category": "People & Leadership",
-      "region": "Global",
-      "image": "https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/pass/GettyImages-2307472245.jpg"
     },
     {
       "source": "Ars Technica AI",
@@ -1397,16 +1483,6 @@
       "image": "https://fastly.restofworld.org/uploads/2026/12/illo_ai_stifle_sketch.jpg?width=160&dpr=2&crop=1:1"
     },
     {
-      "source": "Hugging Face",
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "summary": "",
-      "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "date": "2026-12-10T09:18:08.000Z",
-      "category": "Hardware & Infra",
-      "region": "Global",
-      "image": null
-    },
-    {
       "source": "ET CIO",
       "title": "Why retail CIOs must prioritise AI-Led execution rather than planning",
       "summary": "Numerous FMCG organizations in India have turned to planning software over the years to enhance their forecasting precision. Nonetheless, the dip in profit margins signals a need for refinement in the post-planning execution phase. Real-ti…",
@@ -1415,16 +1491,6 @@
       "category": "Business & Funding",
       "region": "India",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-109241/136609414.cms"
-    },
-    {
-      "source": "Hugging Face",
-      "title": "Phonon TTS now speaks 15 languages",
-      "summary": "",
-      "link": "https://huggingface.co/blog/phonon-15-languages",
-      "date": "2026-12-10T00:00:00.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": null
     },
     {
       "source": "Google AI",
@@ -1445,16 +1511,6 @@
       "category": "People & Leadership",
       "region": "China",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg"
-    },
-    {
-      "source": "Google AI",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "date": "2026-12-09T17:00:00.000Z",
-      "category": "Research",
-      "region": "Global",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp"
     },
     {
       "source": "MIT Tech Review",
@@ -1505,26 +1561,6 @@
       "category": "Product",
       "region": "United States",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg"
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "date": "2026-12-08T19:44:47.000Z",
-      "category": "News",
-      "region": "United States",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg"
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-      "summary": "NYT wants all Grok models trained on its articles destroyed.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-      "date": "2026-12-08T19:22:29.000Z",
-      "category": "Policy & Safety",
-      "region": "Global",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
     },
     {
       "source": "The Register AI",
@@ -1607,16 +1643,6 @@
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-social-neurips-corp-blog-1920x1080-6014689-1.jpg"
     },
     {
-      "source": "MIT Tech Review",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly di…",
-      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "date": "2026-12-07T18:28:21.000Z",
-      "category": "Research",
-      "region": "Global",
-      "image": null
-    },
-    {
       "source": "Analytics Vidhya",
       "title": "MCP Is Eating Your Context Window: A Hands-On Look at Code Mode",
       "summary": "Connecting an AI agent to MCP tools is straightforward, but tool definitions can consume a surprising amount of context. Cloudflare estimates that exposing its API as individual MCP tools would require around 1.17 million tokens. With Code…",
@@ -1624,16 +1650,6 @@
       "date": "2026-12-07T12:18:00.000Z",
       "category": "News",
       "region": "Global",
-      "image": null
-    },
-    {
-      "source": "MIT Tech Review",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday.…",
-      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "date": "2026-12-07T11:21:08.000Z",
-      "category": "People & Leadership",
-      "region": "United States",
       "image": null
     },
     {
@@ -1717,16 +1733,6 @@
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61089-rrb-super-intelligence-si-for_SSA03413-scaled.jpg"
     },
     {
-      "source": "MIT Tech Review",
-      "title": "Rethinking governance for AI at scale",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine dis…",
-      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "date": "2026-12-03T14:00:00.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": null
-    },
-    {
       "source": "The Register AI",
       "title": "Zoho stops training developers because it doesn’t think they’ll get jobs",
       "summary": "Company’s private training college to focus on medical instruments and chips instead",
@@ -1785,16 +1791,6 @@
       "category": "News",
       "region": "Global",
       "image": "https://fastly.restofworld.org/uploads/2026/11/Africa-AI-Companions-2.jpg?width=160&dpr=2&crop=1:1"
-    },
-    {
-      "source": "DeepMind",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "date": "2026-11-24T13:07:53.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w528-h297-n-nu-rw-lo"
     },
     {
       "source": "Rest of World",
