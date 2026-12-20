@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T18:27:47.665Z",
-  "count": 172,
+  "updated": "2026-12-20T22:27:34.605Z",
+  "count": 170,
   "sources": [
     "OpenAI",
     "DeepMind",
@@ -52,14 +52,40 @@
   ],
   "items": [
     {
-      "source": "The Next Web",
-      "title": "US Senate passes AI chip export curbs, and the House may vote Monday",
-      "summary": "The US Senate has passed a package of AI chip export controls, and the House could vote on it as soon as Monday. Senators approved it by unanimous consent in the early hours of Sunday. The measures had been stuck inside a defence bill that…",
-      "link": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act",
-      "date": "2026-12-20T18:15:08.000Z",
+      "source": "SCMP Tech",
+      "title": "Artur Ekert on AI, encryption and why quantum computers are so hard to build",
+      "summary": "Artur Ekert is a professor of quantum physics at the Mathematical Institute, University of Oxford. As both a physicist and cryptologist, he is known for inventing entanglement-based quantum key distribution, a groundbreaking bridge between…",
+      "link": "https://www.scmp.com/news/china/science/article/3378431/artur-ekert-ai-encryption-and-why-quantum-computers-are-so-hard-build",
+      "date": "2026-12-20T22:00:18.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/d41f37ed-8ca8-4aa7-9489-fdd301480e8a_c3e7ec6f.jpg?itok=hSDVKlUW&v=1797488286"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "date": "2026-12-20T21:48:42.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "US Senate passes new chip export controls",
+      "summary": "The House could take up the bill on Monday.",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "date": "2026-12-20T21:05:06.000Z",
       "category": "Policy & Safety",
       "region": "United States",
-      "image": "https://media.thenextweb.com/2026/10/us-flag-capitol-dome-washington.avif"
+      "image": null,
+      "relatedSources": [
+        {
+          "source": "The Next Web",
+          "link": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+        }
+      ]
     },
     {
       "source": "The Next Web",
@@ -103,8 +129,8 @@
     },
     {
       "source": "SCMP Tech",
-      "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
-      "summary": "US senators on Sunday passed three bills aimed at tightening controls on chip exports in the wake of the Nvidia scandal, risking retaliation from China and a fresh flare-up in trade tensions between the two powers. The legislation has also…",
+      "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+      "summary": "The US Senate on Sunday passed three bills aimed at tightening control over chip exports to China in the wake of the brewing Nvidia scandal, risking a backlash from Beijing and renewed conflict over rare earth and other pressure points bet…",
       "link": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
       "date": "2026-12-20T17:31:13.000Z",
       "category": "Policy & Safety",
@@ -846,26 +872,6 @@
       "category": "People & Leadership",
       "region": "Global",
       "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-2026-12-18-090058.jpg"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "date": "2026-12-18T01:32:25.000Z",
-      "category": "Product",
-      "region": "Global",
-      "image": null
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "date": "2026-12-18T01:02:00.000Z",
-      "category": "Business & Funding",
-      "region": "India",
-      "image": null
     },
     {
       "source": "SiliconANGLE",
@@ -1778,26 +1784,6 @@
       "category": "Open Source",
       "region": "Global",
       "image": "https://image.theregister.com/?imageId=4094141&width=800"
-    },
-    {
-      "source": "MenaBytes",
-      "title": "Saudi’s Intella raises $12.5 million in Prosus-led Series A to offer AI transcription for 25+ Arabic dialects",
-      "summary": "Riyadh-headquartered AI startup Intella has raised $12.5 million in an oversubscribed Series A funding round led by Prosus, with participation from 500 Global, Wa’ed Ventures, Hala Ventures, Idrisi Ventures, and HearstLab, it announced tod…",
-      "link": "https://www.menabytes.com/intella-series-a/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=intella-series-a",
-      "date": "2025-09-07T09:50:30.000Z",
-      "category": "Business & Funding",
-      "region": "Middle East",
-      "image": null
-    },
-    {
-      "source": "MenaBytes",
-      "title": "Qatar Investment Authority backs Anthropic’s record $13 billion round as AI firm hits $183 billion valuation",
-      "summary": "Qatar Investment Authority has joined a major group of global investors in backing Anthropic’s massive $13 billion Series F funding round. The round values Anthropic at $183 billion post-money, nearly tripling its valuation from $61.5 bill…",
-      "link": "https://www.menabytes.com/anthropic-series-f/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=anthropic-series-f",
-      "date": "2025-09-02T19:04:44.000Z",
-      "category": "Business & Funding",
-      "region": "Middle East",
-      "image": null
     }
   ]
 }
