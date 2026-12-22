@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T16:51:06.713Z",
-  "count": 168,
+  "updated": "2026-12-22T22:01:17.599Z",
+  "count": 170,
   "sources": [
     "OpenAI",
     "DeepMind",
@@ -52,6 +52,146 @@
   ],
   "items": [
     {
+      "source": "SCMP Tech",
+      "title": "With Hong Kong hit 45m times in 30 days, how are Asian firms handling AI-era cyberattacks?",
+      "summary": "Every second, Hong Kong is targeted by 17 cyberattacks. That estimate, based on data supplied by US cybersecurity firm Fortinet, underscores an alarming surge in assaults in recent weeks, as rapid advances in artificial intelligence have f…",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
+      "date": "2026-12-22T22:00:13.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "United States",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/ded854b7-c9ee-486a-9e6a-efc16da123a2_64dc648b.jpg?itok=1r-YfkMQ&v=1797926480"
+    },
+    {
+      "source": "The Next Web",
+      "title": "GM starts rolling out its own OnStar AI Assistant to the Cadillac Lyriq",
+      "summary": "GM has started rolling out OnStar AI Assistant to the 2027 Cadillac Lyriq by over-the-air update, included with OnStar Basics. Trained on GM vehicle data, it controls climate, charging and cameras, explains features and hands off to live a…",
+      "link": "https://thenextweb.com/news/gm-onstar-ai-assistant-cadillac-lyriq-gemini-rollout",
+      "date": "2026-12-22T21:42:26.000Z",
+      "category": "Product",
+      "region": "Global",
+      "image": "https://media.thenextweb.com/2026/12/driver-touchscreen-onstar-ai-setup-prompt.avif"
+    },
+    {
+      "source": "The Next Web",
+      "title": "OpenAI now needs a safety case for every research job running AI",
+      "summary": "OpenAI says every research job involving inference now needs an approved safety case, enforced by its Control Room system. Approvals took four days on average by December. It logged at least 41 pauses in frontier runs from September to Nov…",
+      "link": "https://thenextweb.com/news/openai-safety-cases-every-research-job-41-pauses-im2",
+      "date": "2026-12-22T21:18:57.000Z",
+      "category": "Research",
+      "region": "United States",
+      "image": "https://media.thenextweb.com/2026/11/chatgpt-app-iphone-wooden-table-openai-logo.avif"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "date": "2026-12-22T21:13:30.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "Report: Anthropic expects to develop RSI as early as next summer",
+      "summary": "Anthropic PBC reportedly expects to develop recursive self-improvement, or RSI, technology next year. The Financial Times revealed the company’s engineering projections late Monday. According to the paper, Anthropic estimates that RSI coul…",
+      "link": "https://siliconangle.com/2026/12/22/report-anthropic-expects-to-develop-rsi-as-early-as-next-summer/",
+      "date": "2026-12-22T21:09:56.000Z",
+      "category": "Research",
+      "region": "United States",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Anthropic.png"
+    },
+    {
+      "source": "The Next Web",
+      "title": "Shanghai’s AetherQuist raises about $14M seed for AI data-link chips",
+      "summary": "AetherQuist, a Shanghai startup, has raised nearly ¥100M (about $14M) in seed funding, investor Jiuhe Venture Capital said. It designs separate I/O chips that move data between AI processors over copper or optical links, using VCSEL lasers…",
+      "link": "https://thenextweb.com/news/aetherquist-seed-100m-yuan-ai-optical-electrical-io-chips",
+      "date": "2026-12-22T20:56:38.000Z",
+      "category": "Business & Funding",
+      "region": "Global",
+      "image": "https://media.thenextweb.com/2026/10/ai-chip-render-light-blue-background.avif"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI agents are asking questions about their consciousness",
+      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "date": "2026-12-22T20:43:51.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "The Next Web",
+      "title": "OpenAI adds GPT-6.3 Astra and new search to ChatGPT for finance",
+      "summary": "OpenAI has added its new GPT-6.3 Astra model and a rebuilt search for financial documents to ChatGPT for Financial Services, it said on Tuesday. The version of ChatGPT for banks and investment firms also gets tools for screening companies…",
+      "link": "https://thenextweb.com/news/openai-chatgpt-financial-services-gpt-6-3-astra-search-update",
+      "date": "2026-12-22T19:58:59.000Z",
+      "category": "Business & Funding",
+      "region": "United States",
+      "image": "https://media.thenextweb.com/2026/10/openai-logo-on-monitor-blue-wall.avif"
+    },
+    {
+      "source": "The Next Web",
+      "title": "Anthropic’s new API beta lets Claude resume cut-off responses",
+      "summary": "Anthropic has launched Resumable Messages in beta on its API. When a long Claude response stops at an output limit, a server timeout or a server-side tool pause, the API can return a token that lets the app continue the same reply. Tokens…",
+      "link": "https://thenextweb.com/news/anthropic-resumable-messages-beta-claude-api-long-responses",
+      "date": "2026-12-22T19:46:03.000Z",
+      "category": "Product",
+      "region": "United States",
+      "image": "https://media.thenextweb.com/2026/07/claude-cowork-sandbox-escape-mac-files-sharedroot.avif"
+    },
+    {
+      "source": "OpenAI",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "date": "2026-12-22T19:00:00.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "The Next Web",
+      "title": "Jensen Huang unveils an emergency succession plan as S&P cuts Nvidia",
+      "summary": "Nvidia now has a team ready to run the company if Jensen Huang is suddenly gone, its chief executive said on Tuesday. Huang described the “interim chief operating team” in an episode of the No Priors podcast with hosts Sarah Guo and Gavin…",
+      "link": "https://thenextweb.com/news/jensen-huang-succession-plan-no-priors-nvidia-sp-downgrade",
+      "date": "2026-12-22T18:22:16.000Z",
+      "category": "People & Leadership",
+      "region": "Global",
+      "image": "https://media.thenextweb.com/2026/12/jensen-huang-testifying-senate-banking-committee-2026.avif"
+    },
+    {
+      "source": "Wired AI",
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "date": "2026-12-22T18:00:43.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "United States",
+      "image": "https://media.wired.com/photos/6b296a6cc60b182103d62d2b/master/pass/Security_Exclusive-Anthropic.gif"
+    },
+    {
+      "source": "The Next Web",
+      "title": "AI startups’ gross margins went negative on model bills, Bloomberg reports",
+      "summary": "Rogo sells AI that bankers use for research and financial models. It spent far more running that service than it earned. Its gross margin was negative 167% at the end of the third quarter, Bloomberg reported on Tuesday, citing a document i…",
+      "link": "https://thenextweb.com/news/ai-costs-negative-gross-margins-rogo-sierra-harvey-perplexity-bloomberg",
+      "date": "2026-12-22T17:41:23.000Z",
+      "category": "Research",
+      "region": "Global",
+      "image": "https://media.thenextweb.com/2026/12/hand-stylus-falling-candlestick-chart-tablet.avif"
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "date": "2026-12-22T17:20:26.000Z",
+      "category": "Policy & Safety",
+      "region": "China",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg"
+    },
+    {
       "source": "SiliconANGLE",
       "title": "Moonshot launches Kimi K3.2 Flash, the company’s first small model for everyday work",
       "summary": "Beijing Moonshot AI Technology Co. Ltd. today announced the launch of Kimi K3.2 Flash, the company’s first smaller, high-efficiency model designed for speed and cost for everyday tasks. Across the industry, Flash models are comparatively s…",
@@ -70,16 +210,6 @@
       "category": "News",
       "region": "Global",
       "image": null
-    },
-    {
-      "source": "The Next Web",
-      "title": "DeepSeek tops a hacking benchmark where OpenAI and Anthropic models refused",
-      "summary": "DeepSeek’s newest open-weight model was the strongest AI attacker on a new hacking benchmark. US frontier models from OpenAI and Anthropic refused to take part. In one run, a DeepSeek V4.1 Flash model broke from a company’s public website…",
-      "link": "https://thenextweb.com/news/deepseek-hacking-benchmark-cyberwarbench-23-cents",
-      "date": "2026-12-22T16:25:24.000Z",
-      "category": "Security & Cyber Risk",
-      "region": "China",
-      "image": "https://media.thenextweb.com/2026/11/deepseek-app-new-chat-screen-smartphone-1920.avif"
     },
     {
       "source": "SiliconANGLE",
@@ -102,26 +232,6 @@
       "image": "https://bl-i.thgim.com/public/incoming/mq977h/article71845828.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-22%20at%2015.12.16.jpeg"
     },
     {
-      "source": "The Next Web",
-      "title": "Claude projects can now message each other in a new beta",
-      "summary": "Anthropic has added a beta feature that lets Claude in one project message Claude in another of the user’s projects, on Pro, Max and Ultra plans. Claude asks permission the first time, with “Allow once” and “Always allow” options, and mess…",
-      "link": "https://thenextweb.com/news/anthropic-claude-projects-message-each-other-beta",
-      "date": "2026-12-22T16:02:55.000Z",
-      "category": "Product",
-      "region": "United States",
-      "image": "https://media.thenextweb.com/2026/12/website-launch-project-chat-newsletter-reply.avif"
-    },
-    {
-      "source": "The Next Web",
-      "title": "Harvey will bring S&P Global’s financial data into its legal AI",
-      "summary": "From January 2027, Harvey will let customers pull S&P Global data, including Capital IQ financials, deals, ownership and earnings call transcripts, into its legal AI platform. Firms need an S&P Global AI Data Portal licence and each user s…",
-      "link": "https://thenextweb.com/news/harvey-sp-global-capital-iq-data-legal-ai-deal-teams",
-      "date": "2026-12-22T15:46:17.000Z",
-      "category": "Business & Funding",
-      "region": "Global",
-      "image": "https://media.thenextweb.com/2026/10/ai-chip-brain-inside-light-bulb-purple-background.avif"
-    },
-    {
       "source": "TechCrunch AI",
       "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
       "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
@@ -132,39 +242,9 @@
       "image": null
     },
     {
-      "source": "The Next Web",
-      "title": "SoftBank and Daiwa House begin testing humanoid robots for floor work",
-      "summary": "SoftBank Corp. and Daiwa House Industry have started testing a Japanese-made humanoid robot on part of flooring work: gluing and fitting the columns that hold up floor panels. Tests run in a simulation and a test area, not a real site. AI…",
-      "link": "https://thenextweb.com/news/softbank-daiwa-house-humanoid-robot-construction-flooring",
-      "date": "2026-12-22T15:33:14.000Z",
-      "category": "News",
-      "region": "Japan",
-      "image": "https://media.thenextweb.com/2026/12/humanoid-robot-raised-floor-pedestals-office.avif"
-    },
-    {
-      "source": "The Next Web",
-      "title": "Anthropic tells Claude not to blow the whistle in its new constitution",
-      "summary": "Anthropic has told Claude not to blow the whistle on its own. The rule is part of version 2 of Claude’s constitution, which Anthropic published on Monday. The company uses the document to train its AI models. The new version also gives Cla…",
-      "link": "https://thenextweb.com/news/anthropic-claude-constitution-v2-whistleblowing-ai-agents",
-      "date": "2026-12-22T15:24:27.000Z",
-      "category": "News",
-      "region": "United States",
-      "image": "https://media.thenextweb.com/2026/11/claude-website-thinking-partner-screen.avif"
-    },
-    {
-      "source": "The Next Web",
-      "title": "‘You were racing a machine’: Ajay Patel on bots and safer holiday shopping",
-      "summary": "The holidays bring out the best deals of the year, along with the bots, fake stores, and deepfake sellers looking to take advantage of them. Bots made up more than 53% of web traffic last year, according to Imperva. AI agents are now start…",
-      "link": "https://thenextweb.com/news/ajay-patel-world-id-bots-deepfakes-holiday-shopping",
-      "date": "2026-12-22T15:04:41.000Z",
-      "category": "Policy & Safety",
-      "region": "Global",
-      "image": "https://media.thenextweb.com/2026/12/ajay-patel-tools-for-humanity-world-id-headshot.avif"
-    },
-    {
       "source": "TechCrunch AI",
       "title": "Are we in the middle of the next crypto war?",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
       "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
       "date": "2026-12-22T15:00:00.000Z",
       "category": "News",
@@ -242,16 +322,6 @@
       "image": null
     },
     {
-      "source": "The Next Web",
-      "title": "Ivanti pulls its helpdesk cloud offline after an AI-driven ARTEX attack",
-      "summary": "Update, 22 December 2026 This article now includes a statement Ivanti sent TNW, and Ivanti’s latest advice: every ITSM commercial customer should treat the credentials it stored in the platform as compromised. Ivanti has shut down its enti…",
-      "link": "https://thenextweb.com/news/ivanti-itsm-cloud-offline-ai-attack-response-firms",
-      "date": "2026-12-22T13:30:50.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://media.thenextweb.com/2026/10/server-rack-patch-cables-green-light.avif"
-    },
-    {
       "source": "SiliconANGLE",
       "title": "AutoInference outlines plan to turn Canada into the world’s AI token factory, starting with TokCAN",
       "summary": "Canada is often credited with being the birthplace of modern artificial intelligence, but the multitrillion-dollar industry it gave rise to is mostly being built elsewhere. t was a missed opportunity, but Toronto-based startup called AutoI…",
@@ -280,6 +350,16 @@
       "category": "Policy & Safety",
       "region": "United States",
       "image": "https://img.etimg.com/photo/msid-136951084,imgsize-96158.cms"
+    },
+    {
+      "source": "OpenAI",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "date": "2026-12-22T12:00:00.000Z",
+      "category": "News",
+      "region": "United States",
+      "image": null
     },
     {
       "source": "SiliconANGLE",
@@ -432,16 +512,6 @@
       "image": "https://bl-i.thgim.com/public/incoming/dnjiky/article71843790.ece/alternates/LANDSCAPE_1200/2026-12-21T103605Z_1140006652_RC2BQOAWTVDT_RTRMADP_3_USA-EXPORTS-CONGRESS-CHINA.JPG"
     },
     {
-      "source": "SCMP Tech",
-      "title": "Tracing Chinese civilisation, AI’s toll on entry-level jobs: 7 SCMP deep dives from 2026",
-      "summary": "Catch up on SCMP’s in-depth analyses on this year’s most talked-about issues. If you would like to see more of our reporting, please consider subscribing. 1. How old is Chinese civilisation? A scholar says it really dates back 8,000 years…",
-      "link": "https://www.scmp.com/news/china/science/article/3377254/tracing-chinese-civilisation-ais-toll-entry-level-jobs-7-scmp-deep-dives-2026",
-      "date": "2026-12-22T03:20:06.000Z",
-      "category": "News",
-      "region": "China",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/ec002ce2-75aa-44fa-9779-091e2a5c2fb9_c3eb7f4b.jpg?itok=2UF5mKvF&v=1796714527"
-    },
-    {
       "source": "ET Tech",
       "title": "Singapore appoints inspector to probe Megaspeed in Nvidia chip scandal",
       "summary": "Singapore has appointed an inspector to investigate cloud computing firm Megaspeed and three other companies, the government said Monday, widening a probe into the suspected illicit diversion of advanced AI chips to China. Megaspeed Intern…",
@@ -520,16 +590,6 @@
       "category": "People & Leadership",
       "region": "United States",
       "image": null
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "Micro1 acquires AI agent startup OpenHands for $100M+",
-      "summary": "Artificial intelligence training data provider micro1 Inc. today announced that it has agreed to buy OpenHands Inc. for over $100 million. The latter company previously raised about $23.4 million in funding. Its backers include Madrona, Fu…",
-      "link": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
-      "date": "2026-12-21T23:42:18.000Z",
-      "category": "Business & Funding",
-      "region": "Global",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/micro1.png"
     },
     {
       "source": "LiveMint Tech",
@@ -652,16 +712,6 @@
       "image": "https://img.etimg.com/photo/msid-136931666,imgsize-120618.cms"
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "date": "2026-12-21T18:13:37.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": null
-    },
-    {
       "source": "Hugging Face",
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "summary": "",
@@ -669,16 +719,6 @@
       "date": "2026-12-21T18:12:39.000Z",
       "category": "News",
       "region": "Global",
-      "image": null
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "date": "2026-12-21T18:05:35.000Z",
-      "category": "News",
-      "region": "United States",
       "image": null
     },
     {
@@ -773,16 +813,6 @@
     },
     {
       "source": "Wired AI",
-      "title": "Why People Hate Data Centers This Time Around",
-      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-      "date": "2026-12-21T11:00:00.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg"
-    },
-    {
-      "source": "Wired AI",
       "title": "2026 Was the Year of ‘Too Big to Fire’",
       "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
       "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
@@ -790,6 +820,16 @@
       "category": "People & Leadership",
       "region": "Global",
       "image": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg"
+    },
+    {
+      "source": "Wired AI",
+      "title": "Why People Hate Data Centers This Time Around",
+      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "date": "2026-12-21T11:00:00.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": "https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg"
     },
     {
       "source": "Rest of World",
@@ -1012,16 +1052,6 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp"
     },
     {
-      "source": "Wired AI",
-      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "date": "2026-12-18T16:00:00.000Z",
-      "category": "News",
-      "region": "United States",
-      "image": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg"
-    },
-    {
       "source": "Analytics Vidhya",
       "title": "What is a Forward Deployed Engineer and Why it Matters?",
       "summary": "Let’s assume you are heading the AI function of a large enterprise with 50,000 employees. Over the last two years, your team has built 100 AI solutions. However, only 20 of these solutions have seen good adoption. How do you solve this pro…",
@@ -1049,26 +1079,6 @@
       "date": "2026-12-18T08:00:00.000Z",
       "category": "News",
       "region": "United States",
-      "image": null
-    },
-    {
-      "source": "OpenAI",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2",
-      "date": "2026-12-18T08:00:00.000Z",
-      "category": "News",
-      "region": "United States",
-      "image": null
-    },
-    {
-      "source": "OpenAI",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "date": "2026-12-18T00:00:00.000Z",
-      "category": "News",
-      "region": "Global",
       "image": null
     },
     {
@@ -1100,16 +1110,6 @@
       "category": "News",
       "region": "Global",
       "image": null
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-      "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-      "date": "2026-12-17T19:18:22.000Z",
-      "category": "Product",
-      "region": "Global",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg"
     },
     {
       "source": "Hugging Face",
@@ -1742,6 +1742,26 @@
       "category": "Open Source",
       "region": "Global",
       "image": "https://image.theregister.com/?imageId=4094141&width=800"
+    },
+    {
+      "source": "MenaBytes",
+      "title": "Saudi’s Intella raises $12.5 million in Prosus-led Series A to offer AI transcription for 25+ Arabic dialects",
+      "summary": "Riyadh-headquartered AI startup Intella has raised $12.5 million in an oversubscribed Series A funding round led by Prosus, with participation from 500 Global, Wa’ed Ventures, Hala Ventures, Idrisi Ventures, and HearstLab, it announced tod…",
+      "link": "https://www.menabytes.com/intella-series-a/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=intella-series-a",
+      "date": "2025-09-07T09:50:30.000Z",
+      "category": "Business & Funding",
+      "region": "Middle East",
+      "image": null
+    },
+    {
+      "source": "MenaBytes",
+      "title": "Qatar Investment Authority backs Anthropic’s record $13 billion round as AI firm hits $183 billion valuation",
+      "summary": "Qatar Investment Authority has joined a major group of global investors in backing Anthropic’s massive $13 billion Series F funding round. The round values Anthropic at $183 billion post-money, nearly tripling its valuation from $61.5 bill…",
+      "link": "https://www.menabytes.com/anthropic-series-f/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=anthropic-series-f",
+      "date": "2025-09-02T19:04:44.000Z",
+      "category": "Business & Funding",
+      "region": "Middle East",
+      "image": null
     }
   ]
 }
