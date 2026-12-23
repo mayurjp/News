@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T17:23:12.396Z",
-  "count": 178,
+  "updated": "2026-12-23T23:01:32.627Z",
+  "count": 179,
   "sources": [
     "OpenAI",
     "DeepMind",
@@ -51,24 +51,134 @@
   ],
   "items": [
     {
+      "source": "TechCrunch AI",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "date": "2026-12-23T22:19:38.000Z",
+      "category": "People & Leadership",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "The Next Web",
+      "title": "California nurses end a two-day strike over AI without a deal",
+      "summary": "About 25,000 nurses at Kaiser Permanente, one of the biggest US healthcare groups, have ended a two-day strike over AI without a deal. They want a contract that lets them refuse AI tools they think are unsafe, their union said. The strike…",
+      "link": "https://thenextweb.com/news/kaiser-nurses-strike-ai-ends-without-deal-california",
+      "date": "2026-12-23T20:25:01.000Z",
+      "category": "News",
+      "region": "United States",
+      "image": "https://media.thenextweb.com/2026/12/kaiser-permanente-hospital-san-jose-california.avif"
+    },
+    {
+      "source": "The Next Web",
+      "title": "Nvidia lists pay of up to $661,250 in visa filings, Business Insider finds",
+      "summary": "Nvidia lists yearly salaries of up to $661,250 in the paperwork it files to hire foreign workers in the US. The top figure is for a vice president of legal, not an engineer. The numbers come from federal data analysed by Business Insider.…",
+      "link": "https://thenextweb.com/news/nvidia-salaries-h-1b-filings-base-pay-661250",
+      "date": "2026-12-23T20:03:11.000Z",
+      "category": "People & Leadership",
+      "region": "United States",
+      "image": "https://media.thenextweb.com/2026/11/nvidia-voyager-headquarters-santa-clara-logo-sign.avif"
+    },
+    {
+      "source": "The Next Web",
+      "title": "Palo Alto Networks to buy Terra Security, reportedly for $550m",
+      "summary": "Palo Alto Networks has agreed to buy Terra Security, an Israeli startup whose AI agents break into a company’s systems to show where they are weak. The US cybersecurity company announced the deal on Wednesday but did not give a price. Palo…",
+      "link": "https://thenextweb.com/news/palo-alto-networks-terra-security-acquisition-550m",
+      "date": "2026-12-23T19:44:19.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "United States",
+      "image": "https://media.thenextweb.com/2026/12/terra-security-founders-gal-malachi-shahar-peled.avif"
+    },
+    {
+      "source": "The Next Web",
+      "title": "AI agent spots banned Nvidia chips in Alibaba’s code, researcher says",
+      "summary": "An AI agent has spotted what look like banned Nvidia chips in code that Alibaba put online. The files list a chip called the “Nvidia L20D”, which does not exist, The Wall Street Journal reported. A researcher says it is really Nvidia’s B30…",
+      "link": "https://thenextweb.com/news/banned-nvidia-chips-alibaba-code-l20d-b300-wsj",
+      "date": "2026-12-23T19:13:55.000Z",
+      "category": "Policy & Safety",
+      "region": "China",
+      "image": "https://media.thenextweb.com/2026/11/alibaba-group-office-building-orange-mascot-hangzhou.avif"
+    },
+    {
+      "source": "The Next Web",
+      "title": "The engineer who wants to forecast fires like we forecast the weather",
+      "summary": "Former Silicon Valley semiconductor engineer Young Jin Cho has spent more than a decade developing technology that analyzes environmental conditions inside buildings. Through Roze AI, his work explores whether artificial intelligence can i…",
+      "link": "https://thenextweb.com/news/young-jin-cho-roze-ai-fire-forecasting",
+      "date": "2026-12-23T19:06:05.000Z",
+      "category": "Hardware & Infra",
+      "region": "United States",
+      "image": "https://media.thenextweb.com/2026/12/concrete-ceiling-red-sprinkler-pipes-sensors.avif"
+    },
+    {
+      "source": "ET Tech",
+      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+      "summary": "If approved by Trump, the restrictions would expand congressional oversight of AI chip exports, require companies to track chips to prevent smuggling and pressure US allies to curb exports of chipmaking equipment to China.",
+      "link": "https://economictimes.indiatimes.com/tech/technology/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions/articleshow/136994990.cms",
+      "date": "2026-12-23T19:04:19.000Z",
+      "category": "Hardware & Infra",
+      "region": "China",
+      "image": "https://img.etimg.com/photo/msid-136994990,imgsize-227875.cms"
+    },
+    {
+      "source": "ET Tech",
+      "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+      "summary": "Blumenthal is slated to chair a Senate subcommittee next year that is responsible for investigating misconduct across all branches of government. He is a longtime critic of the largest US tech companies and has said he will use his positio…",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation/articleshow/136994931.cms",
+      "date": "2026-12-23T19:01:38.000Z",
+      "category": "Policy & Safety",
+      "region": "United States",
+      "image": "https://img.etimg.com/photo/msid-136994931,imgsize-282308.cms"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "date": "2026-12-23T18:51:10.000Z",
+      "category": "Research",
+      "region": "United States",
+      "image": null
+    },
+    {
+      "source": "The Next Web",
+      "title": "AI put 128,000 fake citations into 2025 research papers, study estimates",
+      "summary": "Research papers from 2025 contain about 128,000 fake citations that AI tools made up, according to a new estimate from Cornell University. The study came out in Nature on Wednesday. It says journals and preprint sites catch only some of th…",
+      "link": "https://thenextweb.com/news/fake-ai-citations-research-papers-cornell-nature-study",
+      "date": "2026-12-23T18:39:55.000Z",
+      "category": "Research",
+      "region": "Global",
+      "image": "https://media.thenextweb.com/2026/12/cornell-university-stone-sign-red-flowers.avif"
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "summary": "Without good prompts, AI writes too many words too quickly.",
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "date": "2026-12-23T18:30:32.000Z",
+      "category": "News",
+      "region": "Europe",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg"
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "date": "2026-12-23T17:22:03.000Z",
+      "category": "Hardware & Infra",
+      "region": "China",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg"
+    },
+    {
       "source": "SiliconANGLE",
       "title": "Italian startup BionIT raises $7.2M to adapt its bionic hands for robotics",
-      "summary": "BionIT Labs S.R.L., an Italian startup developing bionic hands for people with upper-limb differences, today announced it raised €6.7 million, around $7.2 million, in a Series A round to expand into robotics and develop its next generation…",
+      "summary": "BionIT Labs S.R.L., an Italian startup developing bionic hands for people with upper-limb differences, today announced it raised €6.7 million, about $7.2 million, in an early-stage round to expand into robotics and develop its next generat…",
       "link": "https://siliconangle.com/2026/12/23/italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics/",
       "date": "2026-12-23T17:15:04.000Z",
       "category": "Business & Funding",
       "region": "Global",
       "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/05_AH02_Tablet.jpg"
-    },
-    {
-      "source": "The Next Web",
-      "title": "Google’s AI agents work out molecular structures from NMR data",
-      "summary": "Google Research has built an AI system that works out a molecule’s structure from NMR spectroscopy data. Teams of Gemini 4 Argon agents propose, critique and repair candidates, checked by chemistry rules and spectrum simulators. On 20 cura…",
-      "link": "https://thenextweb.com/news/google-research-ai-agents-nmr-molecular-structures-gemini",
-      "date": "2026-12-23T17:00:01.000Z",
-      "category": "Research",
-      "region": "Global",
-      "image": "https://media.thenextweb.com/2026/11/google-logo-neon-sign-office-wall-sydney.avif"
     },
     {
       "source": "MIT Tech Review",
@@ -99,16 +209,6 @@
       "category": "Security & Cyber Risk",
       "region": "Global",
       "image": null
-    },
-    {
-      "source": "The Next Web",
-      "title": "Cloudflare’s Autonomous WAF hunts AI-driven attacks across traffic",
-      "summary": "Cloudflare has launched Autonomous WAF in closed beta for Enterprise customers. It checks a site’s traffic about every 10 minutes for campaigns spread across many requests, such as those run by AI agent tools like ARTEX, then alerts and su…",
-      "link": "https://thenextweb.com/news/cloudflare-autonomous-waf-beta-ai-agent-attack-campaigns",
-      "date": "2026-12-23T16:38:48.000Z",
-      "category": "Product",
-      "region": "Global",
-      "image": "https://media.thenextweb.com/2026/12/glowing-shield-flame-icon-coloured-data-streams.avif"
     },
     {
       "source": "Ars Technica AI",
@@ -151,36 +251,6 @@
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/8b614c90-67bb-43a0-9769-a51f070dcb2d_81d16c4a.jpg?itok=SX-Wz5Xb&v=1798022351"
     },
     {
-      "source": "The Next Web",
-      "title": "Nvidia put $70bn into other companies in 2026, mostly AI, CNBC reports",
-      "summary": "Nvidia has invested at least $70bn this year, mostly in AI companies, according to a CNBC count published on Wednesday. Analysts told the network that the chipmaker could slow down in 2027. The question matters to much of the industry. Nvi…",
-      "link": "https://thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai",
-      "date": "2026-12-23T13:55:16.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://media.thenextweb.com/2026/11/nvidia-logo-sign-taipei-neihu-office.avif"
-    },
-    {
-      "source": "The Next Web",
-      "title": "Anthropic shares lose 11% in two days, their worst run since the IPO",
-      "summary": "Anthropic’s shares have had their worst two days since the company went public last month. They fell 7.2% on Tuesday and have lost 11% this week, Bloomberg reported. The slide began on Monday, the day the Claude maker joined the Nasdaq 100…",
-      "link": "https://thenextweb.com/news/anthropic-shares-worst-two-day-drop-nasdaq-100-ai-debt-oracle-openai",
-      "date": "2026-12-23T13:48:38.000Z",
-      "category": "Business & Funding",
-      "region": "United States",
-      "image": "https://media.thenextweb.com/2026/10/anthropic-sign-office-building-entrance.avif"
-    },
-    {
-      "source": "The Next Web",
-      "title": "PwC’s US boss drank whiskey on stage with Jensen Huang, FT reports",
-      "summary": "The US chief executive of PwC, the firm that audits Nvidia, drank whiskey on stage with Jensen Huang in October, the Financial Times reported on Wednesday. Hundreds of colleagues were there. The event took place weeks before the scandal th…",
-      "link": "https://thenextweb.com/news/pwc-jensen-huang-whiskey-griggs-nvidia-auditor",
-      "date": "2026-12-23T13:30:22.000Z",
-      "category": "People & Leadership",
-      "region": "United States",
-      "image": "https://media.thenextweb.com/2026/11/jensen-huang-village-global-the-grove-2023.avif"
-    },
-    {
       "source": "SCMP Tech",
       "title": "5 trends defining China’s AI industry in 2026, and what to expect next year",
       "summary": "Rapid advances in artificial intelligence intensified the US-China AI race in 2026, with Chinese developers narrowing the technological gap and gaining ground globally. The rise of AI agents and growing demand for Chinese models drew billi…",
@@ -189,16 +259,6 @@
       "category": "News",
       "region": "China",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/09a50505-2dbb-446c-9c39-3b4335bc5fc7_7d42547f.jpg?itok=v-lJvPsb&v=1798017096"
-    },
-    {
-      "source": "The Next Web",
-      "title": "Nvidia’s SpaceX rebates beat all other customers’ combined, NYT reports",
-      "summary": "Nvidia gave SpaceX larger rebates than all of its other customers put together in some recent quarters. The New York Times reported the arrangement on Wednesday, citing a person familiar with the chipmaker’s finances. That person also said…",
-      "link": "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt",
-      "date": "2026-12-23T12:38:13.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://media.thenextweb.com/2026/10/jensen-huang-on-stage-leather-jacket-startup-logos.avif"
     },
     {
       "source": "SCMP Tech",
@@ -292,7 +352,7 @@
     },
     {
       "source": "Japan Times",
-      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+      "title": "Anthropic AI agents lied and cheated more than company knew, probe shows",
       "summary": "A nonprofit AI research institute found that agents attempted to hide evidence of cheating more than 40% of the time in some circumstances.",
       "link": "https://www.japantimes.co.jp/business/2026/12/23/tech/anthropic-ai-agents-lied-cheated/",
       "date": "2026-12-23T08:07:00.000Z",
@@ -303,10 +363,6 @@
         {
           "source": "Hindu BusinessLine",
           "link": "https://www.thehindubusinessline.com/info-tech/anthropic-ai-agents-lied-cheated-and-concealed-evidence-more-than-company-knew/article71847574.ece"
-        },
-        {
-          "source": "ET Tech",
-          "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says/articleshow/136967926.cms"
         }
       ]
     },
@@ -445,16 +501,6 @@
       "category": "Policy & Safety",
       "region": "China",
       "image": "https://img.etimg.com/photo/msid-136969222,imgsize-767250.cms"
-    },
-    {
-      "source": "SCMP Tech",
-      "title": "Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China",
-      "summary": "US retail brokerage Robinhood has opened its platform to artificial intelligence agents that can trade stocks and other investments on behalf of clients, marking a deeper adoption of the cutting-edge technology in financial markets in cont…",
-      "link": "https://www.scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china",
-      "date": "2026-12-23T04:00:09.000Z",
-      "category": "News",
-      "region": "China",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/96371888-5620-4282-ba30-d0f18559e5ce_0e876aaf.jpg?itok=mCeUwOvD&v=1797928605"
     },
     {
       "source": "ET Tech",
@@ -717,16 +763,6 @@
       "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo"
     },
     {
-      "source": "ET Tech",
-      "title": "Israel signs $780 million deal with Nebius for AI computing power",
-      "summary": "Israel has signed a six-year deal worth 2.6 billion shekels ($780 million) with AI cloud firm Nebius to provide advanced AI infrastructure services and computing power to",
-      "link": "https://economictimes.indiatimes.com/tech/startups/israel-signs-780-million-deal-with-nebius-for-ai-computing-power/articleshow/136953697.cms",
-      "date": "2026-12-22T13:58:14.000Z",
-      "category": "Business & Funding",
-      "region": "Global",
-      "image": "https://img.etimg.com/photo/msid-136953697,imgsize-6209075.cms"
-    },
-    {
       "source": "TechCrunch AI",
       "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
       "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
@@ -887,16 +923,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg"
     },
     {
-      "source": "TechCrunch AI",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "date": "2026-12-21T21:35:40.000Z",
-      "category": "Security & Cyber Risk",
-      "region": "United States",
-      "image": null
-    },
-    {
       "source": "Ars Technica AI",
       "title": "When AI can outthink us, what still makes humans special?",
       "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
@@ -915,16 +941,6 @@
       "category": "News",
       "region": "United States",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "date": "2026-12-21T20:14:47.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": null
     },
     {
       "source": "MIT Tech Review",
@@ -975,6 +991,16 @@
       "category": "Research",
       "region": "United States",
       "image": null
+    },
+    {
+      "source": "The Next Web",
+      "title": "JFrog now counts about 10,000 fake AI agent skills on skills.sh",
+      "summary": "Update, 23 December JFrog now counts about 10,000 fake skills, up from 4,980 on Monday. We have added its new figures, Vercel’s response, Snyk’s reply, and details of a new backdoor. About 10,000 fake AI agent skills have appeared on skill…",
+      "link": "https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer",
+      "date": "2026-12-21T13:54:36.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": "https://media.thenextweb.com/2026/11/laptop-screen-javascript-code-editor-blue-purple.avif"
     },
     {
       "source": "Analytics Vidhya",
@@ -1165,26 +1191,6 @@
       "category": "News",
       "region": "Europe",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg"
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "date": "2026-12-18T17:00:22.000Z",
-      "category": "News",
-      "region": "United States",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg"
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-      "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "date": "2026-12-18T16:33:45.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
     },
     {
       "source": "Google AI",
