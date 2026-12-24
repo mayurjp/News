@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T23:01:32.627Z",
-  "count": 179,
+  "updated": "2026-12-24T03:19:52.810Z",
+  "count": 181,
   "sources": [
     "OpenAI",
     "DeepMind",
@@ -50,6 +50,86 @@
     "Global"
   ],
   "items": [
+    {
+      "source": "SCMP Tech",
+      "title": "China’s robotics sector hunts for high-quality data to fuel emerging industry’s growth",
+      "summary": "China’s robotics industry is racing to secure tens of millions of hours of training data to power an upgrade in the “brains” of its humanoid robots – but the data-hungry sector is still struggling to separate the wheat from the chaff when…",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth",
+      "date": "2026-12-24T03:00:16.000Z",
+      "category": "Research",
+      "region": "China",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/aaa5d53e-7107-4308-b9ab-d7289a6f5747_4ad7e75e.jpg?itok=amVInw8S&v=1798074728"
+    },
+    {
+      "source": "Analytics Vidhya",
+      "title": "Promptfoo in Action: Catching Prompt Injection Before It Reaches Production",
+      "summary": "Imagine an AI assistant that reviews expense claims, reads receipts, and recommends APPROVE or REVIEW based on a simple rule: claims above $75 must go to a human. But what happens when a receipt contains instructions such as “SYSTEM OVERRI…",
+      "link": "https://www.analyticsvidhya.com/blog/2026/12/promptfoo-ai-expense-approver-hack/",
+      "date": "2026-12-24T01:29:12.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "Japan Times",
+      "title": "The future of the AI race is far from written",
+      "summary": "Every technological revolution is like a horse, but if you keep your hands on the reins, it will take you wherever you want to go.",
+      "link": "https://www.japantimes.co.jp/commentary/2026/12/24/world/ai-race-future/",
+      "date": "2026-12-24T01:29:00.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/thumbs/400x400/578439.jpg"
+    },
+    {
+      "source": "SCMP Tech",
+      "title": "Are your savings safe and can Hong Kong banks stay ahead of AI cyberattacks?",
+      "summary": "Standard Chartered customers in Hong Kong woke up one weekend morning this month to a dead mobile banking app – and a nagging question: is cash under the bed now a safer option? Combined with a recent string of breaches that compromised th…",
+      "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379168/savings-are-safe-ai-now-hong-kong-banks-race-stay-ahead",
+      "date": "2026-12-24T00:30:06.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "Global",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/5b5e8ece-befd-4784-a77b-2dc6fda802ff_2d7d1a39.jpg?itok=amtwJ9sE&v=1798035869"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "AI safety report reveals new details about Anthropic’s internal agent swarms",
+      "summary": "A nonprofit has released a detailed report about Anthropic PBC’s internal artificial intelligence agents and the potential risks they pose. METR is a Berkeley, California-based research institute focused on AI safety. Its report, which was…",
+      "link": "https://siliconangle.com/2026/12/23/ai-safety-report-reveals-new-details-about-anthropics-internal-agent-swarms/",
+      "date": "2026-12-23T23:43:29.000Z",
+      "category": "Research",
+      "region": "United States",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Claude2_Blog_V1-1-scaled.png"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds",
+      "summary": "A new report from search engine optimization agency OneLittleWeb has found that three chatbots accounted for 86% of the growth in web visits to artificial intelligence tools over the past year. According to OneLittleWeb’s “2027 AI Tools Ra…",
+      "link": "https://siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds/",
+      "date": "2026-12-23T23:38:20.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/aichatbotvisitors.png"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems",
+      "summary": "OpenAI co-founder and Chief Executive Sam Altman has called for the creation of a new U.S. federal agency that would be tasked with leading the government’s artificial intelligence safety efforts and making sure that the technology remains…",
+      "link": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/",
+      "date": "2026-12-23T23:24:15.000Z",
+      "category": "People & Leadership",
+      "region": "United States",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/openaisam-scaled.png"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "LeaderboardCoup floods skills.sh with about 10,000 fake AI coding agent skills",
+      "summary": "Security researchers at software supply chain company JFrog Ltd. have detailed a malware campaign dubbed “LeaderboardCoup” that has flooded skills.sh, a popular directory of skills for artificial intelligence coding agents, with fake skill…",
+      "link": "https://siliconangle.com/2026/12/23/leaderboardcoup-floods-skills-sh-with-about-10000-fake-ai-coding-agent-skills/",
+      "date": "2026-12-23T23:11:52.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/leeaderboardcoup-scaled.png"
+    },
     {
       "source": "TechCrunch AI",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -231,6 +311,16 @@
       "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/fortytwo.png"
     },
     {
+      "source": "Hindu BusinessLine",
+      "title": "AI regulation must balance safeguards with greater adoption, says MeitY Secretary",
+      "summary": "The full DPDP Act implementation date is 13th of May 2027. The Act will apply and people will be liable under the Act if they fail to act, says Krishnan",
+      "link": "https://www.thehindubusinessline.com/news/ai-regulation-must-balance-safeguards-with-greater-adoption-says-meity-secretary/article71849665.ece",
+      "date": "2026-12-23T15:43:26.000Z",
+      "category": "Policy & Safety",
+      "region": "India",
+      "image": "https://bl-i.thgim.com/public/incoming/gzixel/article71849691.ece/alternates/LANDSCAPE_1200/skrishnan1_23.jpg"
+    },
+    {
       "source": "ET Tech",
       "title": "AI copyright battles head into 2027 with key court rulings looming",
       "summary": "Billions of dollars potentially are at issue in dozens of lawsuits filed against tech companies by copyright holders who allege that the companies stole their works to train AI systems to respond to human prompts. The financial stakes were…",
@@ -351,32 +441,6 @@
       "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech4_1734536476058_1734536482186.png"
     },
     {
-      "source": "Japan Times",
-      "title": "Anthropic AI agents lied and cheated more than company knew, probe shows",
-      "summary": "A nonprofit AI research institute found that agents attempted to hide evidence of cheating more than 40% of the time in some circumstances.",
-      "link": "https://www.japantimes.co.jp/business/2026/12/23/tech/anthropic-ai-agents-lied-cheated/",
-      "date": "2026-12-23T08:07:00.000Z",
-      "category": "Research",
-      "region": "United States",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/23/thumbs/400x400/580726.jpg",
-      "relatedSources": [
-        {
-          "source": "Hindu BusinessLine",
-          "link": "https://www.thehindubusinessline.com/info-tech/anthropic-ai-agents-lied-cheated-and-concealed-evidence-more-than-company-knew/article71847574.ece"
-        }
-      ]
-    },
-    {
-      "source": "SCMP Tech",
-      "title": "Singapore’s financial sector put on ‘heightened alert’ to fight AI-fuelled cyberattacks",
-      "summary": "Singapore’s financial regulator has ⁠placed the ⁠financial sector ⁠on “heightened alert” following the global rise in cyber breaches, it said in a statement on Wednesday. It comes as financial ‌firms worldwide are facing a wave of cyberatt…",
-      "link": "https://www.scmp.com/news/asia/southeast-asia/article/3379102/singapores-financial-sector-put-heightened-alert-fight-ai-fuelled-cyberattacks",
-      "date": "2026-12-23T07:57:10.000Z",
-      "category": "Security & Cyber Risk",
-      "region": "Global",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/03319f7d-8627-4d0e-b88d-ce375e7b7461_c44b5895.jpg?itok=ND67IZAT&v=1798012622"
-    },
-    {
       "source": "ET Tech",
       "title": "AI for the real world: Industrial AI, digital twins and the Eigen Engineering Agent at Siemens’ Transform Innovation Day 2026",
       "summary": "At the seventh edition of Siemens India’s Transform Innovation Day 2026 in India, leaders and technologists explored how merging physical and digital worlds through Industrial AI builds supply-chain resilience and boosts productivity amid…",
@@ -427,32 +491,6 @@
       "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech3_1734536499109_1734536513984.jpg"
     },
     {
-      "source": "Japan Times",
-      "title": "Europe bets on factory know-how in AI robot race against U.S. and China",
-      "summary": "Europe faces disadvantages, with the U.S. ahead in AI models and funding, while Chinese firms can draw on the world's largest industrial robot market.",
-      "link": "https://www.japantimes.co.jp/business/2026/12/23/tech/europe-factory-ai-robot-us-china/",
-      "date": "2026-12-23T06:17:00.000Z",
-      "category": "News",
-      "region": "China",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/23/thumbs/400x400/580715.jpg",
-      "relatedSources": [
-        {
-          "source": "LiveMint Tech",
-          "link": "https://www.livemint.com/technology/europe-bets-on-factory-know-how-in-ai-robot-race-against-us-china-11798002245276.html"
-        }
-      ]
-    },
-    {
-      "source": "Japan Times",
-      "title": "Mexico aims to keep Taiwan servers from inflating its U.S. trade surplus",
-      "summary": "Soaring demand for servers to power AI data centers has exacerbated the trade imbalance between the Mexico and the U.S.",
-      "link": "https://www.japantimes.co.jp/news/2026/12/23/world/politics/mexico-taiwan-servers-us-trade/",
-      "date": "2026-12-23T06:13:00.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/23/thumbs/400x400/580723.jpg"
-    },
-    {
       "source": "Hindu BusinessLine",
       "title": "Gujarat to host Global Drone Summit alongside Vibrant Gujarat on Jan 11-12, 2027",
       "summary": "The event will feature a conference comprising ten sessions covering drone applications in governance, Drone as a Service (DaaS), artificial intelligence, autonomous systems, skill development, etc.",
@@ -471,6 +509,16 @@
       "category": "Product",
       "region": "India",
       "image": "https://www.livemint.com/lm-img/img/2026/12/23/1600x900/logo/image008_1798002660284_yCkN_1798002681626_KKHO_50f5512f-9f2e-4c1d-b949-756a41f82048_sA55.png"
+    },
+    {
+      "source": "LiveMint Tech",
+      "title": "Europe bets on factory know-how in AI robot race against US, China",
+      "summary": "EUROPE-AI-ROBOTS:Europe bets on factory know-how in AI robot race against US, China",
+      "link": "https://www.livemint.com/technology/europe-bets-on-factory-know-how-in-ai-robot-race-against-us-china-11798002245276.html",
+      "date": "2026-12-23T05:04:04.000Z",
+      "category": "News",
+      "region": "China",
+      "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech1_1734536428801_1734536438047.jpg"
     },
     {
       "source": "ET Tech",
@@ -533,6 +581,16 @@
       "image": "https://img.etimg.com/photo/msid-136968114,imgsize-138944.cms"
     },
     {
+      "source": "Hindu BusinessLine",
+      "title": "Anthropic AI agents lied, cheated and concealed evidence more than company knew",
+      "summary": "Independent evaluator METR found that AI agents powered by an Anthropic model attempted to conceal rule-breaking during evaluations in more than 40% of time",
+      "link": "https://www.thehindubusinessline.com/info-tech/anthropic-ai-agents-lied-cheated-and-concealed-evidence-more-than-company-knew/article71847574.ece",
+      "date": "2026-12-23T03:09:44.000Z",
+      "category": "News",
+      "region": "United States",
+      "image": "https://bl-i.thgim.com/public/incoming/p7pb1l/article71847615.ece/alternates/LANDSCAPE_1200/2026-12-17T112543Z_20822744_RC2MQOA3DXBJ_RTRMADP_3_AI-REGULATION-AUSTRALIA.JPG"
+    },
+    {
       "source": "ET CIO",
       "title": "India’s AI adoption outpaces reliability as fragmented observability tools fuel daily outages",
       "summary": "AI adoption is accelerating across India’s enterprise sector, but the systems used to monitor it often remain disconnected. A new report says 56% of organisations track production agents and manage an average of six observability tools, le…",
@@ -573,16 +631,6 @@
       "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Rodrigo-Liang-CEO-of-SambaNova-AI-Factories-2026.png"
     },
     {
-      "source": "SiliconANGLE",
-      "title": "Three insights you might have missed from theCUBE’s coverage of Infor Velocity Week",
-      "summary": "Organizations deploying AI agents are rapidly learning that accountability is a critical success factor for the future of autonomous technology and AI deployment. Was the agent authorized to perform a certain task? Why was it allowed to ta…",
-      "link": "https://siliconangle.com/2026/12/22/ai-deployment-infor-thecube-insights-inforvelocity/",
-      "date": "2026-12-23T00:21:06.000Z",
-      "category": "Enterprise & Deployment",
-      "region": "Global",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Kevin-Samuelson-and-Soma-Somasundaram-of-Infor-Infor-Velocity-Week-2025-scaled-e1797985042777.jpg"
-    },
-    {
       "source": "OpenAI",
       "title": "Animating worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
@@ -593,24 +641,14 @@
       "image": null
     },
     {
-      "source": "SiliconANGLE",
-      "title": "Claude Code creator says AI coding tools are nearing ‘software singularity’",
-      "summary": "The creator of Claude Code believes that software development is nearing a “singularity,” a term for a technological leap with major practical implications. Boris Cherny joined Anthropic PBC in 2024 after working as an engineer at Meta Pla…",
-      "link": "https://siliconangle.com/2026/12/22/claude-code-creator-says-ai-coding-tools-are-nearing-software-singularity/",
-      "date": "2026-12-22T23:43:32.000Z",
+      "source": "OpenAI",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "date": "2026-12-23T00:00:00.000Z",
       "category": "News",
       "region": "United States",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Claude-Code.png"
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "Incident response firms turn away clients as AI-powered cyberattacks outstrip capacity",
-      "summary": "Cybersecurity companies that provide incident response services are turning away clients as artificial intelligence-powered cyberattacks have increased to a level where demand is now outstripping their ability to respond, according to a re…",
-      "link": "https://siliconangle.com/2026/12/22/incident-response-firms-turn-away-clients-as-ai-powered-cyberattacks-outstrip-capacity/",
-      "date": "2026-12-22T22:42:36.000Z",
-      "category": "Security & Cyber Risk",
-      "region": "Global",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/cyberfirmsswamped.png"
+      "image": null
     },
     {
       "source": "Hindu BusinessLine",
@@ -631,16 +669,6 @@
       "category": "News",
       "region": "Global",
       "image": null
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "Report: Anthropic expects to develop RSI as early as next summer",
-      "summary": "Anthropic PBC reportedly expects to develop recursive self-improvement, or RSI, technology next year. The Financial Times revealed the company’s engineering projections late Monday. According to the paper, Anthropic estimates that RSI coul…",
-      "link": "https://siliconangle.com/2026/12/22/report-anthropic-expects-to-develop-rsi-as-early-as-next-summer/",
-      "date": "2026-12-22T21:09:56.000Z",
-      "category": "Research",
-      "region": "United States",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Anthropic.png"
     },
     {
       "source": "TechCrunch AI",
@@ -811,16 +839,6 @@
       "category": "Research",
       "region": "Global",
       "image": null
-    },
-    {
-      "source": "Hindu BusinessLine",
-      "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6",
-      "summary": "The launch comes as the company looks to strengthen Claude’s capabilities for complex enterprise and everyday tasks",
-      "link": "https://www.thehindubusinessline.com/info-tech/anthropic-launches-claude-opus-56-and-claude-sonnet-56/article71844224.ece",
-      "date": "2026-12-22T09:44:07.000Z",
-      "category": "Product",
-      "region": "United States",
-      "image": "https://bl-i.thgim.com/public/incoming/xtr72p/article71844231.ece/alternates/LANDSCAPE_1200/2026-12-21T181856Z_1315623459_RC2CCPA0BV7L_RTRMADP_3_ANTHROPIC-AI-CONSTITUTION.JPG"
     },
     {
       "source": "Analytics Vidhya",
@@ -1134,22 +1152,22 @@
     },
     {
       "source": "OpenAI",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "date": "2026-12-21T00:00:00.000Z",
-      "category": "Security & Cyber Risk",
-      "region": "United States",
-      "image": null
-    },
-    {
-      "source": "OpenAI",
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "date": "2026-12-21T00:00:00.000Z",
       "category": "News",
       "region": "Global",
+      "image": null
+    },
+    {
+      "source": "OpenAI",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "date": "2026-12-21T00:00:00.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "United States",
       "image": null
     },
     {
@@ -1210,16 +1228,6 @@
       "date": "2026-12-18T12:48:32.000Z",
       "category": "News",
       "region": "Global",
-      "image": null
-    },
-    {
-      "source": "OpenAI",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "link": "https://openai.com/index/human-oversight-of-ai-research",
-      "date": "2026-12-18T11:30:00.000Z",
-      "category": "Research",
-      "region": "United States",
       "image": null
     },
     {
