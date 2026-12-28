@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T20:46:14.996Z",
-  "count": 178,
+  "updated": "2026-12-28T01:12:56.869Z",
+  "count": 179,
   "sources": [
     "OpenAI",
     "DeepMind",
@@ -51,6 +51,56 @@
     "Global"
   ],
   "items": [
+    {
+      "source": "Japan Times",
+      "title": "Will AI vindicate Karl Marx?",
+      "summary": "Now that we are hurtling toward a future in which AI and robotics could eventually eliminate most work, Marx's big ideas seem newly relevant.",
+      "link": "https://www.japantimes.co.jp/commentary/2026/12/28/world/ai-karl-marx/",
+      "date": "2026-12-28T00:25:00.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/15/thumbs/400x400/578472.jpg"
+    },
+    {
+      "source": "SCMP Tech",
+      "title": "Can Southeast Asia afford to keep its options open in the US-China AI race?",
+      "summary": "Southeast Asian nations’ efforts to maintain control over their artificial intelligence infrastructure could become increasingly costly as the US-China rivalry threatens to force them to maintain separate systems for the technology, analys…",
+      "link": "https://www.scmp.com/week-asia/economics/article/3379305/can-southeast-asia-afford-keep-its-options-open-us-china-ai-race",
+      "date": "2026-12-28T00:00:11.000Z",
+      "category": "News",
+      "region": "China",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/12323d6d-a4e3-44d6-8271-62593276544e_cd515702.jpg?itok=9yfjdZ3u&v=1798171505"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "More than 50 Chinese payment firms targeted by hackers using AI tools",
+      "summary": "Hackers using artificial intelligence tools have targeted settlement accounts linked to more than 50 third-party payment firms in China in a series of attacks that have seen at least one company lose several million yuan, according to a re…",
+      "link": "https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/",
+      "date": "2026-12-27T23:02:21.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "China",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/chinesefinancialfirmshacking.png"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
+      "summary": "Google LLC today began rolling out new safeguards designed to stop its latest Gemini artificial intelligence models from being used to break widely used cryptography. Covered by the safeguards for now are Gemini 4 Carbon, the flagship mode…",
+      "link": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/",
+      "date": "2026-12-27T22:33:17.000Z",
+      "category": "Product",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/geminicryptographtyprotection.png"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "date": "2026-12-27T22:15:00.000Z",
+      "category": "Hardware & Infra",
+      "region": "Global",
+      "image": null
+    },
     {
       "source": "The Next Web",
       "title": "Claude Code’s creator hasn’t read every code change ‘in a while’",
@@ -250,16 +300,6 @@
       "category": "News",
       "region": "Japan",
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/27/thumbs/400x400/581280.jpg"
-    },
-    {
-      "source": "Japan Times",
-      "title": "AI toys win hearts in China despite safety concerns",
-      "summary": "Safety concerns have made major global toymakers reluctant to infuse products with artificial intelligence — making way for Chinese upstarts.",
-      "link": "https://www.japantimes.co.jp/business/2026/12/27/tech/ai-toys-china-safety-concerns/",
-      "date": "2026-12-26T23:55:00.000Z",
-      "category": "Policy & Safety",
-      "region": "China",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/27/thumbs/400x400/581254.jpg"
     },
     {
       "source": "TechCrunch AI",
@@ -594,16 +634,6 @@
       "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/AI-Wedding-Amid-Cyberattack-Chaos-1.png"
     },
     {
-      "source": "SiliconANGLE",
-      "title": "AI-generated text detector Pangram releases improved system to catch newest frontier models",
-      "summary": "Pangram Labs Inc., an artificial intelligence research lab that develops AI detection software, Wednesday released Pangram 4.2, improving detection of frontier models, working with challenging writing types and reducing false reports. Pang…",
-      "link": "https://siliconangle.com/2026/12/24/ai-generated-text-detector-pangram-releases-improved-system-to-catch-newest-frontier-models/",
-      "date": "2026-12-24T17:25:55.000Z",
-      "category": "Research",
-      "region": "Global",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/robot-examining-essay-cropped.png"
-    },
-    {
       "source": "TechCrunch AI",
       "title": "Why tech made us feel insane this year",
       "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
@@ -764,16 +794,6 @@
       "image": null
     },
     {
-      "source": "SiliconANGLE",
-      "title": "AI safety report reveals new details about Anthropic’s internal agent swarms",
-      "summary": "A nonprofit has released a detailed report about Anthropic PBC’s internal artificial intelligence agents and the potential risks they pose. METR is a Berkeley, California-based research institute focused on AI safety. Its report, which was…",
-      "link": "https://siliconangle.com/2026/12/23/ai-safety-report-reveals-new-details-about-anthropics-internal-agent-swarms/",
-      "date": "2026-12-23T23:43:29.000Z",
-      "category": "Research",
-      "region": "United States",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Claude2_Blog_V1-1-scaled.png"
-    },
-    {
       "source": "TechCrunch AI",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
@@ -802,16 +822,6 @@
       "category": "Policy & Safety",
       "region": "United States",
       "image": "https://img.etimg.com/photo/msid-136994931,imgsize-282308.cms"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "date": "2026-12-23T18:51:10.000Z",
-      "category": "Research",
-      "region": "United States",
-      "image": null
     },
     {
       "source": "Ars Technica AI",
