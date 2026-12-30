@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T16:11:14.651Z",
-  "count": 173,
+  "updated": "2026-12-30T22:09:48.364Z",
+  "count": 177,
   "sources": [
     "OpenAI",
     "DeepMind",
@@ -52,6 +52,106 @@
   ],
   "items": [
     {
+      "source": "SCMP Tech",
+      "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+      "summary": "Microsoft’s AI chief Mustafa Suleyman predicted a serious loss-of-control incident ⁠involving AI next year, ⁠alongside a wave of medical ⁠breakthroughs, as he urged labs and governments to put safety above all else. His warnings come as Wa…",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3379868/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027",
+      "date": "2026-12-30T21:38:10.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "United States",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/3db8c725-f31e-4105-bf31-0cd4452f58b7_314405f0.jpg?itok=w5i24Nz6&v=1798666627"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
+      "summary": "Oracle Corp. has taken out a multibillion-dollar loan from Broadcom Inc. to purchase data center equipment. The database maker didn’t specify what hardware it plans to purchase in the Tuesday regulatory filing that disclosed the deal. Acco…",
+      "link": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/",
+      "date": "2026-12-30T21:08:36.000Z",
+      "category": "Policy & Safety",
+      "region": "United States",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/OpenAI1.png",
+      "relatedSources": [
+        {
+          "source": "Hindu BusinessLine",
+          "link": "https://www.thehindubusinessline.com/info-tech/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips/article71871244.ece"
+        },
+        {
+          "source": "ET Tech",
+          "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-report/articleshow/137157195.cms"
+        }
+      ]
+    },
+    {
+      "source": "The Next Web",
+      "title": "Europe’s AI champions are scaling without going public",
+      "summary": "For years, the European tech debate has followed a familiar script. Startups here grow up, run out of local capital, then either sell to an American acquirer or list too late, too small or not at all. Policymakers fret, and founders compla…",
+      "link": "https://thenextweb.com/news/europe-ai-champions-private-secondary-market",
+      "date": "2026-12-30T19:50:47.000Z",
+      "category": "News",
+      "region": "Europe",
+      "image": "https://media.thenextweb.com/2026/12/european-parliament-building-member-flags.avif"
+    },
+    {
+      "source": "The Next Web",
+      "title": "D-Link launches 800G switch as it chases the AI data centre boom",
+      "summary": "D-Link, known for its home routers, has launched four data centre switches and seven optical parts for AI and cloud networks. It gave no prices and named no customers. The launch is part of a plan to win business from smaller AI data centr…",
+      "link": "https://thenextweb.com/news/d-link-ai-data-centre-switches",
+      "date": "2026-12-30T19:07:53.000Z",
+      "category": "Product",
+      "region": "Global",
+      "image": "https://media.thenextweb.com/2026/12/fibre-optic-cables-network-rack.avif"
+    },
+    {
+      "source": "The Next Web",
+      "title": "Translated buys 7.4 billion words of human translations to train its AI",
+      "summary": "Italy’s Translated has bought 7.4 billion words of human translations from TAUS to train Lara, its translation AI. It did not say how much it paid. In 2024, TAUS offered the same amount of data at more than 95% off, saying its old prices w…",
+      "link": "https://thenextweb.com/news/translated-taus-ai-translation-data",
+      "date": "2026-12-30T18:23:16.000Z",
+      "category": "Business & Funding",
+      "region": "Global",
+      "image": "https://media.thenextweb.com/2026/12/translated-taus-logos-blue-dots.avif"
+    },
+    {
+      "source": "The Next Web",
+      "title": "Sharon AI signs $920M deal and raises $330M for Australian site",
+      "summary": "Sharon AI is raising $330M to buy equipment for a data centre in Albury, Australia, with Oaktree as the lead investor. It also signed a $920M contract with an unnamed US AI company. Its total contract value has still fallen from $9.6B to $…",
+      "link": "https://thenextweb.com/news/sharon-ai-330m-albury-data-centre",
+      "date": "2026-12-30T17:52:32.000Z",
+      "category": "Business & Funding",
+      "region": "United States",
+      "image": "https://media.thenextweb.com/2026/10/ai-chip-brain-inside-light-bulb-purple-background.avif"
+    },
+    {
+      "source": "The Next Web",
+      "title": "Anthropic limits zero data retention on Opus 5.6, angering some customers",
+      "summary": "Anthropic’s new rule on data retention for Claude Opus 5.6 is angering some business customers, The Information reported on Tuesday. Many had a promise that the company would not store what they send to Claude. For its newest Opus model, t…",
+      "link": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers",
+      "date": "2026-12-30T17:31:19.000Z",
+      "category": "News",
+      "region": "United States",
+      "image": "https://media.thenextweb.com/2026/10/anthropic-sign-office-building-entrance.avif"
+    },
+    {
+      "source": "The Next Web",
+      "title": "Alibaba says its new AI can edit an image 100 times without spoiling it",
+      "summary": "Alibaba has launched Qwen-Image-3.5, an AI image model that it says keeps the rest of a picture intact through more than 100 edits. It charges $0.012 for a 1K image and ranks near the top for editing in blind votes on Arena. Alibaba has pu…",
+      "link": "https://thenextweb.com/news/alibaba-qwen-image-ai-editing-model",
+      "date": "2026-12-30T17:10:38.000Z",
+      "category": "Product",
+      "region": "China",
+      "image": "https://media.thenextweb.com/2026/10/qwen-logo-phone-alibaba-logo-orange-screen.avif"
+    },
+    {
+      "source": "The Next Web",
+      "title": "SpaceX reportedly used Claude to improve Grok for more than a year",
+      "summary": "Engineers at Elon Musk’s SpaceX secretly used Anthropic’s Claude models to train their own chatbot, Grok, The New York Times reported on Wednesday. SpaceX used Claude to improve Grok for more than a year. Last month, Anthropic complained,…",
+      "link": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+      "date": "2026-12-30T16:47:37.000Z",
+      "category": "People & Leadership",
+      "region": "United States",
+      "image": "https://media.thenextweb.com/2026/10/grok-logo-smartphone-laptop-keyboard.avif"
+    },
+    {
       "source": "TechCrunch AI",
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
@@ -60,6 +160,16 @@
       "category": "News",
       "region": "Global",
       "image": null
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "Entrust acquires PlainID to build enterprise trust layer for AI agents",
+      "summary": "To address the growing number of artificial intelligence agents, Entrust Corp., a global leader in identity-centric security, Tuesday announced it has acquired PlainID Ltd., an enterprise-scale authorization platform for policy-based acces…",
+      "link": "https://siliconangle.com/2026/12/30/entrust-acquires-plainid-to-build-enterprise-trust-layer-for-ai-agents/",
+      "date": "2026-12-30T14:25:03.000Z",
+      "category": "Business & Funding",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2024/10/ai-agents-walking.png"
     },
     {
       "source": "LiveMint Tech",
@@ -86,36 +196,6 @@
       "category": "News",
       "region": "Global",
       "image": null
-    },
-    {
-      "source": "The Next Web",
-      "title": "Google expects to match Nvidia on AI chip volume in 2027, Reuters reports",
-      "summary": "Google expects contract chipmakers such as TSMC to make about as many AI chips for it in 2027 as they make for Nvidia, Reuters reported on Tuesday. The news agency cited two unnamed people who know Google’s plans. Google declined to commen…",
-      "link": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027",
-      "date": "2026-12-30T13:38:49.000Z",
-      "category": "Hardware & Infra",
-      "region": "Global",
-      "image": "https://media.thenextweb.com/2026/10/google-headquarters-glass-facade-logo-birch-tree.avif"
-    },
-    {
-      "source": "The Next Web",
-      "title": "FBI investigates theft of Google’s Gemini code, Financial Times reports",
-      "summary": "The FBI is investigating the theft of code from two of Google’s Gemini AI models, the Financial Times reported on Tuesday. Google told the bureau about the break-in and is working with it, according to the newspaper’s source. The FBI would…",
-      "link": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft",
-      "date": "2026-12-30T13:04:37.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://media.thenextweb.com/2026/12/google-g-sculpture-mountain-view-office.avif"
-    },
-    {
-      "source": "The Next Web",
-      "title": "South Korea will put $3.5B into a private company to build frontier AI",
-      "summary": "South Korea will invest 4.645 trillion won (about $3.5bn) of public money in a private company that will build AI models to rival the best in the world. Ministers approved the plan on Wednesday, the science ministry said. It wants to launc…",
-      "link": "https://thenextweb.com/news/south-korea-frontier-ai-company-3-5bn-private-stake",
-      "date": "2026-12-30T12:32:37.000Z",
-      "category": "Business & Funding",
-      "region": "South Korea",
-      "image": "https://media.thenextweb.com/2026/12/server-racks-network-cables-green-lights-dark.avif"
     },
     {
       "source": "LiveMint Tech",
@@ -272,22 +352,6 @@
       "category": "News",
       "region": "Global",
       "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech1_1734536428801_1734536438047.jpg"
-    },
-    {
-      "source": "Hindu BusinessLine",
-      "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips",
-      "summary": "Broadcom has agreed to ‌provide Oracle with a loan of up to $15.7 billion to ‌finance the purchases under an arrangement ‌that ⁠could see Oracle own ⁠the chips outright and lease them back to OpenAI",
-      "link": "https://www.thehindubusinessline.com/info-tech/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips/article71871244.ece",
-      "date": "2026-12-30T04:05:43.000Z",
-      "category": "Business & Funding",
-      "region": "United States",
-      "image": "https://bl-i.thgim.com/public/incoming/p95au4/article71871251.ece/alternates/LANDSCAPE_1200/2026-12-14T210649Z_793917068_RC2EOGAIMQK9_RTRMADP_3_ORACLE-RESULTS.JPG",
-      "relatedSources": [
-        {
-          "source": "ET Tech",
-          "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-report/articleshow/137157195.cms"
-        }
-      ]
     },
     {
       "source": "Hindu BusinessLine",
@@ -594,26 +658,6 @@
       "category": "Product",
       "region": "Japan",
       "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/donutrobotics.png"
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "Singapore charges Megaspeed over Nvidia server shipments",
-      "summary": "Singapore Sunday charged Megaspeed with illegally supplying servers powered by Nvidia Corp. chips to another company. Megaspeed, the neocloud at the center of the Alice Huang scandal, was charged under a local anti-money-laundering law. Th…",
-      "link": "https://siliconangle.com/2026/12/28/singapore-charges-megaspeed-over-nvidia-server-shipments/",
-      "date": "2026-12-28T23:30:45.000Z",
-      "category": "News",
-      "region": "Global",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Hopper-Arch-H100-SXM-Image.jpg"
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "Anthropic removes Claude Desktop module that collected user device data",
-      "summary": "Anthropic PBC today removed a component of Claude’s desktop client that collected data about users’ computers without informing them. The module, which the company reportedly referred to as Umber Finch, was flagged by an anonymous X user o…",
-      "link": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
-      "date": "2026-12-28T23:14:19.000Z",
-      "category": "News",
-      "region": "United States",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Claude.png"
     },
     {
       "source": "TechCrunch AI",
