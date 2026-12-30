@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T18:52:53.131Z",
+  "updated": "2026-12-30T00:43:18.713Z",
   "count": 182,
   "sources": [
     "OpenAI",
@@ -52,6 +52,102 @@
   ],
   "items": [
     {
+      "source": "Japan Times",
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "summary": "The rogue actor exploited a vulnerability \"involving an employee credential\" to break into a cloud testing environment hosting the models last week.",
+      "link": "https://www.japantimes.co.jp/business/2026/12/30/tech/google-hacker-gemini-ai-data-breach/",
+      "date": "2026-12-30T00:31:00.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "Global",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/thumbs/400x400/581725.jpg",
+      "relatedSources": [
+        {
+          "source": "SCMP Tech",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach"
+        }
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "date": "2026-12-30T00:02:26.000Z",
+      "category": "News",
+      "region": "United States",
+      "image": null
+    },
+    {
+      "source": "Hindu BusinessLine",
+      "title": "Google Gemini AI models hit by cyberattack, code copies stolen",
+      "summary": "The December 24-25 intrusion targeted a standalone cloud testing environment, with Google blocking access and launching an investigation with law enforcement",
+      "link": "https://www.thehindubusinessline.com/info-tech/google-gemini-ai-models-hit-by-cyberattack-code-copies-stolen/article71870171.ece",
+      "date": "2026-12-29T23:25:33.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "Global",
+      "image": "https://bl-i.thgim.com/public/incoming/2jbiju/article71870448.ece/alternates/LANDSCAPE_1200/2026-08-25T120003Z_2023830736_RC2UNLARTDCK_RTRMADP_3_ALPHABET-CLOUD-LEGAL-AI.JPG"
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "Hackers steal code of Google’s Carbon and Hydrogen models",
+      "summary": "Hackers have stolen the code of two large language models developed by Google LLC. Gemini 4 Carbon, one of the affected algorithms, is the company’s most advanced publicly available LLM. Google stated in its breach disclosure today that th…",
+      "link": "https://siliconangle.com/2026/12/29/hackers-steal-code-of-googles-carbon-and-hydrogen-models/",
+      "date": "2026-12-29T23:24:25.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/IMG_3819-800x533-1.jpg"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "date": "2026-12-29T23:23:56.000Z",
+      "category": "Security & Cyber Risk",
+      "region": "Global",
+      "image": null
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "AI-assisted proof claims to settle part of math’s grand unified theory, the Langlands program",
+      "summary": "An anonymous author who reportedly used artificial intelligence today posted to GitHub what is claimed to be a proof of a major part of the Langlands program, a set of conjectures dating back to the 1960s that is often referred to as the g…",
+      "link": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
+      "date": "2026-12-29T23:10:52.000Z",
+      "category": "News",
+      "region": "Global",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/langlands.png"
+    },
+    {
+      "source": "SCMP Tech",
+      "title": "‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?",
+      "summary": "When US President Donald Trump and President Xi Jinping met at the G20 summit in Florida earlier this month, their public displays of warmth were unmistakable. At the morning plenary, Trump yielded the floor to Xi, calling him “a friend of…",
+      "link": "https://www.scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it",
+      "date": "2026-12-29T22:00:22.000Z",
+      "category": "Hardware & Infra",
+      "region": "China",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/c334eac9-1bea-4bae-a76e-7c7b8b77839b_7e192c11.jpg?itok=L1qYmN4d&v=1798520936"
+    },
+    {
+      "source": "SCMP Tech",
+      "title": "Musk, Zuckerberg, Altman and others to face US Congress AI hearing",
+      "summary": "America’s leading artificial intelligence executives, including Elon Musk, Mark Zuckerberg and Sam Altman, will testify before lawmakers in February amid global calls for the US and China to establish AI guard rails, House Democrats announ…",
+      "link": "https://www.scmp.com/news/us/economy-trade-business/article/3379733/musk-zuckerberg-altman-and-others-face-us-congress-ai-hearing",
+      "date": "2026-12-29T22:00:04.000Z",
+      "category": "People & Leadership",
+      "region": "China",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/3756b684-46ab-4d23-ab4f-1f6e0862b176_f0543493.jpg?itok=LyLYy1uh&v=1798581602"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "date": "2026-12-29T20:15:00.000Z",
+      "category": "People & Leadership",
+      "region": "Global",
+      "image": null
+    },
+    {
       "source": "The Next Web",
       "title": "AWS ends discounts on new AI chip bookings, The Register reports",
       "summary": "Amazon Web Services has stopped its biggest customers from using their negotiated discounts on new bookings of AI chips. It made the change on Monday by adding two lines to a list that its contracts refer to, The Register reported. Corey Q…",
@@ -73,7 +169,7 @@
     },
     {
       "source": "SiliconANGLE",
-      "title": "Robbyant raises $890M to build a general-purpose robot “brain”",
+      "title": "Robbyant raises $890M to build a general-purpose robot ‘brain’",
       "summary": "Chinese embodied robotics artificial intelligence company Shanghai Ant Robby Technology Co. Ltd., best known as Robbyant, late Monday announced it has raised 6 million yuan, aabout $890 million, to develop more intelligent robot “brains.”…",
       "link": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
       "date": "2026-12-29T17:15:06.000Z",
@@ -90,16 +186,6 @@
       "category": "Business & Funding",
       "region": "Global",
       "image": null
-    },
-    {
-      "source": "The Next Web",
-      "title": "Tipsy Chat, the AI app Apple removed, is worth over $1B, Bloomberg reports",
-      "summary": "Tipsy Chat, a Chinese AI companion app that Apple removed from its App Store in October, is now worth more than $1B, Bloomberg reported on Tuesday. That is double its previous valuation. The new value comes from a funding round of about $3…",
-      "link": "https://thenextweb.com/news/tipsy-chat-valuation-1b-ai-companion-app-apple-removed",
-      "date": "2026-12-29T16:03:36.000Z",
-      "category": "Business & Funding",
-      "region": "China",
-      "image": "https://media.thenextweb.com/2026/11/apple-logo-glass-store-facade-dusk-silhouettes.avif"
     },
     {
       "source": "TechCrunch AI",
@@ -140,16 +226,6 @@
       "category": "Security & Cyber Risk",
       "region": "China",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/a88be783-fce5-4c4f-9e23-a9637ddd3dec_3e64d151.jpg?itok=zMzw06Ch&v=1798542552"
-    },
-    {
-      "source": "The Next Web",
-      "title": "Italy won’t bid for one of the EU’s AI gigafactories, Bloomberg reports",
-      "summary": "Update, 29 December Italy will not bid for one of the EU’s AI gigafactories, Bloomberg now reports. We have added the reasons, what worried Telecom Italia, and the partners who left a German bid. We have also corrected how the EU plans to…",
-      "link": "https://thenextweb.com/news/tim-italy-ai-gigafactory-bid-dropped",
-      "date": "2026-12-29T13:00:57.000Z",
-      "category": "News",
-      "region": "Europe",
-      "image": "https://media.thenextweb.com/2026/12/tim-headquarters-rome-val-cannuta.avif"
     },
     {
       "source": "MediaNama",
@@ -299,13 +375,7 @@
       "date": "2026-12-29T07:35:44.000Z",
       "category": "Business & Funding",
       "region": "Global",
-      "image": "https://bl-i.thgim.com/public/incoming/ebnro6/article71867884.ece/alternates/LANDSCAPE_1200/2026-12-29T071836Z_1038397208_RC2J1NA2HGNM_RTRMADP_3_ROBBYANT-FUNDRAISING.JPG",
-      "relatedSources": [
-        {
-          "source": "SCMP Tech",
-          "link": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round"
-        }
-      ]
+      "image": "https://bl-i.thgim.com/public/incoming/ebnro6/article71867884.ece/alternates/LANDSCAPE_1200/2026-12-29T071836Z_1038397208_RC2J1NA2HGNM_RTRMADP_3_ROBBYANT-FUNDRAISING.JPG"
     },
     {
       "source": "MediaNama",
@@ -316,16 +386,6 @@
       "category": "News",
       "region": "India",
       "image": null
-    },
-    {
-      "source": "SCMP Tech",
-      "title": "Tourist disputes bar bill in Thailand, Japan’s word for AI job fears: 7 Asia highlights",
-      "summary": "We have selected seven stories from the SCMP’s coverage of Asia over the past week that resonated with our readers and shed light on topical issues. If you would like to see more of our reporting, please consider subscribing. 1. Tourist di…",
-      "link": "https://www.scmp.com/week-asia/economics/article/3379625/tourist-disputes-bar-bill-thailand-japans-word-ai-job-fears-7-asia-highlights",
-      "date": "2026-12-29T07:15:11.000Z",
-      "category": "News",
-      "region": "Japan",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/e134bd6e-1f4c-48fc-afaf-1ac108396c20_a03e27e1.jpg?itok=mlCbucsW&v=1798517190"
     },
     {
       "source": "Hindu BusinessLine",
@@ -466,16 +526,6 @@
       "category": "News",
       "region": "United States",
       "image": null
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot",
-      "summary": "OpenAI Group PBC recently made artificial intelligence news not with a new model but by launching Skydive, an AI agent fast enough to watch. Though the news made a lot of headlines, it’s important to understand what Skydive is good for and…",
-      "link": "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/",
-      "date": "2026-12-28T18:54:02.000Z",
-      "category": "Product",
-      "region": "United States",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/skydive.png"
     },
     {
       "source": "Google AI",
@@ -698,16 +748,6 @@
       "image": "https://img.etimg.com/photo/msid-137094851,imgsize-83674.cms"
     },
     {
-      "source": "SiliconANGLE",
-      "title": "More than 50 Chinese payment firms targeted by hackers using AI tools",
-      "summary": "Hackers using artificial intelligence tools have targeted settlement accounts linked to more than 50 third-party payment firms in China in a series of attacks that have seen at least one company lose several million yuan. That’s according…",
-      "link": "https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/",
-      "date": "2026-12-27T23:02:21.000Z",
-      "category": "Security & Cyber Risk",
-      "region": "China",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/chinesefinancialfirmshacking.png"
-    },
-    {
       "source": "TechCrunch AI",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
@@ -725,16 +765,6 @@
       "date": "2026-12-27T19:32:22.000Z",
       "category": "News",
       "region": "Global",
-      "image": null
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "date": "2026-12-27T17:00:00.000Z",
-      "category": "Security & Cyber Risk",
-      "region": "China",
       "image": null
     },
     {
@@ -786,36 +816,6 @@
       "category": "Security & Cyber Risk",
       "region": "India",
       "image": "https://bl-i.thgim.com/public/incoming/ja5vk2/article71861544.ece/alternates/LANDSCAPE_1200/IMG_iStock-1386184656_2_1_4QC6GDJQ.jpg"
-    },
-    {
-      "source": "Hindu BusinessLine",
-      "title": "AI-powered hack hits over 50 Chinese payment firms",
-      "summary": "Attackers altered code and ordered bank transfers; at least one ​company lost several million yuan",
-      "link": "https://www.thehindubusinessline.com/info-tech/ai-powered-hack-hits-over-50-chinese-payment-firms/article71861368.ece",
-      "date": "2026-12-27T06:18:46.000Z",
-      "category": "Security & Cyber Risk",
-      "region": "China",
-      "image": "https://bl-i.thgim.com/public/incoming/752kj0/article71861421.ece/alternates/LANDSCAPE_1200/Hyderabad-CyberGUMGL87UU.3.jpg.jpg"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "date": "2026-12-26T21:30:32.000Z",
-      "category": "Security & Cyber Risk",
-      "region": "South Korea",
-      "image": null
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "date": "2026-12-26T18:25:12.000Z",
-      "category": "Research",
-      "region": "Global",
-      "image": null
     },
     {
       "source": "Wired AI",
